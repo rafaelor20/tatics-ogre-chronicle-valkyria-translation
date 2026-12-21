@@ -1,39 +1,44 @@
-# Reusable AI Software Specification & Prompt Kit
+# Tactics Ogre – Chronicle Valkyria Translation Workbench
 
-A stack-agnostic starter kit of rules, specification templates, and prompts for building any kind of software application (web apps, APIs, CLI tools, libraries/SDKs, mobile/desktop apps, workers, or pipelines) incrementally with an AI coding agent.
+A local, offline-first desktop application (Windows and Linux) specialized for managing the localization workflow of **Tactics Ogre (SNES v1.2)** with the **Chronicle Valkyria 1.66** mod (`Tactics Ogre: Chronicle Valeria 2 v1.66`, `TO_CV2_v166`).
+
+## Overview
+
+This workbench centralizes the full localization pipeline without acting as a proprietary AI translator or a generic multi-game ROM-hacking suite:
+
+- **Project & source verification:** Verifies the base Tactics Ogre (SNES v1.2) ROM and Chronicle Valkyria 1.66 patch files locally while keeping copyrighted ROMs out of distributable outputs and Git.
+- **Categorized text extraction:** Extracts vanilla and CV2-extended text elements into open, stable-ID JSON files separate from translations.
+- **Multilingual & open-file workflow:** Starts with English (`en`) and supports additional locales, glossaries, and per-language technical profiles in Git-friendly JSON files that stay synchronized with external editors, scripts, CAT tools, spreadsheets, and AI workflows (with JSON, CSV, and XLIFF export/import).
+- **Pre-compilation validation:** Separates blocking technical/structural errors (schema, IDs, control codes, character tables, byte/length limits) from non-blocking human-review warnings.
+- **Reproducible compilation & patching:** Builds local playable test ROMs (`builds/`) and distributable patches (`patches/`) containing only modifications, accompanied by build manifests and diagnostic logs.
+
+## Current Project Status
+
+**Phase:** Specifications bootstrapped (`docs/*.md` populated from [PROJECT_BRIEF.md](PROJECT_BRIEF.md)). Application scaffolding has not been generated yet.
+
+> Setup, development, test, lint, type-check, and Windows/Linux packaging commands will be documented here once **Milestone 0** (Discovery, Technical Research, and Setup) is executed.
 
 ## Repository Structure
 
-| File | Purpose |
+| File / Directory | Purpose |
 | --- | --- |
-| [GEMINI.md](GEMINI.md) | Permanent engineering rules for the coding agent (workflow, CLI-first scaffolding, TDD/testing discipline, scope control, validation). |
-| [PROJECT_BRIEF.md](PROJECT_BRIEF.md) | Single intake form where you describe your new software idea, goals, features, and stack preferences. |
-| [BOOTSTRAP_PROMPT.md](BOOTSTRAP_PROMPT.md) | Ready-to-use prompts for bootstrapping specs from `PROJECT_BRIEF.md`, executing milestones one by one, and evaluating agent output. |
-| [docs/PRODUCT_SPEC.md](docs/PRODUCT_SPEC.md) | Template for product overview, goals, core domain concepts, functional behavior, UX/DX expectations, and out-of-scope boundaries. |
-| [docs/TECHNICAL_REQUIREMENTS.md](docs/TECHNICAL_REQUIREMENTS.md) | Template for target stack, architectural boundaries, interfaces/contracts, optional persistence/UI, validation, testing, and quality constraints. |
-| [docs/USER_STORIES.md](docs/USER_STORIES.md) | Template for actor-based user stories and verifiable acceptance criteria. |
-| [docs/DEVELOPMENT_PLAN.md](docs/DEVELOPMENT_PLAN.md) | Template for sequential, small, verifiable milestones plus milestone execution rules. |
-| [docs/AGENT_EVALUATION.md](docs/AGENT_EVALUATION.md) | Checklist for auditing how well the coding agent followed both process rules and code quality standards. |
+| [PROJECT_BRIEF.md](PROJECT_BRIEF.md) | Original project brief defining goals, v1 scope, constraints, and technical investigation points. |
+| [GEMINI.md](GEMINI.md) | Permanent engineering rules for incremental development (workflow, CLI-first scaffolding, testing discipline, scope control). |
+| [BOOTSTRAP_PROMPT.md](BOOTSTRAP_PROMPT.md) | Prompts for executing milestones sequentially and auditing agent output. |
+| [docs/PRODUCT_SPEC.md](docs/PRODUCT_SPEC.md) | Product goals, domain data model, functional behavior, UX/DX, non-functional requirements, and out-of-scope boundaries. |
+| [docs/TECHNICAL_REQUIREMENTS.md](docs/TECHNICAL_REQUIREMENTS.md) | Recommended desktop stack, verified ROM/mod facts vs. open research questions, architecture, contracts, security, and testing strategy. |
+| [docs/USER_STORIES.md](docs/USER_STORIES.md) | Testable user stories and acceptance criteria covering every in-scope capability. |
+| [docs/DEVELOPMENT_PLAN.md](docs/DEVELOPMENT_PLAN.md) | Sequential, verifiable milestones from Milestone 0 (Discovery & setup) through Milestone 9 (Final validation & packaging). |
+| [docs/AGENT_EVALUATION.md](docs/AGENT_EVALUATION.md) | Audit checklist for verifying process adherence and implementation quality. |
+| `source/` *(gitignored)* | Local user-provided base ROM and Chronicle Valkyria 1.66 files (never committed or redistributed). |
+| `builds/` *(gitignored)* | Local compiled test ROMs (never committed or redistributed). |
 
-## How to Use
+## Next Steps
 
-### 1. Start a new project from this kit
+1. Review the generated specifications in `docs/` (especially the recommended stack and open technical decisions in [docs/TECHNICAL_REQUIREMENTS.md](docs/TECHNICAL_REQUIREMENTS.md)).
+2. Execute **Milestone 0** from [docs/DEVELOPMENT_PLAN.md](docs/DEVELOPMENT_PLAN.md) using **Prompt 2 (Milestone Execution Prompt)** in [BOOTSTRAP_PROMPT.md](BOOTSTRAP_PROMPT.md).
+3. Proceed sequentially one milestone at a time, auditing progress with [docs/AGENT_EVALUATION.md](docs/AGENT_EVALUATION.md).
 
-Copy these files into your new project directory (or clone/use this folder as a template).
+## Copyright & Distribution Notice
 
-### 2. Populate the specifications in `docs/`
-
-Choose either approach:
-
-- **AI-assisted (recommended):** Fill in [PROJECT_BRIEF.md](PROJECT_BRIEF.md) with your project details, then run **Prompt 1 (Bootstrap Specifications Prompt)** from [BOOTSTRAP_PROMPT.md](BOOTSTRAP_PROMPT.md) with your coding agent. Review and adjust the generated files in `docs/` before writing any code.
-- **Manual:** Edit the files in `docs/` directly, replacing all `{{PLACEHOLDER}}` tokens, removing template comment blocks, and pruning optional sections that do not apply to your software type.
-
-### 3. Build one milestone at a time
-
-Use the **Milestone Execution Prompt** in [BOOTSTRAP_PROMPT.md](BOOTSTRAP_PROMPT.md) starting with **Milestone 0** (Discovery and setup), then proceed sequentially through **Milestone 1**, **Milestone 2**, ..., **Milestone N**.
-
-> Note: Once Milestone 0 runs, the agent should update this `README.md` with project-specific setup, test, lint, type-check, and build commands (or move this usage guide out of the way).
-
-### 4. Evaluate and refine
-
-Run the **Agent Evaluation Prompt** in [BOOTSTRAP_PROMPT.md](BOOTSTRAP_PROMPT.md) (or fill out [docs/AGENT_EVALUATION.md](docs/AGENT_EVALUATION.md) manually) to verify tests, builds, CLI-first compliance, and scope discipline, and to feed improvements back into [GEMINI.md](GEMINI.md).
+Commercial SNES ROMs, copyrighted game assets, and non-redistributable third-party mod tools (such as `TOCV2_Tool.exe`) must remain strictly local and are excluded from version control (`.gitignore`) and generated distributable patch packages.

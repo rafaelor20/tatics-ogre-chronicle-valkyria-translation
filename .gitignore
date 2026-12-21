@@ -1,2 +1,20 @@
+# Local copyrighted ROMs, mod packages, and compiled test ROMs (NEVER commit)
 source/
 builds/
+.workbench/
+
+# Dependencies & caches
+node_modules/
+.npm
+.oxlintcache
+*.tsbuildinfo
+
+# Build & packaging outputs
+.vite/
+out/
+coverage/
+
+# Logs
+logs
+*.log
+npm-debug.log*

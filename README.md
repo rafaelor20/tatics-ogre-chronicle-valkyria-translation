@@ -12,33 +12,85 @@ This workbench centralizes the full localization pipeline without acting as a pr
 - **Pre-compilation validation:** Separates blocking technical/structural errors (schema, IDs, control codes, character tables, byte/length limits) from non-blocking human-review warnings.
 - **Reproducible compilation & patching:** Builds local playable test ROMs (`builds/`) and distributable patches (`patches/`) containing only modifications, accompanied by build manifests and diagnostic logs.
 
-## Current Project Status
+## Tech Stack
 
-**Phase:** Specifications bootstrapped (`docs/*.md` populated from [PROJECT_BRIEF.md](PROJECT_BRIEF.md)). Application scaffolding has not been generated yet.
+- **Desktop runtime & packaging:** Electron + Electron Forge (Vite + TypeScript template) targeting Windows x64 and Linux x64
+- **UI:** React + Vite + TypeScript (strict mode)
+- **Validation & schemas:** Zod
+- **Testing:** Vitest
+- **Linting & formatting:** Oxlint + Oxfmt
 
-> Setup, development, test, lint, type-check, and Windows/Linux packaging commands will be documented here once **Milestone 0** (Discovery, Technical Research, and Setup) is executed.
+## Prerequisites
+
+- **Node.js** (tested on `v26.15.1`) and **npm** (`12.2.3`)
+- Local user-supplied base ROM (`Tactics Ogre - Let Us Cling Together (J) (V1.2).sfc`, unheadered 3.00 MiB) and Chronicle Valkyria 1.66 (`TO_CV2_v166.ips`) for real-ROM localization workflows (not required to build or run automated tests)
+
+## Setup & Commands
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the desktop application in development mode:
+
+```bash
+npm start
+```
+
+Run all baseline checks (type-checking, linting/formatting, and automated tests):
+
+```bash
+npm run check
+```
+
+Individual commands:
+
+| Command              | Description                                                                               |
+| -------------------- | ----------------------------------------------------------------------------------------- |
+| `npm run typecheck`  | Run strict TypeScript checks (`tsc --noEmit`).                                            |
+| `npm run lint`       | Run `oxlint` and verify formatting with `oxfmt --check`.                                  |
+| `npm run lint:fix`   | Auto-fix lint issues and format files (`oxlint --fix && oxfmt --write`).                  |
+| `npm run format`     | Format source and config files with `oxfmt --write`.                                      |
+| `npm test`           | Run Vitest unit/integration tests once (`vitest run`).                                    |
+| `npm run test:watch` | Run Vitest in watch mode.                                                                 |
+| `npm run package`    | Build production Vite bundles and package the Electron app into `out/`.                   |
+| `npm run make`       | Build platform distributables (ZIP, Squirrel/Windows, DEB/RPM on Linux) into `out/make/`. |
 
 ## Repository Structure
 
-| File / Directory | Purpose |
-| --- | --- |
-| [PROJECT_BRIEF.md](PROJECT_BRIEF.md) | Original project brief defining goals, v1 scope, constraints, and technical investigation points. |
-| [GEMINI.md](GEMINI.md) | Permanent engineering rules for incremental development (workflow, CLI-first scaffolding, testing discipline, scope control). |
-| [BOOTSTRAP_PROMPT.md](BOOTSTRAP_PROMPT.md) | Prompts for executing milestones sequentially and auditing agent output. |
-| [docs/PRODUCT_SPEC.md](docs/PRODUCT_SPEC.md) | Product goals, domain data model, functional behavior, UX/DX, non-functional requirements, and out-of-scope boundaries. |
-| [docs/TECHNICAL_REQUIREMENTS.md](docs/TECHNICAL_REQUIREMENTS.md) | Recommended desktop stack, verified ROM/mod facts vs. open research questions, architecture, contracts, security, and testing strategy. |
-| [docs/USER_STORIES.md](docs/USER_STORIES.md) | Testable user stories and acceptance criteria covering every in-scope capability. |
-| [docs/DEVELOPMENT_PLAN.md](docs/DEVELOPMENT_PLAN.md) | Sequential, verifiable milestones from Milestone 0 (Discovery & setup) through Milestone 9 (Final validation & packaging). |
-| [docs/AGENT_EVALUATION.md](docs/AGENT_EVALUATION.md) | Audit checklist for verifying process adherence and implementation quality. |
-| `source/` *(gitignored)* | Local user-provided base ROM and Chronicle Valkyria 1.66 files (never committed or redistributed). |
-| `builds/` *(gitignored)* | Local compiled test ROMs (never committed or redistributed). |
+| File / Directory                                                 | Purpose                                                                                                                                         |
+| ---------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| `src/core/`                                                      | Pure TypeScript domain models, schemas, validation, interchange, and sync logic (Electron-free).                                                |
+| `src/adapters/`                                                  | Isolated SNES ROM inspector, pure TypeScript IPS/BPS1 patchers, TO_CV2 text codec, extraction/insertion adapters, and safe external app runner. |
+| `src/main/`                                                      | Electron main process, IPC handlers, atomic project file storage, and logging.                                                                  |
+| `src/preload/`                                                   | Minimal hardened `contextBridge` API (`contextIsolation: true`, `nodeIntegration: false`, `sandbox: true`).                                     |
+| `src/renderer/`                                                  | React + Vite desktop user interface.                                                                                                            |
+| `tests/`                                                         | Deterministic Vitest unit and integration tests using synthetic fixtures (no copyrighted ROMs).                                                 |
+| [docs/PRODUCT_SPEC.md](docs/PRODUCT_SPEC.md)                     | Product goals, domain data model, functional behavior, UX/DX, and out-of-scope boundaries.                                                      |
+| [docs/TECHNICAL_REQUIREMENTS.md](docs/TECHNICAL_REQUIREMENTS.md) | Architecture, verified ROM/mod facts, open research items, contracts, security, and testing strategy.                                           |
+| [docs/TECHNICAL_DISCOVERY.md](docs/TECHNICAL_DISCOVERY.md)       | Verified Milestone 0 binary analysis of Tactics Ogre v1.2, `TO_CV2_v166.ips`, character tables, and free space.                                 |
+| [docs/USER_STORIES.md](docs/USER_STORIES.md)                     | Testable user stories and acceptance criteria covering every in-scope capability.                                                               |
+| [docs/DEVELOPMENT_PLAN.md](docs/DEVELOPMENT_PLAN.md)             | Sequential milestones from Milestone 0 through Milestone 9.                                                                                     |
+| [docs/AGENT_EVALUATION.md](docs/AGENT_EVALUATION.md)             | Audit checklist for process adherence and code quality.                                                                                         |
+| [GEMINI.md](GEMINI.md)                                           | Permanent engineering rules (workflow, CLI-first scaffolding, testing discipline, scope control).                                               |
+| `source/` _(gitignored)_                                         | Local user-provided base ROM and Chronicle Valkyria 1.66 files (never committed or packaged).                                                   |
+| `builds/` _(gitignored)_                                         | Local compiled test ROMs (never committed or packaged).                                                                                         |
 
-## Next Steps
+## Current Progress
 
-1. Review the generated specifications in `docs/` (especially the recommended stack and open technical decisions in [docs/TECHNICAL_REQUIREMENTS.md](docs/TECHNICAL_REQUIREMENTS.md)).
-2. Execute **Milestone 0** from [docs/DEVELOPMENT_PLAN.md](docs/DEVELOPMENT_PLAN.md) using **Prompt 2 (Milestone Execution Prompt)** in [BOOTSTRAP_PROMPT.md](BOOTSTRAP_PROMPT.md).
-3. Proceed sequentially one milestone at a time, auditing progress with [docs/AGENT_EVALUATION.md](docs/AGENT_EVALUATION.md).
+- **Milestone 0 (Discovery, Technical Research, and Setup):** Complete.
+- **Milestone 1 (Core Domain, Schemas, and Open-File Storage Foundation):** Complete.
+- **Milestone 2 (Source Verification and SNES / IPS / BPS Patch Foundation):** Complete.
+- **Milestone 3 (Extraction Adapter and Categorized Source Organization):** Complete.
+- **Milestone 4 (Multilingual Translation Editor, Glossary, and Locale Profiles):** Complete.
+- **Milestone 5 (External File Watching, Sync, and Conflict Resolution):** Complete.
+- **Milestone 6 (Export Packages and Safe Import — JSON, CSV, XLIFF):** Complete.
+- **Milestone 7 (Content Validation Engine and Diagnostics UI):** Complete.
+- **Milestone 8 (Compilation Pipeline, Patch Generation, and Build Verification):** Complete.
+- **Milestone 9 (Final Validation, Packaging, and Audit):** Complete.
 
 ## Copyright & Distribution Notice
 
-Commercial SNES ROMs, copyrighted game assets, and non-redistributable third-party mod tools (such as `TOCV2_Tool.exe`) must remain strictly local and are excluded from version control (`.gitignore`) and generated distributable patch packages.
+Commercial SNES ROMs, copyrighted game assets, and non-redistributable third-party mod tools (such as `TOCV2_Tool.exe`) must remain strictly local and are excluded from version control (`.gitignore`), packaged Electron bundles (`app.asar`), and generated distributable patch packages.

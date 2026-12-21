@@ -1,0 +1,118 @@
+import fsSync from 'node:fs';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { describe, expect, it } from 'vitest';
+import {
+  EXPECTED_CV2_ROM_TITLE,
+  inspectSnesRom,
+  recalculateSnesLoRomChecksum,
+  verifyBaseRomFile,
+} from '../../src/adapters/romInspector';
+import { ToCv2ExtractionAdapter } from '../../src/adapters/extractionAdapter';
+import { ToCv2InsertionAdapter } from '../../src/adapters/insertionAdapter';
+import {
+  applyBpsPatch,
+  applyIpsPatch,
+  createBpsPatch,
+  verifyModPatchFile,
+} from '../../src/adapters/patchAdapter';
+
+const REAL_BASE_ROM = path.resolve(
+  'source/original-rom/Tactics Ogre - Let Us Cling Together (J) (V1.2).sfc',
+);
+const REAL_ENG_ROM = path.resolve(
+  'source/original-rom/Tactics Ogre - Let Us Cling Together (Eng. Patched).sfc',
+);
+const REAL_CV2_IPS = path.resolve(
+  'source/mod/TO_CV2_v166_repacked/TO_CV2_v166.ips',
+);
+
+const hasRealLocalArtifacts =
+  fsSync.existsSync(REAL_BASE_ROM) && fsSync.existsSync(REAL_CV2_IPS);
+
+describe.skipIf(!hasRealLocalArtifacts)(
+  'local real-ROM & CV2 1.66 smoke verification',
+  () => {
+    it('verifies real base ROM, rejects English pre-patched ROM, applies TO_CV2_v166.ips, and round-trips BPS', async () => {
+      const baseRes = await verifyBaseRomFile(REAL_BASE_ROM);
+      expect(baseRes.verified).toBe(true);
+      expect(baseRes.inspection.header.checksumValid).toBe(true);
+      expect(baseRes.inspection.header.checksum).toBe(0x4c4f);
+
+      if (fsSync.existsSync(REAL_ENG_ROM)) {
+        const engRes = await verifyBaseRomFile(REAL_ENG_ROM);
+        expect(engRes.verified).toBe(false);
+        expect(
+          engRes.issues.some((i) => i.code === 'UNEXPECTED_ROM_SIZE'),
+        ).toBe(true);
+      }
+
+      const modRes = await verifyModPatchFile(REAL_CV2_IPS);
+      expect(modRes.verified).toBe(true);
+      expect(modRes.inspection?.recordCount).toBe(13747);
+      expect(modRes.inspection?.maxEndOffset).toBe(4 * 1024 * 1024);
+
+      const baseBytes = await fs.readFile(REAL_BASE_ROM);
+      const ipsBytes = await fs.readFile(REAL_CV2_IPS);
+      const cv2Rom = applyIpsPatch(baseBytes, ipsBytes);
+
+      const cv2Inspected = inspectSnesRom(cv2Rom);
+      expect(cv2Inspected.sizeBytes).toBe(4 * 1024 * 1024);
+      expect(cv2Inspected.header.title).toBe(EXPECTED_CV2_ROM_TITLE);
+      expect(cv2Inspected.header.checksumValid).toBe(true);
+      expect(cv2Inspected.header.checksum).toBe(0x66f8);
+
+      // BPS patch round-trip from clean v1.2 ROM -> CV2 1.66 ROM
+      const bps = createBpsPatch(baseBytes, cv2Rom, 'TO_CV2_v166');
+      const rebuilt = applyBpsPatch(baseBytes, bps);
+      expect(rebuilt).toEqual(cv2Rom);
+
+      // Extract real bank $06 + CV2 extended text tables
+      const extractor = new ToCv2ExtractionAdapter();
+      const extracted = extractor.extract({
+        baseRomBytes: baseBytes,
+        cv2RomBytes: cv2Rom,
+      });
+      expect(extracted.entries.length).toBeGreaterThan(2500);
+      const byId = new Map(extracted.entries.map((e) => [e.id, e]));
+      expect(byId.get('items.bank06.0001')?.sourceText).toBe('ショートソード');
+      expect(byId.get('items.bank06.0007')?.origin).toBe('mod_modified');
+      expect(byId.get('items.bank06.0007')?.sourceText).toBe('バルダークロー');
+      expect(byId.get('characters.bank06.0990')?.sourceText).toBe('デニム');
+      expect(byId.get('classes.bank06.1204')?.sourceText).toBe('ソルジャー');
+      expect(byId.get('classes.cv2.00cf')?.sourceText).toBe('パラディン');
+      expect(byId.get('classes.cv2.00cf')?.origin).toBe('mod_cv2');
+      expect(byId.get('items.cv2.00d9')?.sourceText).toBe('『名誉』のカード');
+      expect(byId.get('skills_sp.cv2.0096')?.sourceText).toBe('属性変化');
+
+      // Insert real translations into real CV2 ROM, recalculate LoROM checksum, verify BPS patch & re-extraction
+      const inserter = new ToCv2InsertionAdapter();
+      const inserted = inserter.insert({
+        cv2RomBytes: cv2Rom,
+        entries: [
+          {
+            source: byId.get('classes.bank06.1204')!,
+            translatedText: 'Soldier',
+          },
+          { source: byId.get('classes.cv2.00cf')!, translatedText: 'Paladin' },
+        ],
+      });
+      const compiled = recalculateSnesLoRomChecksum(inserted.romBytes);
+      const compiledInfo = inspectSnesRom(compiled);
+      expect(compiledInfo.header.checksumValid).toBe(true);
+
+      const transOnlyBps = createBpsPatch(cv2Rom, compiled, 'en-smoke');
+      expect(applyBpsPatch(cv2Rom, transOnlyBps)).toEqual(compiled);
+
+      const reextracted = extractor.extract({
+        baseRomBytes: baseBytes,
+        cv2RomBytes: compiled,
+      });
+      const reById = new Map(reextracted.entries.map((e) => [e.id, e]));
+      expect(reById.get('classes.bank06.1204')?.sourceText).toBe(
+        'Ｓｏｌｄｉｅｒ',
+      );
+      expect(reById.get('classes.cv2.00cf')?.sourceText).toBe('Ｐａｌａｄｉｎ');
+    });
+  },
+);

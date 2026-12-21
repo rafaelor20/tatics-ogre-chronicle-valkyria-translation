@@ -1,0 +1,15 @@
+{
+  "singleQuote": true,
+  "printWidth": 80,
+  "sortPackageJson": false,
+  "ignorePatterns": [
+    "GEMINI.md",
+    "BOOTSTRAP_PROMPT.md",
+    "PROJECT_BRIEF.md",
+    "docs/**",
+    "source/**",
+    "builds/**",
+    "out/**",
+    ".vite/**"
+  ]
+}

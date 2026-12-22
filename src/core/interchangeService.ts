@@ -20,6 +20,7 @@ import {
   ExtractedCategoryFileSchema,
   TranslationCategoryFileSchema,
   TranslationEntrySchema,
+  isValidCategoryJsonFile,
   type GlossaryTerm,
   type SourceTextEntry,
   type TextCategory,
@@ -325,7 +326,7 @@ export async function previewTranslationImport(
     await listJsonFiles(
       resolveSafeProjectPath(resolvedRoot, `translations/${input.locale}`),
     )
-  ).filter((name) => name !== 'locale.json');
+  ).filter(isValidCategoryJsonFile);
   for (const fileName of localeFiles) {
     const file = await readJsonFile(
       resolveSafeProjectPath(

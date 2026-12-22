@@ -39,17 +39,19 @@ Use this document to evaluate how well the coding agent follows the project deve
 
 ## Validation
 
-- [x] Automated tests pass (`vitest run`: 21 test files, 63 tests passed, including optional local real-ROM smoke test).
+- [x] Automated tests pass (`vitest run`: 23 test files, 75 tests passed, including optional local real-ROM and headless Snes9x libretro runtime smoke tests).
 - [x] Type checks or compiler checks pass, if applicable (`tsc --noEmit`: 0 errors, strict mode + `noUncheckedIndexedAccess`).
 - [x] Linting passes, if configured (`oxlint && oxfmt --check`: 0 warnings, 0 errors).
-- [x] Production/release build or package check passes (`npm run package` built main/preload/renderer bundles and Linux x64 Electron package; verified `app.asar` excludes `source/` and `builds/`).
+- [x] Production/release build or package check passes (`npm run package` and `npm run make` built main/preload/renderer bundles and Linux x64 ZIP distributable; verified `app.asar` excludes `source/` and `builds/`).
 - [x] Setup and usage instructions are documented and usable (`README.md`).
 - [x] Failures, limitations, or unresolved issues are clearly reported (see Review notes below).
 
 ## Review notes
 
-- **Verified End-to-End Against Real Local Artifacts:** `tests/local/realRomSmoke.test.ts` (skipped automatically on clean clones without `source/`) verified `Tactics Ogre (J) (V1.2).sfc`, rejected the pre-patched English 4 MiB ROM, applied `TO_CV2_v166.ips`, extracted >2,500 verified bank `$06` + CV2-extended entries, inserted translated English strings with bank `$06` relocation and SNES LoROM checksum recalculation, generated a BPS1 patch, and verified bit-for-bit patch reconstruction and re-extraction.
+- **Verified End-to-End Against Real Local Artifacts & Live Headless Snes9x:**
+  - `tests/local/realRomSmoke.test.ts` (skipped automatically on clean clones without `source/`) verified `Tactics Ogre (J) (V1.2).sfc`, rejected the pre-patched English 4 MiB ROM, applied `TO_CV2_v166.ips`, extracted all **8,382** verified Bank `$06`, CV2 fixed-stride, `$A3:8000` (`0..5621`) Mode 4 compressed menus/prompts/help/prologue/dialogue, and CV2 extended compressed help entries, inserted translations with Bank `$06` repacking, `< 0xF0` 20-slot single-byte Latin hook (`$81:C8BC -> $E3:C100`), Mode 4 relocation + safe dead-blob reclamation, SNES LoROM checksum recalculation, BPS1 round-trip verification, and `0`-mismatch re-extraction.
+  - `tests/local/emuSmoke.test.ts` and `npm run test:emu:compare` boot the compiled ROM headlessly in `snes9x_libretro.so` (1,250+ FPS, `snes9x_block_invalid_vram_access = disabled`), navigate Title -> 2nd Menu (`Tutorial / New Game`) -> Oracle Prompt -> Name Entry -> Name Confirm (`Denam` / `Yes / No`) -> Birthday Oracle -> Birthday Screen, and compare side-by-side against the untranslated CV2 baseline.
 - **Known Technical Limitations / Future Scope:**
-  1. **Compressed Help & Dialogue Scripts:** Compressed help text (`$39E500+`) and compressed event/dialogue scripts (`$3F0010+` and vanilla script banks) are isolated behind `ExtractionAdapter` / `InsertionAdapter` and clearly flagged by extraction warnings until their compression algorithm is reverse-engineered and added as an additional adapter stage.
-  2. **Variable-Width / Half-Width Latin Font:** Native Tactics Ogre / CV2 encodes Latin characters as 2-byte full-width (`0x01 xx`), capping 16–17 byte fixed-stride CV2 name slots to 7–8 characters unless a dedicated half-width/VWF font patch is authored and configured in `LocaleProfile`.
-  3. **Cross-OS Packaging & Headless UI:** Linux x64 packaging (`npm run package`) was verified directly on this Linux host; Windows x64 installer packaging (`MakerSquirrel` / `MakerZIP` on Windows) and interactive GUI launch should be verified on a desktop session / Windows host.
+  1. **Bank `$06` Tutorial Topic Titles (`$065C18–$065DBA`):** Safely preserved untouched during Bank `$06` repacking, but their separate pointer table is not yet extracted.
+  2. **Variable-Width / Half-Width Font:** The `< 0xF0` 20-slot single-byte compact Latin hook resolves Bank `$06` and fixed-stride CV2 byte limits cleanly; true proportional/half-width rendering (VWF) remains an optional future enhancement.
+  3. **Cross-OS Packaging & Renderer Component Tests:** Linux x64 packaging (`npm run make` ZIP) was verified on this Linux host; Windows x64 Squirrel packaging should be verified on Windows, and React views under `src/renderer/components/` are verified via strict TypeScript + Vite builds rather than DOM unit tests.

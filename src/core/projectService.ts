@@ -9,6 +9,7 @@ import {
   ProjectSchema,
   TranslationCategoryFileSchema,
   exportDomainJsonSchemas,
+  isValidCategoryJsonFile,
   type ExternalAppConfig,
   type GlossaryFile,
   type LocaleProfile,
@@ -240,7 +241,7 @@ export async function getProjectSummary(
       `translations/${locale}`,
     );
     const localeFiles = (await listJsonFiles(localeDir)).filter(
-      (name) => name !== 'locale.json',
+      isValidCategoryJsonFile,
     );
 
     for (const fileName of localeFiles) {

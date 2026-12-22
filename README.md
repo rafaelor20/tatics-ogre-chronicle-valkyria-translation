@@ -47,36 +47,39 @@ npm run check
 
 Individual commands:
 
-| Command              | Description                                                                               |
-| -------------------- | ----------------------------------------------------------------------------------------- |
-| `npm run typecheck`  | Run strict TypeScript checks (`tsc --noEmit`).                                            |
-| `npm run lint`       | Run `oxlint` and verify formatting with `oxfmt --check`.                                  |
-| `npm run lint:fix`   | Auto-fix lint issues and format files (`oxlint --fix && oxfmt --write`).                  |
-| `npm run format`     | Format source and config files with `oxfmt --write`.                                      |
-| `npm test`           | Run Vitest unit/integration tests once (`vitest run`).                                    |
-| `npm run test:watch` | Run Vitest in watch mode.                                                                 |
-| `npm run package`    | Build production Vite bundles and package the Electron app into `out/`.                   |
-| `npm run make`       | Build platform distributables (ZIP, Squirrel/Windows, DEB/RPM on Linux) into `out/make/`. |
+| Command                    | Description                                                                           |
+| -------------------------- | ------------------------------------------------------------------------------------- |
+| `npm run typecheck`        | Run strict TypeScript checks (`tsc --noEmit`).                                        |
+| `npm run lint`             | Run `oxlint` and verify formatting with `oxfmt --check`.                              |
+| `npm run lint:fix`         | Auto-fix lint issues and format files (`oxlint --fix && oxfmt --write`).              |
+| `npm run format`           | Format source and config files with `oxfmt --write`.                                  |
+| `npm test`                 | Run Vitest unit/integration tests once (`vitest run`).                                |
+| `npm run test:watch`       | Run Vitest in watch mode.                                                             |
+| `npm run test:emu`         | Run headless Snes9x libretro runtime smoke test on the latest compiled ROM.           |
+| `npm run test:emu:compare` | Run side-by-side JP (untranslated CV2) vs. translated ROM comparison in Snes9x.       |
+| `npm run package`          | Build production Vite bundles and package the Electron app into `out/`.               |
+| `npm run make`             | Build platform distributables (ZIP, Squirrel/Windows, DEB/RPM when host tools exist). |
 
 ## Repository Structure
 
-| File / Directory                                                 | Purpose                                                                                                                                         |
-| ---------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| `src/core/`                                                      | Pure TypeScript domain models, schemas, validation, interchange, and sync logic (Electron-free).                                                |
-| `src/adapters/`                                                  | Isolated SNES ROM inspector, pure TypeScript IPS/BPS1 patchers, TO_CV2 text codec, extraction/insertion adapters, and safe external app runner. |
-| `src/main/`                                                      | Electron main process, IPC handlers, atomic project file storage, and logging.                                                                  |
-| `src/preload/`                                                   | Minimal hardened `contextBridge` API (`contextIsolation: true`, `nodeIntegration: false`, `sandbox: true`).                                     |
-| `src/renderer/`                                                  | React + Vite desktop user interface.                                                                                                            |
-| `tests/`                                                         | Deterministic Vitest unit and integration tests using synthetic fixtures (no copyrighted ROMs).                                                 |
-| [docs/PRODUCT_SPEC.md](docs/PRODUCT_SPEC.md)                     | Product goals, domain data model, functional behavior, UX/DX, and out-of-scope boundaries.                                                      |
-| [docs/TECHNICAL_REQUIREMENTS.md](docs/TECHNICAL_REQUIREMENTS.md) | Architecture, verified ROM/mod facts, open research items, contracts, security, and testing strategy.                                           |
-| [docs/TECHNICAL_DISCOVERY.md](docs/TECHNICAL_DISCOVERY.md)       | Verified Milestone 0 binary analysis of Tactics Ogre v1.2, `TO_CV2_v166.ips`, character tables, and free space.                                 |
-| [docs/USER_STORIES.md](docs/USER_STORIES.md)                     | Testable user stories and acceptance criteria covering every in-scope capability.                                                               |
-| [docs/DEVELOPMENT_PLAN.md](docs/DEVELOPMENT_PLAN.md)             | Sequential milestones from Milestone 0 through Milestone 9.                                                                                     |
-| [docs/AGENT_EVALUATION.md](docs/AGENT_EVALUATION.md)             | Audit checklist for process adherence and code quality.                                                                                         |
-| [GEMINI.md](GEMINI.md)                                           | Permanent engineering rules (workflow, CLI-first scaffolding, testing discipline, scope control).                                               |
-| `source/` _(gitignored)_                                         | Local user-provided base ROM and Chronicle Valkyria 1.66 files (never committed or packaged).                                                   |
-| `builds/` _(gitignored)_                                         | Local compiled test ROMs (never committed or packaged).                                                                                         |
+| File / Directory                                                 | Purpose                                                                                                                                                                                           |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `src/core/`                                                      | Pure TypeScript domain models, schemas, validation, interchange, and sync logic (Electron-free).                                                                                                  |
+| `src/adapters/`                                                  | Isolated SNES ROM inspector, pure TypeScript IPS/BPS1 patchers, TO_CV2 text & Mode 4 LZSS codecs, extraction/insertion adapters (with `< 0xF0` compact Latin hook), and safe external app runner. |
+| `src/main/`                                                      | Electron main process, IPC handlers, atomic project file storage, and logging.                                                                                                                    |
+| `src/preload/`                                                   | Minimal hardened `contextBridge` API (`contextIsolation: true`, `nodeIntegration: false`, `sandbox: true`).                                                                                       |
+| `src/renderer/`                                                  | React + Vite desktop user interface.                                                                                                                                                              |
+| `scripts/`                                                       | Headless Libretro (`snes9x_libretro.so`) emulator smoke runner (`emu_runner.py`) and JP-vs-EN A/B visual diff runner (`emu_compare.py`).                                                          |
+| `tests/`                                                         | Deterministic Vitest unit/integration tests plus optional local real-ROM and headless Snes9x smoke suites (no copyrighted ROMs committed).                                                        |
+| [docs/PRODUCT_SPEC.md](docs/PRODUCT_SPEC.md)                     | Product goals, domain data model, functional behavior, UX/DX, and out-of-scope boundaries.                                                                                                        |
+| [docs/TECHNICAL_REQUIREMENTS.md](docs/TECHNICAL_REQUIREMENTS.md) | Architecture, verified ROM/mod facts, open research items, contracts, security, and testing strategy.                                                                                             |
+| [docs/TECHNICAL_DISCOVERY.md](docs/TECHNICAL_DISCOVERY.md)       | Verified Milestone 0 binary analysis of Tactics Ogre v1.2, `TO_CV2_v166.ips`, character tables, and free space.                                                                                   |
+| [docs/USER_STORIES.md](docs/USER_STORIES.md)                     | Testable user stories and acceptance criteria covering every in-scope capability.                                                                                                                 |
+| [docs/DEVELOPMENT_PLAN.md](docs/DEVELOPMENT_PLAN.md)             | Sequential milestones from Milestone 0 through Milestone 9.                                                                                                                                       |
+| [docs/AGENT_EVALUATION.md](docs/AGENT_EVALUATION.md)             | Audit checklist for process adherence and code quality.                                                                                                                                           |
+| [GEMINI.md](GEMINI.md)                                           | Permanent engineering rules (workflow, CLI-first scaffolding, testing discipline, scope control).                                                                                                 |
+| `source/` _(gitignored)_                                         | Local user-provided base ROM and Chronicle Valkyria 1.66 files (never committed or packaged).                                                                                                     |
+| `builds/` _(gitignored)_                                         | Local compiled test ROMs (never committed or packaged).                                                                                                                                           |
 
 ## Current Progress
 

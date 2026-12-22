@@ -9,6 +9,7 @@ import {
   ProjectSchema,
   TranslationCategoryFileSchema,
   TranslationEntrySchema,
+  isValidCategoryJsonFile,
   type LocaleProfile,
   type SourceTextEntry,
   type TextCategory,
@@ -330,7 +331,7 @@ export async function queryTranslationEntries(
 
   const extractedFiles = await listJsonFiles(extractedDir);
   const translationFiles = (await listJsonFiles(localeDir)).filter(
-    (name) => name !== 'locale.json',
+    isValidCategoryJsonFile,
   );
 
   const sourceByCategory = new Map<

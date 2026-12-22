@@ -5,6 +5,7 @@ import {
   TO_CV2_DICT_SIZE,
   buildMode4DictionaryIndex,
   compressToCv2Mode4,
+  decompressToCv2Mode4,
   hasToCv2Mode4Dictionary,
   type Mode4DictionaryIndex,
 } from './toCv2Compression';
@@ -96,6 +97,97 @@ const COMPRESSED_FREE_REGIONS: ReadonlyArray<{
   { start: 0x39a4b0, end: 0x39e000 }, //  15,184 bytes ($F3:A4B0..$F3:DFFF)
   { start: 0x3a152f, end: 0x3a4000 }, //  10,961 bytes ($F4:952F..$F4:BFFF)
 ];
+
+// All verified 24-bit LoROM Mode 4 pointer tables scanned before dead-blob reclamation.
+const KNOWN_MODE4_POINTER_TABLES: ReadonlyArray<{
+  readonly start: number;
+  readonly count: number;
+}> = [
+  { start: 0x118000, count: 5622 }, // $A3:8000 master compressed text table
+  { start: 0x300c20, count: 47 }, // CV2 extended class help
+  { start: 0x31a0a3, count: 39 }, // CV2 extended item help
+  { start: 0x39e200, count: 101 }, // CV2 extended CC help
+];
+
+function readLoromPtr24(rom: Uint8Array, ptrPc: number): number | null {
+  if (ptrPc < 0 || ptrPc + 3 > rom.length) return null;
+  const lo = rom[ptrPc] ?? 0;
+  const hi = rom[ptrPc + 1] ?? 0;
+  const bank = rom[ptrPc + 2] ?? 0;
+  const addr = lo | (hi << 8);
+  if (bank < 0x80 || addr < 0x8000) return null;
+  const pc = ((bank & 0x7f) << 15) | (addr & 0x7fff);
+  return pc + 2 <= rom.length ? pc : null;
+}
+
+/**
+ * Safely collects exact byte ranges of replaced Mode 4 compressed streams that are no
+ * longer referenced by ANY remaining pointer across all verified Mode 4 tables.
+ * Used as fallback storage after primary 0x00 free banks so 100% full-script
+ * localizations (all 8,382 entries) fit comfortably inside the 4 MiB SNES LoROM.
+ */
+function collectReclaimableMode4Regions(
+  rom: Uint8Array,
+  replacedPointerPcs: ReadonlySet<number>,
+): Array<{ readonly start: number; readonly end: number }> {
+  const liveTargets = new Set<number>();
+  const candidateTargets = new Set<number>();
+
+  for (const table of KNOWN_MODE4_POINTER_TABLES) {
+    for (let i = 0; i < table.count; i += 1) {
+      const ptrPc = table.start + i * 3;
+      const targetPc = readLoromPtr24(rom, ptrPc);
+      if (targetPc === null) continue;
+      if (replacedPointerPcs.has(ptrPc)) {
+        candidateTargets.add(targetPc);
+      } else {
+        liveTargets.add(targetPc);
+      }
+    }
+  }
+
+  for (const ptrPc of replacedPointerPcs) {
+    const targetPc = readLoromPtr24(rom, ptrPc);
+    if (targetPc !== null && !liveTargets.has(targetPc)) {
+      candidateTargets.add(targetPc);
+    }
+  }
+
+  const rawRegions: Array<{ start: number; end: number }> = [];
+  for (const targetPc of candidateTargets) {
+    if (liveTargets.has(targetPc)) continue;
+    try {
+      const { compressedLength } = decompressToCv2Mode4(
+        rom,
+        targetPc,
+        TO_CV2_DICT_HEADER_PC,
+      );
+      if (compressedLength <= 0) continue;
+      const endPc = targetPc + compressedLength;
+      // Never reclaim a region that crosses a 32 KiB SNES bank or overlaps primary free regions
+      if (targetPc >> 15 !== (endPc - 1) >> 15) continue;
+      const overlapsPrimary = COMPRESSED_FREE_REGIONS.some(
+        (r) => targetPc < r.end && endPc > r.start,
+      );
+      if (overlapsPrimary) continue;
+      rawRegions.push({ start: targetPc, end: endPc });
+    } catch {
+      // Ignore non-Mode-4 or invalid original targets
+    }
+  }
+
+  rawRegions.sort((a, b) => a.start - b.start);
+  const merged: Array<{ start: number; end: number }> = [];
+  for (const reg of rawRegions) {
+    const prev = merged[merged.length - 1];
+    if (prev && prev.end >= reg.start && prev.start >> 15 === reg.start >> 15) {
+      prev.end = Math.max(prev.end, reg.end);
+    } else {
+      merged.push({ start: reg.start, end: reg.end });
+    }
+  }
+  return merged;
+}
 
 // $81:C8BC (PC 0x00C8BC): master character decoder entry in Tactics Ogre (J) v1.2 + TO_CV2 v1.66
 export const COMPACT_LATIN_HOOK_SITE_PC = 0x00c8bc;
@@ -511,13 +603,32 @@ export class ToCv2InsertionAdapter implements InsertionAdapter {
         lenBits,
       );
 
+      const replacedPointerPcs = new Set(
+        compressedReplacements.map((item) => item.pointerPc),
+      );
+      const reclaimedRegions = collectReclaimableMode4Regions(
+        rom,
+        replacedPointerPcs,
+      );
+      const allocationRegions = [
+        ...COMPRESSED_FREE_REGIONS,
+        ...reclaimedRegions,
+      ];
+
       let freeRegionIdx = 0;
-      let cursor = COMPRESSED_FREE_REGIONS[0]?.start ?? 0x34a400;
+      let cursor = allocationRegions[0]?.start ?? 0x34a400;
       let usedCompressedBytes = 0;
-      const totalCompressedCapacity = COMPRESSED_FREE_REGIONS.reduce(
+      let usedReclaimedBytes = 0;
+      const primaryCompressedCapacity = COMPRESSED_FREE_REGIONS.reduce(
         (sum, r) => sum + (r.end - r.start),
         0,
       );
+      const reclaimedCapacity = reclaimedRegions.reduce(
+        (sum, r) => sum + (r.end - r.start),
+        0,
+      );
+      const totalCompressedCapacity =
+        primaryCompressedCapacity + reclaimedCapacity;
       const dedupCompressedPc = new Map<string, number>();
 
       const allocateCompressedBlob = (
@@ -530,8 +641,8 @@ export class ToCv2InsertionAdapter implements InsertionAdapter {
           return existingPc;
         }
 
-        while (freeRegionIdx < COMPRESSED_FREE_REGIONS.length) {
-          const region = COMPRESSED_FREE_REGIONS[freeRegionIdx];
+        while (freeRegionIdx < allocationRegions.length) {
+          const region = allocationRegions[freeRegionIdx];
           if (!region) break;
           if (cursor < region.start) {
             cursor = region.start;
@@ -544,6 +655,9 @@ export class ToCv2InsertionAdapter implements InsertionAdapter {
             rom.set(blob, targetPc);
             cursor += blob.length;
             usedCompressedBytes += blob.length;
+            if (freeRegionIdx >= COMPRESSED_FREE_REGIONS.length) {
+              usedReclaimedBytes += blob.length;
+            }
             dedupCompressedPc.set(key, targetPc);
             return targetPc;
           }
@@ -554,7 +668,7 @@ export class ToCv2InsertionAdapter implements InsertionAdapter {
           }
 
           freeRegionIdx += 1;
-          const nextRegion = COMPRESSED_FREE_REGIONS[freeRegionIdx];
+          const nextRegion = allocationRegions[freeRegionIdx];
           if (nextRegion) {
             cursor = nextRegion.start;
           }
@@ -577,7 +691,7 @@ export class ToCv2InsertionAdapter implements InsertionAdapter {
       }
 
       logs.push(
-        `Relocated ${compressedReplacements.length} Mode 4 compressed entries (${dedupCompressedPc.size} unique blobs, ${usedCompressedBytes}/${totalCompressedCapacity} bytes used in CV2 free banks).`,
+        `Relocated ${compressedReplacements.length} Mode 4 compressed entries (${dedupCompressedPc.size} unique blobs, ${usedCompressedBytes}/${primaryCompressedCapacity} primary bytes + ${usedReclaimedBytes}/${reclaimedCapacity} reclaimed bytes).`,
       );
     }
 

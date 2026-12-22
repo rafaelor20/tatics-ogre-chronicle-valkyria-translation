@@ -2,13 +2,19 @@ import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
-import { createProject } from '../../src/core/projectService';
+import {
+  createProject,
+  getProjectSummary,
+} from '../../src/core/projectService';
 import {
   CURRENT_SCHEMA_VERSION,
   type LocaleProfile,
 } from '../../src/core/schemas';
 import { sha256Utf8, writeJsonAtomic } from '../../src/core/storage';
-import { updateLocaleProfile } from '../../src/core/translationService';
+import {
+  queryTranslationEntries,
+  updateLocaleProfile,
+} from '../../src/core/translationService';
 import { runProjectValidation } from '../../src/core/validationService';
 
 const tempDirs: string[] = [];
@@ -171,5 +177,71 @@ describe('validationService', () => {
     const report = await runProjectValidation(root, { locale: 'en' });
     expect(report.buildable).toBe(false);
     expect(report.issues.some((i) => i.code === 'SCHEMA_INVALID')).toBe(true);
+  });
+
+  it('ignores stray non-category JSON files in translations/<locale>/ and validates fixed-stride byte limits using compact Latin encoding', async () => {
+    const root = await seedValidationProject();
+
+    // Stray exported files placed inside translations/en/ should be ignored cleanly across all core services
+    await writeJsonAtomic(
+      path.join(root, 'translations', 'en', 'glossary.json'),
+      { schemaVersion: 1, terms: [] },
+    );
+    await writeJsonAtomic(
+      path.join(root, 'translations', 'en', 'translations-en.json'),
+      { locale: 'en', entries: [] },
+    );
+
+    await writeJsonAtomic(
+      path.join(root, 'translations', 'en', 'classes.json'),
+      {
+        schemaVersion: CURRENT_SCHEMA_VERSION,
+        locale: 'en',
+        category: 'classes',
+        entries: [
+          {
+            // "Black Knight" = 14 compact bytes <= 16 (would falsely fail under 2-byte-only 22B check)
+            entryId: 'classes.cv2.00cf',
+            locale: 'en',
+            translatedText: 'Black Knight',
+            status: 'translated',
+            sourceHashAtTranslation: sha256Utf8('classes.cv2.00cf|パラディン'),
+            updatedAt: '2026-12-21T19:05:00.000Z',
+          },
+          {
+            // Truly overflows 16 compact bytes even with compact Latin
+            entryId: 'classes.cv2.00d0',
+            locale: 'en',
+            translatedText: '[VAR:PROTAGONIST] Super Grand Knight',
+            status: 'translated',
+            sourceHashAtTranslation: sha256Utf8(
+              'classes.cv2.00d0|[VAR:PROTAGONIST]の騎士',
+            ),
+            updatedAt: '2026-12-21T19:05:00.000Z',
+          },
+        ],
+      },
+    );
+
+    const summary = await getProjectSummary(root);
+    expect(summary.locales.en?.totalEntries).toBe(2);
+
+    const queried = await queryTranslationEntries(root, { locale: 'en' });
+    expect(queried.total).toBe(2);
+
+    const report = await runProjectValidation(root, { locale: 'en' });
+    expect(report.issues.some((i) => i.code === 'SCHEMA_INVALID')).toBe(false);
+    expect(
+      report.issues.some(
+        (i) =>
+          i.entryId === 'classes.cv2.00cf' && i.code === 'BYTE_LIMIT_EXCEEDED',
+      ),
+    ).toBe(false);
+    expect(
+      report.issues.some(
+        (i) =>
+          i.entryId === 'classes.cv2.00d0' && i.code === 'BYTE_LIMIT_EXCEEDED',
+      ),
+    ).toBe(true);
   });
 });

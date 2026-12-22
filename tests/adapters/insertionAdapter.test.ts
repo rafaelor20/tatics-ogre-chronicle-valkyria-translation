@@ -264,4 +264,53 @@ describe('ToCv2InsertionAdapter', () => {
       'Ｐａｌａｄｉｎ\nＨｏｌｙ　Ｋｎｉｇｈｔ',
     );
   });
+
+  it('preserves shared Mode 4 blobs referenced by unreplaced pointers while reclaiming unreferenced replaced blobs', () => {
+    const { baseRomBytes, cv2RomBytes } = makeTestRoms();
+    cv2RomBytes.set(ORIGINAL_C8BC_PROLOGUE, COMPACT_LATIN_HOOK_SITE_PC);
+    baseRomBytes[TO_CV2_DICT_HEADER_PC] = 0x04;
+    baseRomBytes[TO_CV2_DICT_HEADER_PC + 1] = 0x03;
+    cv2RomBytes[TO_CV2_DICT_HEADER_PC] = 0x04;
+    cv2RomBytes[TO_CV2_DICT_HEADER_PC + 1] = 0x03;
+
+    const writePtr24 = (rom: Uint8Array, ptrPc: number, targetPc: number) => {
+      const bank = 0x80 | (targetPc >> 15);
+      const addr = 0x8000 | (targetPc & 0x7fff);
+      rom[ptrPc] = addr & 0xff;
+      rom[ptrPc + 1] = (addr >> 8) & 0xff;
+      rom[ptrPc + 2] = bank;
+    };
+
+    // Two $A3:8000 pointers (44 and 45) pointing to the SAME original Japanese blob at $271E0A
+    const sharedBlob = compressToCv2Mode4(
+      encodeToCv2Text('共有テキスト').bytes,
+    );
+    baseRomBytes.set(sharedBlob, 0x271e0a);
+    cv2RomBytes.set(sharedBlob, 0x271e0a);
+    writePtr24(baseRomBytes, 0x118000 + 44 * 3, 0x271e0a);
+    writePtr24(cv2RomBytes, 0x118000 + 44 * 3, 0x271e0a);
+    writePtr24(baseRomBytes, 0x118000 + 45 * 3, 0x271e0a);
+    writePtr24(cv2RomBytes, 0x118000 + 45 * 3, 0x271e0a);
+
+    const extractor = new ToCv2ExtractionAdapter();
+    const extracted = extractor.extract({ baseRomBytes, cv2RomBytes });
+    const entry44 = extracted.entries.find((e) => e.id === 'menus.a3.0044')!;
+
+    // Replace ONLY entry 44; entry 45 still references $271E0A -> must NOT reclaim or clobber $271E0A!
+    const inserter = new ToCv2InsertionAdapter();
+    const inserted = inserter.insert({
+      cv2RomBytes,
+      entries: [{ source: entry44, translatedText: 'Updated Menu' }],
+    });
+
+    const reextracted = extractor.extract({
+      baseRomBytes,
+      cv2RomBytes: inserted.romBytes,
+    });
+    const reById = new Map(reextracted.entries.map((e) => [e.id, e]));
+    expect(reById.get('menus.a3.0044')?.sourceText).toBe(
+      'Ｕｐｄａｔｅｄ　Ｍｅｎｕ',
+    );
+    expect(reById.get('menus.a3.0045')?.sourceText).toBe('共有テキスト');
+  });
 });

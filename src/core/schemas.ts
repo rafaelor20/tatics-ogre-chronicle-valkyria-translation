@@ -31,6 +31,14 @@ export const TextCategorySchema = z.enum([
   'uncategorized',
 ]);
 
+const VALID_CATEGORY_JSON_FILES = new Set<string>(
+  TextCategorySchema.options.map((category) => `${category}.json`),
+);
+
+export function isValidCategoryJsonFile(fileName: string): boolean {
+  return VALID_CATEGORY_JSON_FILES.has(fileName);
+}
+
 export const TextOriginSchema = z.enum(['vanilla', 'mod_cv2', 'mod_modified']);
 
 export const TranslationStatusSchema = z.enum([

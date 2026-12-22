@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {
+  encodeCompactLocalizedToCv2Text,
   encodeLocalizedToCv2Text,
   extractControlCodes,
 } from '../adapters/toCv2TextCodec';
@@ -8,8 +9,8 @@ import { openProject } from './projectService';
 import {
   ExtractedCategoryFileSchema,
   LocaleProfileSchema,
-  TextCategorySchema,
   TranslationCategoryFileSchema,
+  isValidCategoryJsonFile,
   type LocaleProfile,
   type SourceTextEntry,
   type TextCategory,
@@ -143,11 +144,8 @@ export async function runProjectValidation(
     resolvedRoot,
     `translations/${input.locale}`,
   );
-  const validCategoryFiles = new Set(
-    TextCategorySchema.options.map((cat) => `${cat}.json`),
-  );
-  const translationFiles = (await listJsonFiles(localeDir)).filter((name) =>
-    validCategoryFiles.has(name),
+  const translationFiles = (await listJsonFiles(localeDir)).filter(
+    isValidCategoryJsonFile,
   );
 
   const transByCategory = new Map<
@@ -307,7 +305,7 @@ export async function runProjectValidation(
         }
       }
 
-      // Byte limit validation
+      // Byte limit validation (matches ToCv2InsertionAdapter's 20-slot <0xF0 compact Latin encoding)
       const maxBytes =
         source.constraints?.maxBytes ??
         localeProfile?.textLimits.defaultMaxBytes;
@@ -317,8 +315,8 @@ export async function runProjectValidation(
       ) {
         const encodedBytes = allowedCharSet
           ? new TextEncoder().encode(translatedText).length
-          : encodeLocalizedToCv2Text(translatedText, { allowNewline }).bytes
-              .length;
+          : encodeCompactLocalizedToCv2Text(translatedText, { allowNewline })
+              .bytes.length;
         if (encodedBytes > maxBytes) {
           pushIssue({
             severity: 'error',

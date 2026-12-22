@@ -7,8 +7,8 @@
       "sourceHashAtTranslation": "4e32db3c88ad08762d8657d08af54bff482f9af166e0391558b0e7f7233fbc95",
       "status": "translated",
       "translatedText": "Astrologer Warren\nWhat do you wish to know?\nPlease select a topic.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0026",
@@ -16,8 +16,8 @@
       "sourceHashAtTranslation": "682232ede7aa2a2d59653e495d67b818826abc28d66f638d1f6426d39ef8a97f",
       "status": "translated",
       "translatedText": "Astrologer Warren\nHere is the standing\nof [18:06].",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0027",
@@ -25,8 +25,8 @@
       "sourceHashAtTranslation": "eeace49bb529a0c5c7cfb7d85f80c7a3ed4537348d05831c8923d0f424b9ff9d",
       "status": "translated",
       "translatedText": "Astrologer Warren\nHere is the information\non 『[18:08]』.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0039",
@@ -34,8 +34,8 @@
       "sourceHashAtTranslation": "d726212e3bd15f1101efddd8b9582e40cc275031eaf360b805404f576e10dd54",
       "status": "translated",
       "translatedText": "…………………………………………………",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0066",
@@ -43,8 +43,8 @@
       "sourceHashAtTranslation": "3db9401cfbcbba205a5134e97d2b7eca855d02618be5ad83f65438951b4b0815",
       "status": "translated",
       "translatedText": "Select a destination tile.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0067",
@@ -52,8 +52,8 @@
       "sourceHashAtTranslation": "682c065fc11acb932469d33809267e034ef370ef004a958d67e111022940a947",
       "status": "translated",
       "translatedText": "Equipped items and spells\nwill be sent to stock.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0068",
@@ -61,8 +61,8 @@
       "sourceHashAtTranslation": "cf1086b865a9d5797454b16890032b3da9841083d49ce0edbb7cd02416cb6832",
       "status": "translated",
       "translatedText": "Confirm move. Use L/R or\nD-pad to set facing first.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0069",
@@ -70,8 +70,8 @@
       "sourceHashAtTranslation": "d9f404a0a491a831677a9e583c576d713686ece8662c28d0c8ff626b80252bc3",
       "status": "translated",
       "translatedText": "Select an item to use.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0070",
@@ -79,8 +79,8 @@
       "sourceHashAtTranslation": "e30bf21e1472cbe3e6c2ea652baa1a6e5d5d915cfe855949f368655d81d3ee13",
       "status": "translated",
       "translatedText": "Select a target.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0071",
@@ -88,8 +88,8 @@
       "sourceHashAtTranslation": "c88475b4e963c003086dfea1fa7bc08476599a183b1dc4db5bbbcc674415cf8d",
       "status": "translated",
       "translatedText": "Target this unit.\nIs this OK?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0072",
@@ -97,8 +97,8 @@
       "sourceHashAtTranslation": "1e0372789a90e22d566f4785290cf137f0244681482bf1fab5d31a03d7877e18",
       "status": "translated",
       "translatedText": "Target this tile.\nIs this OK?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0073",
@@ -106,8 +106,8 @@
       "sourceHashAtTranslation": "835c605ce1a78aba3b579af3121b036f9c04b52cc48922ae0f68116b45b5c6ac",
       "status": "translated",
       "translatedText": "Use 『[18:08]』.\nIs this OK?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0074",
@@ -115,8 +115,8 @@
       "sourceHashAtTranslation": "62d71351b84046cdce5f81aa9d45b5ff7afbc5b02c32fc691600c3a5f4b40c18",
       "status": "translated",
       "translatedText": "Select a unit to target.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0075",
@@ -124,8 +124,8 @@
       "sourceHashAtTranslation": "a88eb3e3452c2aecd298808885d4f598cabd7c3a1ee61f0755c77fa663ca569c",
       "status": "translated",
       "translatedText": "Select a unit to revive.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0076",
@@ -133,8 +133,8 @@
       "sourceHashAtTranslation": "084fb2210187b69e4620c9006f59878ffe21df72a7e9c2e47786aace31c0739d",
       "status": "translated",
       "translatedText": "Support this unit.\nIs this OK?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0077",
@@ -142,8 +142,8 @@
       "sourceHashAtTranslation": "dc94a6f9075c0da5492f475d447cfd348ea1f35d5e4da0b845e317babae1b734",
       "status": "translated",
       "translatedText": "Move to this tile.\nIs this OK?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0078",
@@ -151,8 +151,8 @@
       "sourceHashAtTranslation": "7bcffc8744aa28f162228ba813807493e9ab89abb3ae2acdbe6eb1d8df5f479f",
       "status": "translated",
       "translatedText": "Persuade this unit to\njoin you?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0079",
@@ -160,8 +160,8 @@
       "sourceHashAtTranslation": "ddecee03c6e63bf0443876c0c2c2d0dd8a7cce753885d64a35669e85531de2ac",
       "status": "translated",
       "translatedText": "End this unit turn now.\nIs this OK?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0080",
@@ -169,8 +169,8 @@
       "sourceHashAtTranslation": "2959afd891a06c3ff296ee22fd8dbbd1723ceb4670de6eabcbdbb0532d87540b",
       "status": "translated",
       "translatedText": "Sending to stock.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0081",
@@ -178,8 +178,8 @@
       "sourceHashAtTranslation": "64bde061b50652ced9bf426e746ee52ded1cb960f220018645f2f78cb158fde9",
       "status": "translated",
       "translatedText": "Target unit is out of\nrange. Proceed?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0082",
@@ -187,8 +187,8 @@
       "sourceHashAtTranslation": "6e47e6f88568356e7fd6808156726edc166de0ce6ecb5a75e1ea9af86265263c",
       "status": "translated",
       "translatedText": "Target tile is out of\nrange. Proceed?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0083",
@@ -196,8 +196,8 @@
       "sourceHashAtTranslation": "2b42ea9fb8879cdcbb2b1130e8eeddaf56cc7621c6823eedbc6c38d0cea74492",
       "status": "translated",
       "translatedText": "Cannot move there.\nPick a tile within range.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0084",
@@ -205,8 +205,8 @@
       "sourceHashAtTranslation": "f942fd8b233f1f659ae80f4fc578a8e432a90dd6dd7ca92c56388f601b33d99e",
       "status": "translated",
       "translatedText": "Cannot move onto a tile\noccupied by another unit.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0085",
@@ -214,8 +214,8 @@
       "sourceHashAtTranslation": "780e21f8ccd5f2b5df2d595d5f40c8696fa2ecaa260c28c305f1b8b808b13f25",
       "status": "translated",
       "translatedText": "Target is out of range.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0086",
@@ -223,8 +223,8 @@
       "sourceHashAtTranslation": "c50650a3860915fd7dc4d4e37fd46379009b003a97084df6f1db9d337133f503",
       "status": "translated",
       "translatedText": "Not enough MP to cast\nthis spell.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0087",
@@ -232,8 +232,8 @@
       "sourceHashAtTranslation": "6b9ba4d62390c67dfed76a07be67ea572ab37891eeb79d9e60906f071b649c6b",
       "status": "translated",
       "translatedText": "Not enough MP to cast\nthe selected spell.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0088",
@@ -241,8 +241,8 @@
       "sourceHashAtTranslation": "c3c2d837d8dd86407304768100fddfc2368743b7f11a94ebcb73d46c68cdf62a",
       "status": "translated",
       "translatedText": "Movement type prevents\nmoving to that tile.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0089",
@@ -250,8 +250,8 @@
       "sourceHashAtTranslation": "3d1c55eed5ec1dd6f68401009ce83a8c2cb4b9eb94674871427f3de66979d4bb",
       "status": "translated",
       "translatedText": "No fallen allies present.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0090",
@@ -259,8 +259,8 @@
       "sourceHashAtTranslation": "10207d4f60475955acf238d3c2dad503225ded0c14dd1c88badd6d7e95fd665d",
       "status": "translated",
       "translatedText": "Nothing happened.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0091",
@@ -268,8 +268,8 @@
       "sourceHashAtTranslation": "9b2473052c9dbf8716e3141e3109016cd710628647257b1b586f1a7eac25aae3",
       "status": "translated",
       "translatedText": "Target must be a unit.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0092",
@@ -277,8 +277,8 @@
       "sourceHashAtTranslation": "e18984c5c6abb4abf3d891c97b9e5bf58f8a26fbad9d07c7b351ed78305940a3",
       "status": "translated",
       "translatedText": "Target must be an enemy\nunit.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0093",
@@ -286,8 +286,8 @@
       "sourceHashAtTranslation": "6e75cd1a50fc09355addaa4142b078f1aa530ff521e299722df7d285fc5d2474",
       "status": "translated",
       "translatedText": "[18:09] stopped using\n[18:08].",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0094",
@@ -295,8 +295,8 @@
       "sourceHashAtTranslation": "303662ec1a7edbacc1af9fc9efa30574e6ab09c3cfc4b130993d1cf56a1c9c8f",
       "status": "translated",
       "translatedText": "Found gold worth [1C:10]\nGoth. Added to war funds.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0095",
@@ -304,8 +304,8 @@
       "sourceHashAtTranslation": "8031f7a4c001fd3340580883f1a00e333fdfa55f1a0ef428dfa92f61813404d8",
       "status": "translated",
       "translatedText": "Cannot use this command\nwith no items held.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0096",
@@ -313,8 +313,8 @@
       "sourceHashAtTranslation": "7d7c26ee6c768f85b0dd3ba933f12972be6ae99ff4a19557eed2ac499837f5cc",
       "status": "translated",
       "translatedText": "Persuasion succeeded.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0097",
@@ -322,8 +322,8 @@
       "sourceHashAtTranslation": "fb4eb493262a5cc734138732507118e02c7e66312080f7414eb4c7f350b94281",
       "status": "translated",
       "translatedText": "Suspend the game now.\nIs this OK?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0098",
@@ -331,8 +331,8 @@
       "sourceHashAtTranslation": "89830ff69f9354a9df3e07ed3a6c9cd1486ad321b713361480a424ebcc708c80",
       "status": "translated",
       "translatedText": "Suspending game. This save\ncan be resumed repeatedly.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0099",
@@ -340,8 +340,8 @@
       "sourceHashAtTranslation": "c0b31c4f0278c078568569cfce48040474701314bda4d038a19b3ba26ee669f2",
       "status": "translated",
       "translatedText": "Bag held 『[18:08]』.\nEquip it now?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0100",
@@ -349,8 +349,8 @@
       "sourceHashAtTranslation": "7d28050a4c0d5e7836b5d881c085d94331dcc9a1386335dea28bbcb477f0ff66",
       "status": "translated",
       "translatedText": "Found buried 『[18:08]』.\nSending to stock.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0101",
@@ -358,8 +358,8 @@
       "sourceHashAtTranslation": "793d7e8c542a343b741b0e317f75c9d1ecd87d34cc2e6bac59ed177b30651c6c",
       "status": "translated",
       "translatedText": "Bag held 『[18:08]』.\nSending to stock.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0102",
@@ -367,8 +367,8 @@
       "sourceHashAtTranslation": "061af63830ccba27d108f32e5b1bdbc47fe34abdb132b546f6bb0c91db3d5a9a",
       "status": "translated",
       "translatedText": "Max [18:08] held.\nSold for [1C:10] Goth.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0103",
@@ -376,8 +376,8 @@
       "sourceHashAtTranslation": "ff88736f9a726847748f536b7cdd6b413c7cc9f13e7765f6218306eaf9ca38e4",
       "status": "translated",
       "translatedText": "Buried treasure: 『[18:08]』.\nEquip it now?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0104",
@@ -385,8 +385,8 @@
       "sourceHashAtTranslation": "23f37098c30696209c32d41cd952d8b6c5396b18604400e0d84c492c626091b0",
       "status": "translated",
       "translatedText": "Found 『[18:08]』.\n[18:08]: [1C:10] pts [18:08].",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0105",
@@ -394,8 +394,8 @@
       "sourceHashAtTranslation": "1917426eafc56464caffd11ecec4367d2f957290ea85362396648fe0251bbc41",
       "status": "translated",
       "translatedText": "The bag was empty.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0106",
@@ -403,8 +403,8 @@
       "sourceHashAtTranslation": "0b913e4ccfc9dd2b662c0ac08343a394efe6baf55f1658d321ba9f47f2150b27",
       "status": "translated",
       "translatedText": "Sending to stock.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0107",
@@ -412,8 +412,8 @@
       "sourceHashAtTranslation": "eb5e30463e2d89fa0fd48d7dd5457ca099fc404d62bb7afde7b86963e4b47e1d",
       "status": "translated",
       "translatedText": "That item is out of stock.\nChoose another item.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0108",
@@ -421,8 +421,8 @@
       "sourceHashAtTranslation": "2ba7670749fbbf163741cafe5c9d4788e5df3f347a91fcefcf59eb6fa78cbd06",
       "status": "translated",
       "translatedText": "L-size units cannot equip\nthe selected item.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0109",
@@ -430,8 +430,8 @@
       "sourceHashAtTranslation": "4dbc71428d669745ebf9a4eea963dd4dbeb3022201d3831aaa9f561c57608e70",
       "status": "translated",
       "translatedText": "Amount to discard:[1A:05][13][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0110",
@@ -439,8 +439,8 @@
       "sourceHashAtTranslation": "e657e891a59b992d6b90c9be4d873cfefc9afa9bd400fba1d136e5f51353dfee",
       "status": "translated",
       "translatedText": "Remove all gear? OK?\n   [10] Yes  [11] No[12][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0111",
@@ -448,8 +448,8 @@
       "sourceHashAtTranslation": "56646a74cc5f928d9e056b41e56b9198ebcaffc722652f2c45302a0973e1af7f",
       "status": "translated",
       "translatedText": "Dismiss [18:05]?\n   [10] Yes  [11] No[12][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0112",
@@ -457,8 +457,8 @@
       "sourceHashAtTranslation": "a489a375b4f4d29ee16bfa59591d8061c82f7b83ccc0a29256ed04cd28d91c72",
       "status": "translated",
       "translatedText": "[18:05] is fallen and\ncannot be located.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0113",
@@ -466,8 +466,8 @@
       "sourceHashAtTranslation": "a8a2b0b07332847946554b3a043835664ac16372fd5b9eb5ad5dfd4dfc5f520d",
       "status": "translated",
       "translatedText": "[18:05] has other gear.\nSelect an item to remove.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0114",
@@ -475,8 +475,8 @@
       "sourceHashAtTranslation": "72774b425813fe6fb2c8c8422136abd0677d83a52c180c5c41a27467751ec9bd",
       "status": "translated",
       "translatedText": "Cannot use this command\nwith no spells held.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0115",
@@ -484,8 +484,8 @@
       "sourceHashAtTranslation": "04b6bbc99dc5468190bd22c496bdcf783a3a42b2f6119fa605bdb92eab51c9f9",
       "status": "translated",
       "translatedText": "Selected spell out of\nstock. Choose another.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0116",
@@ -493,8 +493,8 @@
       "sourceHashAtTranslation": "c53cffad21ff4b6356b4a4857e5c7f42dedd7776138c5021b23cc7b5614e50e2",
       "status": "translated",
       "translatedText": "This class cannot equip\nspells. Pick another unit.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0117",
@@ -502,8 +502,8 @@
       "sourceHashAtTranslation": "9f6cfe6bb37a9bacbb99065ef8386f6a53d89b5f78312f55af70dee965c0207c",
       "status": "translated",
       "translatedText": "Original unit hand gear\nchanged from 1H to 2H.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0118",
@@ -511,8 +511,8 @@
       "sourceHashAtTranslation": "d9a3100d9e02f9812c50bf36e734b9c26884a9a578c764580f32f1615bb6ffc5",
       "status": "translated",
       "translatedText": "No attack team is formed.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0119",
@@ -520,8 +520,8 @@
       "sourceHashAtTranslation": "bb730c2a24c970a6e4ef93fa3bd59e3bd02c47bb4a1f058b14335f35ecd4634f",
       "status": "translated",
       "translatedText": "Team limit is 12 cost\n(S-size: 1, L-size: 2).",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0120",
@@ -529,8 +529,8 @@
       "sourceHashAtTranslation": "129137e718a8c12d7b103bfa66b7bc17891a89389c541b22ffe809d4cb0cb654",
       "status": "translated",
       "translatedText": "Leader [VAR:PROTAGONIST]\ncannot leave this battle.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0121",
@@ -538,8 +538,8 @@
       "sourceHashAtTranslation": "631b43e2e19783c314b7ca9d88dfe1355c1d70b6c46864b3450e2f3545ab01fd",
       "status": "translated",
       "translatedText": "Cannot cast this spell\nin Training mode.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0122",
@@ -547,8 +547,8 @@
       "sourceHashAtTranslation": "05b2db59650bc967f20a1d51f8e05e218084ec42b11eace96f4aff236fea65df",
       "status": "translated",
       "translatedText": "Return to the region map.\nIs this OK?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0123",
@@ -556,8 +556,8 @@
       "sourceHashAtTranslation": "428efab7f13c9a9f91f97928905b12c0bd73a2ab817e7e5b9d04c0e532090183",
       "status": "translated",
       "translatedText": "Form the Blue Team.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0124",
@@ -565,8 +565,8 @@
       "sourceHashAtTranslation": "dfca97b070f2f112a6d531ffa80fa03d75ac63c919f3e1e5b56731d7fdfeccfb",
       "status": "translated",
       "translatedText": "Form the Red Team.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0125",
@@ -574,8 +574,8 @@
       "sourceHashAtTranslation": "fea03ce26911021246b69ca193e3c4378dfe70930175dec1e4cbfb671f8286e2",
       "status": "translated",
       "translatedText": "Not enough units to split\ninto two teams.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0126",
@@ -583,8 +583,8 @@
       "sourceHashAtTranslation": "ca2f164097237de12ea8e470b113c8b0c64697f0f339cd3088a76163343a1ffa",
       "status": "translated",
       "translatedText": "No units for Red Team.\nCannot start training.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0127",
@@ -592,8 +592,8 @@
       "sourceHashAtTranslation": "1deb28f89601619fafd8f5e577b07948debcddb56c2161b27af084e4c0580a95",
       "status": "translated",
       "translatedText": "Set control for each team.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0128",
@@ -601,8 +601,8 @@
       "sourceHashAtTranslation": "fef5de34fcae3047005b14e3bf979be75e8f8ed5004a0905b52f508a006058f6",
       "status": "translated",
       "translatedText": "Start training now.\nIs this OK?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0129",
@@ -610,8 +610,8 @@
       "sourceHashAtTranslation": "186823d298b989f04e2bac0a8fa30d80476096ae12a808b2261530af5a207a1e",
       "status": "translated",
       "translatedText": "Turbo File is not properly\nconnected.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0130",
@@ -619,8 +619,8 @@
       "sourceHashAtTranslation": "19072381a7366f0f0fee43bd6a3ce02921b350fb6a9133163be2714f53290e77",
       "status": "translated",
       "translatedText": "Select a subcommand.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0131",
@@ -628,8 +628,8 @@
       "sourceHashAtTranslation": "1a8662fa9096cea762d567c6cccfb9a939246b73b0894ea055776d52f133f96e",
       "status": "translated",
       "translatedText": "Select save data to copy\nto Turbo File.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0132",
@@ -637,8 +637,8 @@
       "sourceHashAtTranslation": "eb8b964448206609ba763a408d042402222c9d6db5afd3c7a95b6fea3f16819e",
       "status": "translated",
       "translatedText": "No save data exists.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0133",
@@ -646,8 +646,8 @@
       "sourceHashAtTranslation": "38a1d708bcab75ea363e73571245053c5b62af3667c7ccd2eb6efc6724e651b5",
       "status": "translated",
       "translatedText": "Cannot move onto pits or\nimpassable obstacles.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0134",
@@ -655,8 +655,8 @@
       "sourceHashAtTranslation": "cc836302c0c24703667c13db50bd02e133d78f5541b906215dd7f2dfe721a911",
       "status": "translated",
       "translatedText": "Select copy destination.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0135",
@@ -664,8 +664,8 @@
       "sourceHashAtTranslation": "35e16fbd3938f911fc6b42958cc863fb282c7948e5f903609ff3b9f0f1b973c3",
       "status": "translated",
       "translatedText": "Delete 『[18:08]』.\nIs this OK?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0136",
@@ -673,8 +673,8 @@
       "sourceHashAtTranslation": "32362e722843a50885fd9b467a1d1aa542317c3132f847fb0a7d778b8e73f0af",
       "status": "translated",
       "translatedText": "Save data deleted.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0137",
@@ -682,8 +682,8 @@
       "sourceHashAtTranslation": "71f25b171310c2ce91af3acf745eafa156e643c34316e8168cb575a16a9cde64",
       "status": "translated",
       "translatedText": "Choose your patron deity.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0138",
@@ -691,8 +691,8 @@
       "sourceHashAtTranslation": "a9bad64c572be13f38c4cd6c6c4c4ff004a63ed5f931255c70fb4aebea144ea9",
       "status": "translated",
       "translatedText": "Enter a name.\nUp to 8 characters max.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0139",
@@ -700,8 +700,8 @@
       "sourceHashAtTranslation": "f8ba723ea8f50f0d7211eeb63fc7627d65037f8686780e5a5aeb4b70634074ab",
       "status": "translated",
       "translatedText": "Y:Left  X:Right\nA:Select  B:Back",
-      "updatedAt": "2026-12-22T11:33:19.288520Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0140",
@@ -709,8 +709,8 @@
       "sourceHashAtTranslation": "1768f9f5447c691791402c4bff6cef1a9d48df5619dce54d42f00ec6ddd983ec",
       "status": "translated",
       "translatedText": "Name is 『[18:05]』.\nIs this OK?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0141",
@@ -718,8 +718,8 @@
       "sourceHashAtTranslation": "242d9dcb457f36ca5bbdb33a7f8f8ff15b80d1cb723bb6e1fd2654eaa5d44fb4",
       "status": "translated",
       "translatedText": "[18:05] joined your Order.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0142",
@@ -727,8 +727,8 @@
       "sourceHashAtTranslation": "4078dfda52e10e463ea1753af2f499beb856be9448df596ff8f3ea1d8d1d524a",
       "status": "translated",
       "translatedText": "Found buried 『[18:08]』.\nNo room, so left behind.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0143",
@@ -736,8 +736,8 @@
       "sourceHashAtTranslation": "47882f7f7283d63f41deba894f01fb34e3fbd0d9507ef559ca83af058032fe28",
       "status": "translated",
       "translatedText": "Bag held 『[18:08]』.\nNo room, so left behind.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0144",
@@ -745,8 +745,8 @@
       "sourceHashAtTranslation": "ac62e549ce734b7d45dd1c6cc0646fc9be7d32f1eb226318a5e9a16e0a58517a",
       "status": "translated",
       "translatedText": "Select a unit to target.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0145",
@@ -754,8 +754,8 @@
       "sourceHashAtTranslation": "39091d6ef385bc71e597ff48ef2b2eee77978aa3906e75d8767cefb915ca5ecc",
       "status": "translated",
       "translatedText": "Cannot target yourself.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0146",
@@ -763,8 +763,8 @@
       "sourceHashAtTranslation": "8b9428f7ea4b6efddd1b66c19aa606b21ebbc86f4bb0c42fb25bc2183ba1817d",
       "status": "translated",
       "translatedText": "Pick save type to resume.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0147",
@@ -772,8 +772,8 @@
       "sourceHashAtTranslation": "ccb2889a8fac3a9ba74ed48f618c76ba0acd456f49d07e417b76250ac149565a",
       "status": "translated",
       "translatedText": "Resuming keeps this data.\nReload as often as needed.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0148",
@@ -781,8 +781,8 @@
       "sourceHashAtTranslation": "4b7d61f97b1b8f985c906a3787ce82d0a18ba4191eaa7dd15bc3f40db354f1a5",
       "status": "translated",
       "translatedText": "No save data found.\nCannot resume game.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0149",
@@ -790,8 +790,8 @@
       "sourceHashAtTranslation": "7e3a1051072a3a3dc966775dc419077f8bac5eb6d219d5198d63e0c40956d2a1",
       "status": "translated",
       "translatedText": "Select 『Stage Save』 data\nto resume.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0150",
@@ -799,8 +799,8 @@
       "sourceHashAtTranslation": "4d6589688b87696ffa0f5394853f4697fd5b3c6ca09ae10ecd8dbe8fafae3588",
       "status": "translated",
       "translatedText": "Resume from this save.\nIs this OK?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0151",
@@ -808,8 +808,8 @@
       "sourceHashAtTranslation": "d5fed2b1e990b6040b67b35e8271ea56c2cc1aca15242bfa8e336ee7f3acd91f",
       "status": "translated",
       "translatedText": "Select a save slot.\nExisting data overwrites.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0152",
@@ -817,8 +817,8 @@
       "sourceHashAtTranslation": "94bb7581e853a82113b86e7905065fa5699658f4e8357712df3d3926274ec888",
       "status": "translated",
       "translatedText": "Save data here.\nIs this OK?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0153",
@@ -826,8 +826,8 @@
       "sourceHashAtTranslation": "f9b5aec58113dc1a2fd1a38bc1ca6dd34c247ccc8934680b4bf03ca12b69307e",
       "status": "translated",
       "translatedText": "Enter your birthday.\nPress Up/Down to change.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0154",
@@ -835,8 +835,8 @@
       "sourceHashAtTranslation": "e204827b4e9fd6bde8cbebaa0eb0efb65202e7f7c7d5d1e0716b7193c7c8e954",
       "status": "translated",
       "translatedText": "Enter Order name.\nUp to 8 characters max.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0155",
@@ -844,8 +844,8 @@
       "sourceHashAtTranslation": "d62e17381389f86c1f17d2ae574e6a0e4b53af7b1fdca2d0acd9c8950645b360",
       "status": "translated",
       "translatedText": "Your Order is full and\ncannot add more units.\nDismiss another unit from\nstock to recruit?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0156",
@@ -853,8 +853,8 @@
       "sourceHashAtTranslation": "18f5544df3ec66e5050ca49a124352bab7b68015e5c0cc1bfc2d00c151a9459f",
       "status": "translated",
       "translatedText": "Select a unit to dismiss.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0157",
@@ -862,8 +862,8 @@
       "sourceHashAtTranslation": "225bfe60d25d4263ab6253e7579a368e6ada77ad91932c198b3977673c234160",
       "status": "translated",
       "translatedText": "Recruit [18:05]?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0158",
@@ -871,8 +871,8 @@
       "sourceHashAtTranslation": "7bfde4cfb8fedd5d21a5c750cd9b9449feb0eff5fc4a38090fa0987fd82f6d32",
       "status": "translated",
       "translatedText": "Cannot target a unit\noutside of range.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0159",
@@ -880,8 +880,8 @@
       "sourceHashAtTranslation": "e85603125f6972d158027e763de497050c150ee28d3992d381a1c7aa655938fe",
       "status": "translated",
       "translatedText": "Out of range. Target must\nbe within range.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0160",
@@ -889,8 +889,8 @@
       "sourceHashAtTranslation": "8dc68a2703bfe77e63916b41241c9370185daf52dfe545ee04b7d6dc3a2a8605",
       "status": "translated",
       "translatedText": "Cannot use out of range.\nPick a target in range.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0161",
@@ -898,8 +898,8 @@
       "sourceHashAtTranslation": "25594e21a668753d22066101087826897a7ae9b0130c005016424957ef9c2a11",
       "status": "translated",
       "translatedText": "Cannot target a unit\noutside of range.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0162",
@@ -907,8 +907,8 @@
       "sourceHashAtTranslation": "dd50d9b44575052d229be3e8c656780c45f5aec5c55f4870d18fbdc6c01d80c5",
       "status": "translated",
       "translatedText": "Cannot use this Special\nwith current gear/Brave.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0163",
@@ -916,8 +916,8 @@
       "sourceHashAtTranslation": "e0d0d805b9f3ac788b8871466f284a639027886d6ccb8d710f45c0850a4800d1",
       "status": "translated",
       "translatedText": "This class cannot use\n『[18:0C]』.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0164",
@@ -925,8 +925,8 @@
       "sourceHashAtTranslation": "2e984cd0613e8f23a661b57cc361031d740b672c0e815763135707b16bb6a752",
       "status": "translated",
       "translatedText": "Select a destination tile.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0165",
@@ -934,8 +934,8 @@
       "sourceHashAtTranslation": "999407abce66030361413eeec43d5dca0b9ac44b9d93e9423f324f72b5d4b81f",
       "status": "translated",
       "translatedText": "Sold excess gear that\ncould not fit in stock.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0166",
@@ -943,8 +943,8 @@
       "sourceHashAtTranslation": "e7b2c29364ac586d8886bfcea0a198e55231f2ecadd50b7a364aeff44a7204b0",
       "status": "translated",
       "translatedText": "Cannot exit this mode\nwhile battle is imminent.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0167",
@@ -952,8 +952,8 @@
       "sourceHashAtTranslation": "de51852b392e848a4bb9f9d23a90e06c15629609ddaad25fc40459ba07a5c637",
       "status": "translated",
       "translatedText": "Cannot cast spells while\nequipping 『[18:08]』.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0168",
@@ -961,8 +961,8 @@
       "sourceHashAtTranslation": "b8701340243850bea4a4f6eab8d5d8e7780103437d3effb1d6230a542366dc94",
       "status": "translated",
       "translatedText": "Cannot target unit while\nit equips 『[18:08]』.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0169",
@@ -970,8 +970,8 @@
       "sourceHashAtTranslation": "719b96d8db4c7f51c773fd25d54e254017e14fb4913a96401d1fa10659de96bc",
       "status": "translated",
       "translatedText": "Requires an Axe, Spear,\nClaw, or Hammer equipped.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0170",
@@ -979,8 +979,8 @@
       "sourceHashAtTranslation": "15b96475717509510249c9db4ba67f0b68ee704e7fdbcbcf1b6cd16d0093f71f",
       "status": "translated",
       "translatedText": "Cannot use this Finisher\nwith a melee weapon.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0171",
@@ -988,8 +988,8 @@
       "sourceHashAtTranslation": "efcea4f770c1881586cd395fbf68f787d136465f408a6cfcffdcacdabef83e4e",
       "status": "translated",
       "translatedText": "Cannot target a tile with\nno terrain.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0173",
@@ -997,8 +997,8 @@
       "sourceHashAtTranslation": "32787e094a3f03b6376c516aaed2445677c6cc38d20e197b41b4970911dfa833",
       "status": "translated",
       "translatedText": "Erase all save data.\nIs this OK?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0174",
@@ -1006,8 +1006,8 @@
       "sourceHashAtTranslation": "aaf377f8ebd129353055a24fbe6a994a920b2113c1c321a76cad9914a8c410b3",
       "status": "translated",
       "translatedText": "Are you really sure?[1B:00][15]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0175",
@@ -1015,8 +1015,8 @@
       "sourceHashAtTranslation": "853dc8e41bca5b8e4083ed0c48a55c1420e0d40e5d53510014f6941bd981f56b",
       "status": "translated",
       "translatedText": "All save data erased.\nSRAM has been reset.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0176",
@@ -1024,8 +1024,8 @@
       "sourceHashAtTranslation": "d4b865c1c6fc1a98b3c8915d1138162d0a2c5ed5bac9fa34860827feab322956",
       "status": "translated",
       "translatedText": "Save data copy complete.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0177",
@@ -1033,8 +1033,8 @@
       "sourceHashAtTranslation": "6913f9ef9d8f5918bd8a7ef6019451444708464cd63e6db22ca1e418ca3f9cc0",
       "status": "translated",
       "translatedText": "Not enough free space to\ncopy save data.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0178",
@@ -1042,8 +1042,8 @@
       "sourceHashAtTranslation": "a10d96f12d4a5403b21d3486a1a552e968e8ba91b667be8f1bc0690ed8394b58",
       "status": "translated",
       "translatedText": "Cannot copy onto another\ngame save slot.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0179",
@@ -1051,8 +1051,8 @@
       "sourceHashAtTranslation": "2f6bac2fac704cc600388edc34a58d1163230b853c6c79f85bedca42459d1dcc",
       "status": "translated",
       "translatedText": "Overwrite 『T-OGRE [1C:10]』\nwith copied data? OK?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0180",
@@ -1060,8 +1060,8 @@
       "sourceHashAtTranslation": "e9bd113cb79119160cb717e014b263dc4b1a88df87f26ca5d23686a565085181",
       "status": "translated",
       "translatedText": "Select save data to copy\nto the cartridge.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0181",
@@ -1069,8 +1069,8 @@
       "sourceHashAtTranslation": "47869fb0a2f7e1f89b1dae042456e6d7b6ee0204eb891ec0b7c66a09e345b780",
       "status": "translated",
       "translatedText": "No save data found on\nTurbo File.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0182",
@@ -1078,8 +1078,8 @@
       "sourceHashAtTranslation": "aab40f4a176e0f871f160bf50af971afe2e8635764c8f6b19c395ee4fd778237",
       "status": "translated",
       "translatedText": "Overwrite existing data.\nIs this OK?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0183",
@@ -1087,8 +1087,8 @@
       "sourceHashAtTranslation": "c5245159125ed79780d42781b83c98625ac9b860389de8e1e6ec2166a0d68111",
       "status": "translated",
       "translatedText": "Select data to delete.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0184",
@@ -1096,8 +1096,8 @@
       "sourceHashAtTranslation": "24ad89d5877ffdca8f453f82a81b973accf0d481fff600034fdcebb8270b92ac",
       "status": "translated",
       "translatedText": "Working. Do not disconnect\nthe Turbo File.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0185",
@@ -1105,8 +1105,8 @@
       "sourceHashAtTranslation": "f4c9a1382e312b2d53c4651fca92b36c11f9477ee36cada812e00fa4e2180ec8",
       "status": "translated",
       "translatedText": "Select a unit to support.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0186",
@@ -1114,8 +1114,8 @@
       "sourceHashAtTranslation": "c293828cfcbf2d2a5d48ec3f53a5a54baf20823317230474ccbec45bbcf9f7a5",
       "status": "translated",
       "translatedText": "Enemy units appeared.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0187",
@@ -1123,8 +1123,8 @@
       "sourceHashAtTranslation": "9a3a69890276c113305434c418dbbad8c760c607fe07be081d8abaf48d016135",
       "status": "translated",
       "translatedText": "Cannot set Battle Command\nafter Move or Action.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0188",
@@ -1132,8 +1132,8 @@
       "sourceHashAtTranslation": "bc442c5f35f7477c26cd08cc4270d8f62b696f7f1a9695da245129c956f4b740",
       "status": "translated",
       "translatedText": "[VAR:PROTAGONIST] can become\na 『Lord』. Change class?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0189",
@@ -1141,8 +1141,8 @@
       "sourceHashAtTranslation": "6283545b5fc77e98f5c91a9144a0181054feee06db43c01ca873151eb062375e",
       "status": "translated",
       "translatedText": "Withdraw from battle.\nNot for leader or guests.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0190",
@@ -1150,8 +1150,8 @@
       "sourceHashAtTranslation": "fcb4887e5b197a2e1bfb8d9f9c45f5787924c54a9bedbdf4337ccd36d2daf1d9",
       "status": "translated",
       "translatedText": "[18:05] can become a\n『Shaman』. Change class?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0191",
@@ -1159,8 +1159,8 @@
       "sourceHashAtTranslation": "cca55d207d5e95db4bf2491c4b2abd6086778193401be375e4c39181532f6ff5",
       "status": "translated",
       "translatedText": "Select a unit to learn\n『[18:08]』.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0192",
@@ -1168,8 +1168,8 @@
       "sourceHashAtTranslation": "e4a7f1b1f7891a2bd37d929af496dabc3bc18557043a583816aed759c888c8d8",
       "status": "translated",
       "translatedText": "Is [18:05] OK?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0193",
@@ -1177,8 +1177,8 @@
       "sourceHashAtTranslation": "c1ddf5cb4fde700cd32575e84e3eb36d09b2214d7ddc3b5680a1fa8301f3b330",
       "status": "translated",
       "translatedText": "Exit Formation mode.\nIs this OK?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0194",
@@ -1186,8 +1186,8 @@
       "sourceHashAtTranslation": "08030ef976b9e12532db493d2ed6f87263ac2695c68a0a5641652670b654c002",
       "status": "translated",
       "translatedText": "Cannot move to that tile.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0922",
@@ -1195,8 +1195,8 @@
       "sourceHashAtTranslation": "ed5fd65d49fea4860bfe6571e9c1fe3caa5bd21a5df8f8f95f97f942897f5d0d",
       "status": "translated",
       "translatedText": "Shopkeeper\nWelcome.\nWhat do you need?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0923",
@@ -1204,8 +1204,8 @@
       "sourceHashAtTranslation": "79084bf253412f96a4d1bb0f21f43f92cb713816e7c87bd218ac761a16f75536",
       "status": "translated",
       "translatedText": "Deneb\nWelcome! What brings you\nby today, dear?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0924",
@@ -1213,8 +1213,8 @@
       "sourceHashAtTranslation": "a3a9bf3aeff5c36bf34fdf2606de3cd0d0b0c3e3488fe9098cd9b6113a3ae516",
       "status": "translated",
       "translatedText": "Shopkeeper\nNeed anything else?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0925",
@@ -1222,8 +1222,8 @@
       "sourceHashAtTranslation": "ece1936aeb1e259da8113a804d38763fbac3f4ea83c3f54efcb36e96a49c6457",
       "status": "translated",
       "translatedText": "Deneb\nIs there anything else\nyou need?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0926",
@@ -1231,8 +1231,8 @@
       "sourceHashAtTranslation": "65fa432d306389838b755ee65919db790e16a0a386f0eed42eda073044ac22d8",
       "status": "translated",
       "translatedText": "Shopkeeper\nThanks.\nStop by anytime.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0927",
@@ -1240,8 +1240,8 @@
       "sourceHashAtTranslation": "3730357bac1ab9f964b5e6d360470cc0b35ed40796a75f9f7caaf3781d87b6b8",
       "status": "translated",
       "translatedText": "Deneb\nThank you for today.\nCome see me anytime[ICON:HEART]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0928",
@@ -1249,8 +1249,8 @@
       "sourceHashAtTranslation": "bbf0973d3ea22292f9e1da6c9db3ecc87ceaf847e37b72a0245c4169d4d765f7",
       "status": "translated",
       "translatedText": "Shopkeeper\nWhat would you like?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0929",
@@ -1258,8 +1258,8 @@
       "sourceHashAtTranslation": "f06dbc92fd22307e15ac355d3f93a10d939a46bbf54dc747a699e1de6c917c0f",
       "status": "translated",
       "translatedText": "Deneb\nSee anything you want?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0930",
@@ -1267,8 +1267,8 @@
       "sourceHashAtTranslation": "2506452f060d737fce6a368f49f2f092a07b345ba480951587f0407265ae9e20",
       "status": "translated",
       "translatedText": "Shopkeeper\nWhoa, looks like you do\nnot have enough Goth.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0931",
@@ -1276,8 +1276,8 @@
       "sourceHashAtTranslation": "033a7dd5744ae59e535dc6852d3f6fb9cffde3057fbb2eea3c88f7ff7ca3cf77",
       "status": "translated",
       "translatedText": "Deneb\nOh, too bad. You do not\nhave enough Goth for that.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0932",
@@ -1285,8 +1285,8 @@
       "sourceHashAtTranslation": "bfcc4caa8cdf98876b7addfdcd207e2b05d5fa1c2cc6bcbe1a493a6cd398c346",
       "status": "translated",
       "translatedText": "Shopkeeper\nHow many? Pick an amount\nand press the A button.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0933",
@@ -1294,8 +1294,8 @@
       "sourceHashAtTranslation": "cecfe8f21cfa4e40faf2109119e4bd24f2ae22d32cff201a4b5b3eb2543ac1fe",
       "status": "translated",
       "translatedText": "Deneb\nHow many do you want?\nChoose and press A.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0934",
@@ -1303,8 +1303,8 @@
       "sourceHashAtTranslation": "d75b91753a321c75cb519b55516fc98c36af3f406f4b1760728ab7ecbf0aaf56",
       "status": "translated",
       "translatedText": "Shopkeeper\nYou cannot carry any more\nof that item.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0935",
@@ -1312,8 +1312,8 @@
       "sourceHashAtTranslation": "366d1e639514e97ff250a1d26eccbd4d52d6b05da51e6214af96c290601041e0",
       "status": "translated",
       "translatedText": "Deneb\nOh my, you cannot carry\nany more of that item.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0936",
@@ -1321,8 +1321,8 @@
       "sourceHashAtTranslation": "5be7081583cdf116ca0f2d86dda8e3e058e49694da65cd56a501f14f0e8cdb21",
       "status": "translated",
       "translatedText": "Shopkeeper\nThat will be [1C:05] Goth.\nSound good?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0937",
@@ -1330,8 +1330,8 @@
       "sourceHashAtTranslation": "58e73a9ee40534197b3f0e700cd7fe8baf2c33cd4d81504d5c1200250618e90f",
       "status": "translated",
       "translatedText": "Deneb\nThat will be [1C:05] Goth.\nDoes that sound good?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0938",
@@ -1339,8 +1339,8 @@
       "sourceHashAtTranslation": "1d5a27f7a9f1216131e6265e1f09d326fbe8a582cb7dcbb5cb1556373ac3cbc0",
       "status": "translated",
       "translatedText": "Shopkeeper\nThanks a lot.\nBuying anything else?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0939",
@@ -1348,8 +1348,8 @@
       "sourceHashAtTranslation": "033c40fc62fae75b5d78cf727d8dd5e5732cfd3e3b0613ff3705fd784241a039",
       "status": "translated",
       "translatedText": "Deneb\nYou make me so happy!\nBuying anything else?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0940",
@@ -1357,8 +1357,8 @@
       "sourceHashAtTranslation": "f448a3a6be1eb944cc1f2beac1d3b574bd8f808f79ba2f6454c348b4b7bdc15f",
       "status": "translated",
       "translatedText": "Shopkeeper\nHey, you do not even own\nany of those.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0941",
@@ -1366,8 +1366,8 @@
       "sourceHashAtTranslation": "e202f8044352ff0cfd256c12c8114178797ef7e170c907077f45c842fc1012ba",
       "status": "translated",
       "translatedText": "Deneb\nOh dear, no good. You do\nnot own even one of those.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0942",
@@ -1375,8 +1375,8 @@
       "sourceHashAtTranslation": "5174b4bfa899770a3c554e1a99e773f3282c2a7a90ebc692256d43dc030edb3e",
       "status": "translated",
       "translatedText": "Shopkeeper\nWhat are you selling?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0943",
@@ -1384,8 +1384,8 @@
       "sourceHashAtTranslation": "b6f48c1072c7c672ffdbc9b09a09b3825d97d31481929f2bbfba6141fb091437",
       "status": "translated",
       "translatedText": "Deneb\nWhat would you like to\nsell today?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0944",
@@ -1393,8 +1393,8 @@
       "sourceHashAtTranslation": "d5c4c0ea59d94a3ec1d5f34795bea158d8a2945c20d08b1557926074dabba7d8",
       "status": "translated",
       "translatedText": "Shopkeeper\nHow many to sell? Pick\nthe amount and press A.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0945",
@@ -1402,8 +1402,8 @@
       "sourceHashAtTranslation": "f399e1c3ad046760d88f82440605cdd6824f3c1c99112f0be369d6b581e68222",
       "status": "translated",
       "translatedText": "Deneb\nHow many will you sell?\nChoose and press A.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0946",
@@ -1411,8 +1411,8 @@
       "sourceHashAtTranslation": "1df464c3eb8b731ff213fd4ebb2b509ebe4d7cad2109782755d4ce43db21977c",
       "status": "translated",
       "translatedText": "Shopkeeper\nLooks like all are worn.\nUnequip them first.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0947",
@@ -1420,8 +1420,8 @@
       "sourceHashAtTranslation": "6f385a97e13db33134b1e6e4e72dcd1239469779ff723cf09b48bc36bb638c9f",
       "status": "translated",
       "translatedText": "Deneb\nOh, all of them are worn.\nUnequip them to sell.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0948",
@@ -1429,8 +1429,8 @@
       "sourceHashAtTranslation": "f9c4a1358f1ebf70cb2bb52278c971263b9eb8bb66b4db0bdeb82a5f13c98ab5",
       "status": "translated",
       "translatedText": "Shopkeeper\nThanks a lot.\nSelling anything else?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0949",
@@ -1438,8 +1438,8 @@
       "sourceHashAtTranslation": "1c76ca5668898c61d117ffcfdfe5b4a04075abc7c62866c7e1533c98e348e761",
       "status": "translated",
       "translatedText": "Deneb\nThanks, what a big help!\nAnything else to sell?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0950",
@@ -1447,8 +1447,8 @@
       "sourceHashAtTranslation": "ab66745127bdfb0a91655c9acb02ae1f89b36e66c086d06f72814de1c0e4c989",
       "status": "translated",
       "translatedText": "Shopkeeper\nI would introduce someone,\nbut you are short on Goth.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0951",
@@ -1456,8 +1456,8 @@
       "sourceHashAtTranslation": "26dc74879c1bd2db7111f90f537dfbc7c3eeb17183f854391f83c3f32887509b",
       "status": "translated",
       "translatedText": "Deneb\nRecruiting costs money,\nyou know. You are short!",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0952",
@@ -1465,8 +1465,8 @@
       "sourceHashAtTranslation": "231187a66d32a9c888398fde863db081d33b5d255c500b622f4f278c9acfd59f",
       "status": "translated",
       "translatedText": "Shopkeeper\nTell me which class you\nwant to recruit.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0953",
@@ -1474,8 +1474,8 @@
       "sourceHashAtTranslation": "f995e7b127f149034346a668b4e01afa513e21baa1fb66bc61b854ea5e9a2eb0",
       "status": "translated",
       "translatedText": "Deneb\nTell me which class you\nwant to recruit, dear.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0954",
@@ -1483,8 +1483,8 @@
       "sourceHashAtTranslation": "e2646a143fe674af64bc1c5444b908c706c5807233730d582642398ffe22c573",
       "status": "translated",
       "translatedText": "Shopkeeper\nShort on Goth. You need\n1000 Goth for the fee.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0955",
@@ -1492,8 +1492,8 @@
       "sourceHashAtTranslation": "76264ff0da66df83364ca368461d15da89e32019c2a3290d619d1fe9a2dc67c8",
       "status": "translated",
       "translatedText": "Deneb\nOh, you are short on Goth.\nThe fee is 1000 Goth.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0956",
@@ -1501,8 +1501,8 @@
       "sourceHashAtTranslation": "33c6bdea55fd4fa352325cf2d1510399f786b1c6b0bba8e563173e8314af6163",
       "status": "translated",
       "translatedText": "Shopkeeper\nOnly L-size units can be\nauctioned. You have none.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0957",
@@ -1510,8 +1510,8 @@
       "sourceHashAtTranslation": "9553f438251a46492c859785d1d090bcdb044d815cfa9b46d9b35dd911109f06",
       "status": "translated",
       "translatedText": "Deneb\nOnly L-size units can be\nauctioned. You have none!",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0958",
@@ -1519,8 +1519,8 @@
       "sourceHashAtTranslation": "c5b096145ea30f1c9a2fc38205c0c63c0fb46e4aa864e26427a75cba1d2e2a15",
       "status": "translated",
       "translatedText": "Shopkeeper\nTell me which L-size unit\nyou want to auction.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0959",
@@ -1528,8 +1528,8 @@
       "sourceHashAtTranslation": "acb78b231ebddf2246eb85435faa3b541d3ce4828bb4cd74bd2ca97b687eb404",
       "status": "translated",
       "translatedText": "Deneb\nWhich L-size unit would\nyou like to auction off?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0960",
@@ -1537,8 +1537,8 @@
       "sourceHashAtTranslation": "c0a1e5e25d94c517d466250c2c049f79fd284d3961d72be4fa8ed5a949981adb",
       "status": "translated",
       "translatedText": "Shopkeeper\nSorry, that unit is not\ngrown enough to auction.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0961",
@@ -1546,8 +1546,8 @@
       "sourceHashAtTranslation": "836dd83a93fa47ba5dbd0dc5ddd7983dad2effa11b0d6d60a2bcc2838703e807",
       "status": "translated",
       "translatedText": "Deneb\nSorry, that little beast\nis too young to auction.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0962",
@@ -1555,8 +1555,8 @@
       "sourceHashAtTranslation": "75bec91934b533023817e58e6d0c18e0f03c8cde0a884aec6264403fd9ed8e06",
       "status": "translated",
       "translatedText": "Shopkeeper\nAuctioning has a 1000 Goth\nfee. Is that all right?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0963",
@@ -1564,8 +1564,8 @@
       "sourceHashAtTranslation": "0a321bb5e19abc7f980be2945421110678654b2c4d7405be2e36f0a3def3e0eb",
       "status": "translated",
       "translatedText": "Deneb\nAuctioning costs a fee of\n1000 Goth. Is that fine?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0964",
@@ -1573,8 +1573,8 @@
       "sourceHashAtTranslation": "91b0c15710e0a9731633523f26ea6adbb0508d1db9305dd2f7eb228e961a7d69",
       "status": "translated",
       "translatedText": "Shopkeeper\nWinning bid: [1C:05] Goth.\n...Use that gold wisely.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0965",
@@ -1582,8 +1582,8 @@
       "sourceHashAtTranslation": "7c5fb8978cf7f8fff12a55b313a4fc2626ac7d242d2ac5e25befc4a7b221668e",
       "status": "translated",
       "translatedText": "Deneb\nWinning bid: [1C:05] Goth.\n...Wish upon a star!",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0966",
@@ -1591,8 +1591,8 @@
       "sourceHashAtTranslation": "403070f3c41d974526ce9ed1457ce0e4e4f155a34a52bb4fc8b802e532f13365",
       "status": "translated",
       "translatedText": "Shopkeeper\nThe hiring fee is [1C:05]\nGoth. Sound good?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0967",
@@ -1600,8 +1600,8 @@
       "sourceHashAtTranslation": "8030d4419fb0d4853c353764ed8bbf7dbfd552ba98001fce0ca2a9c4a7dc6632",
       "status": "translated",
       "translatedText": "Deneb\nThe hiring fee is\n[1C:05] Goth. Sound good?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0968",
@@ -1609,8 +1609,8 @@
       "sourceHashAtTranslation": "7056dc0a3388767f2856df45ebf76e3c144550c4284a7b2536a56de3a31c929c",
       "status": "translated",
       "translatedText": "Shopkeeper\nNeed even more allies?\nDismiss someone first.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0969",
@@ -1618,8 +1618,8 @@
       "sourceHashAtTranslation": "f5fbed67d287a1bc075113e70edf7c503dc9f95565d1be23b23440d0554067a0",
       "status": "translated",
       "translatedText": "Deneb\nYou want even more allies?\nDismiss someone first.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0970",
@@ -1627,8 +1627,8 @@
       "sourceHashAtTranslation": "52e13b1be55ccc980bc884651b66894ebebd2064c3d9bff07dd2c8d6b3aa6d17",
       "status": "translated",
       "translatedText": "Shopkeeper\nThat is plenty of allies.\nToo many to manage!",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0971",
@@ -1636,8 +1636,8 @@
       "sourceHashAtTranslation": "08b0e0ee82b13f5da0e9eea931144bbdc302fe2bcc4e51127645550a47591060",
       "status": "translated",
       "translatedText": "Deneb\nYou have plenty of allies.\nToo many to care for!",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0972",
@@ -1645,8 +1645,8 @@
       "sourceHashAtTranslation": "2e550767ca6688cd0ba613c2b21e94fcf1ce1647f396af867f6639bf6d76603d",
       "status": "translated",
       "translatedText": "Shopkeeper\n...Oh, out of Goth? No\nrecruits without payment.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0973",
@@ -1654,8 +1654,8 @@
       "sourceHashAtTranslation": "51ed3a031dc087e061ab6219b84806da4084ffbac8469275549c56512eb9e380",
       "status": "translated",
       "translatedText": "Deneb\n...Oh, broke? No recruits\nif you cannot pay.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0974",
@@ -1663,8 +1663,8 @@
       "sourceHashAtTranslation": "e723f6f0c4b293f6f0cab1acf416473b360c1607a6cb4befc27b488aec5b96a2",
       "status": "translated",
       "translatedText": "Shopkeeper\n...Oh, out of Goth? You\nneed the 1000 Goth fee.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0975",
@@ -1672,8 +1672,8 @@
       "sourceHashAtTranslation": "17ba8bc96087f1b3211e59f7e76cabe91b44d6b4c0813933377432059f417231",
       "status": "translated",
       "translatedText": "Deneb\n...Oh, out of Goth? You\nneed the 1000 Goth fee.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0976",
@@ -1681,8 +1681,8 @@
       "sourceHashAtTranslation": "294eb9d65c0fa83932ee216fd56e781ba0e920c0e4cc67c011011db4500c393e",
       "status": "translated",
       "translatedText": "Shopkeeper\n...Oh, looks like you have\nno L-size units left.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0977",
@@ -1690,8 +1690,8 @@
       "sourceHashAtTranslation": "e2cfb7f89ef3025db5d9e687bf886c568bae19c15dd266d934cb56858878972f",
       "status": "translated",
       "translatedText": "Deneb\nOh... Looks like you have\nno L-size units left.",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0978",
@@ -1699,8 +1699,8 @@
       "sourceHashAtTranslation": "5c67e323e0920cb951f29781b7fa3862dca2c41d34b95691b55b02311d5f8e0a",
       "status": "translated",
       "translatedText": "Deneb\nI know your wish, boy[ICON:HEART]\nWant me to join your army?",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0979",
@@ -1708,8 +1708,8 @@
       "sourceHashAtTranslation": "b26d63fd751d53ef80337ea6c97188a30acc69f13dba792393d597e1a77ef40f",
       "status": "translated",
       "translatedText": "Deneb\nAll right, but treat me\nwell. I am quite delicate!",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.0980",
@@ -1717,717 +1717,746 @@
       "sourceHashAtTranslation": "8fd552352849d9965e9e78efc208a33abda5d9202a7b740d85fa70fd51e18ad2",
       "status": "translated",
       "translatedText": "Deneb\nOh, what a shame. Ask me\nagain anytime[ICON:HEART]",
-      "updatedAt": "2026-12-22T01:52:25.588223Z",
-      "updatedBy": "translator"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1147",
       "locale": "en",
+      "sourceHashAtTranslation": "d18af196a3ce8ae81c9c318dd71c7992297af3181a25e136bf677db68410e78a",
       "status": "translated",
       "translatedText": "[18:09] vanished.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "d18af196a3ce8ae81c9c318dd71c7992297af3181a25e136bf677db68410e78a"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1148",
       "locale": "en",
+      "sourceHashAtTranslation": "534b30bd83889660d7fd082608d3ac9f63d048a3282bad1e732d7fc3c8511cce",
       "status": "translated",
       "translatedText": "[18:09] was revived.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "534b30bd83889660d7fd082608d3ac9f63d048a3282bad1e732d7fc3c8511cce"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1149",
       "locale": "en",
+      "sourceHashAtTranslation": "531daf973ddaab0d6016a67de2ad1819cb3c23abcd5bb8861fe99d212549f2dd",
       "status": "translated",
       "translatedText": "[18:09] is petrified.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "531daf973ddaab0d6016a67de2ad1819cb3c23abcd5bb8861fe99d212549f2dd"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1150",
       "locale": "en",
+      "sourceHashAtTranslation": "d6fc4fd2b222744d0fe2bae3639bb9a3910af46a362a261ca0afe5448b441387",
       "status": "translated",
       "translatedText": "[18:09] is poisoned.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "d6fc4fd2b222744d0fe2bae3639bb9a3910af46a362a261ca0afe5448b441387"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1151",
       "locale": "en",
+      "sourceHashAtTranslation": "462a0bf986316d7c32611d8ae520bfcc6258654cdc6a95b746ffffb9daaf9786",
       "status": "translated",
       "translatedText": "[18:09] is paralyzed.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "462a0bf986316d7c32611d8ae520bfcc6258654cdc6a95b746ffffb9daaf9786"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1152",
       "locale": "en",
+      "sourceHashAtTranslation": "0cd37b69d516f868d3d4ca50ffc2d4067dacd83fe256244ac0630178504b8fcf",
       "status": "translated",
       "translatedText": "[18:09] fell asleep.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "0cd37b69d516f868d3d4ca50ffc2d4067dacd83fe256244ac0630178504b8fcf"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1153",
       "locale": "en",
+      "sourceHashAtTranslation": "1988df0fe408c3d7dd242a655dbf3f2b95f44de64a32c5f46885879bd01fe897",
       "status": "translated",
       "translatedText": "[18:09] Stone cured.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "1988df0fe408c3d7dd242a655dbf3f2b95f44de64a32c5f46885879bd01fe897"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1154",
       "locale": "en",
+      "sourceHashAtTranslation": "e775f5df527b8db46fe3ac9d37f861284670ad7d2b73f4967d843aedfbfef377",
       "status": "translated",
       "translatedText": "[18:09] Poison cured.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "e775f5df527b8db46fe3ac9d37f861284670ad7d2b73f4967d843aedfbfef377"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1155",
       "locale": "en",
+      "sourceHashAtTranslation": "ad578c972acc0c208c47ec7399f87790e6ae183f7cdd45cc0365378e16c60df6",
       "status": "translated",
       "translatedText": "[18:09] can move again.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "ad578c972acc0c208c47ec7399f87790e6ae183f7cdd45cc0365378e16c60df6"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1156",
       "locale": "en",
+      "sourceHashAtTranslation": "a187f9f328ae7758c69bd54d0a701efc137afa0d3c4ffc69628b7da4f0b4c799",
       "status": "translated",
       "translatedText": "[18:09] woke up.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "a187f9f328ae7758c69bd54d0a701efc137afa0d3c4ffc69628b7da4f0b4c799"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1157",
       "locale": "en",
+      "sourceHashAtTranslation": "564ad5cbb7d05dfda8c93cef47d1144d6c5a5f0a985132636ac00a32ba9fcad8",
       "status": "translated",
       "translatedText": "[18:09] WT is now 0.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "564ad5cbb7d05dfda8c93cef47d1144d6c5a5f0a985132636ac00a32ba9fcad8"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1158",
       "locale": "en",
+      "sourceHashAtTranslation": "112cef6ac48f9b6641d2174d0ac1cd986229f942b8a3bdb278c8252f11df2a8a",
       "status": "translated",
       "translatedText": "[18:09] Slow wore off.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "112cef6ac48f9b6641d2174d0ac1cd986229f942b8a3bdb278c8252f11df2a8a"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1159",
       "locale": "en",
+      "sourceHashAtTranslation": "4f59773d3470db1861adf489c6a54adb5425e63d3ad55fd153b1316031840c12",
       "status": "translated",
       "translatedText": "[18:09] is hastened.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "4f59773d3470db1861adf489c6a54adb5425e63d3ad55fd153b1316031840c12"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1160",
       "locale": "en",
+      "sourceHashAtTranslation": "7f9c25f39b11f1a975753f6d9b7028b6b8a40587b39159fe2621ed6301da53a1",
       "status": "translated",
       "translatedText": "[18:09] Haste wore off.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "7f9c25f39b11f1a975753f6d9b7028b6b8a40587b39159fe2621ed6301da53a1"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1161",
       "locale": "en",
+      "sourceHashAtTranslation": "ccb3aaacaa17aadf3d808f05cb4c60924ecd1ac1a595e9fa38b98975a9825ee1",
       "status": "translated",
       "translatedText": "[18:09] is slowed.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "ccb3aaacaa17aadf3d808f05cb4c60924ecd1ac1a595e9fa38b98975a9825ee1"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1162",
       "locale": "en",
+      "sourceHashAtTranslation": "32fdccd2f24fae820bb9e02d0898e1c092a2a4fdb1abc79b0bbbe09a981b43a5",
       "status": "translated",
       "translatedText": "[18:09] frozen in time.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "32fdccd2f24fae820bb9e02d0898e1c092a2a4fdb1abc79b0bbbe09a981b43a5"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1163",
       "locale": "en",
+      "sourceHashAtTranslation": "7caa411d8f415b6afed3816fc50f7d220a4efef413a0247c33b751554a07b3f8",
       "status": "translated",
       "translatedText": "[18:09] Stop wore off.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "7caa411d8f415b6afed3816fc50f7d220a4efef413a0247c33b751554a07b3f8"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1164",
       "locale": "en",
+      "sourceHashAtTranslation": "5ff86b8548244fbe404f1c119f5c6e9c96feb3cd2d151925cce77ae47782ca10",
       "status": "translated",
       "translatedText": "[18:0B] is restored.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "5ff86b8548244fbe404f1c119f5c6e9c96feb3cd2d151925cce77ae47782ca10"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1165",
       "locale": "en",
+      "sourceHashAtTranslation": "e1eaaf94aa3e182e7f2a1f1b7093e8ae0d197dd80345edb411ebffc00f69fda8",
       "status": "translated",
       "translatedText": "[18:0B] power down.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "e1eaaf94aa3e182e7f2a1f1b7093e8ae0d197dd80345edb411ebffc00f69fda8"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1166",
       "locale": "en",
+      "sourceHashAtTranslation": "3b6e1bd6567bd5228ffbbd1ea16688f5583eaa47d1a189b533c7d25905a7756b",
       "status": "translated",
       "translatedText": "[18:0B] power up.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "3b6e1bd6567bd5228ffbbd1ea16688f5583eaa47d1a189b533c7d25905a7756b"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1167",
       "locale": "en",
+      "sourceHashAtTranslation": "05d580f5c808df789dbf65e8ba315b68687a4ffe5aeecec76268cd44e46c21f9",
       "status": "translated",
       "translatedText": "[18:09] rose as undead.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "05d580f5c808df789dbf65e8ba315b68687a4ffe5aeecec76268cd44e46c21f9"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1168",
       "locale": "en",
+      "sourceHashAtTranslation": "70066b0417a989f38f5d38beff27a0f5f264288e1a52b5163cf979585b12e4d2",
       "status": "translated",
       "translatedText": "[18:09] revive failed.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "70066b0417a989f38f5d38beff27a0f5f264288e1a52b5163cf979585b12e4d2"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1169",
       "locale": "en",
+      "sourceHashAtTranslation": "fb75d3b760d1094957b3a8e0cf2d53f1898f29f0346fef4de32f1b35a71cd28b",
       "status": "translated",
       "translatedText": "[18:09] became [18:0A].",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "fb75d3b760d1094957b3a8e0cf2d53f1898f29f0346fef4de32f1b35a71cd28b"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1170",
       "locale": "en",
+      "sourceHashAtTranslation": "64f005fcf21afba3cb4fb9b75950df20db0b957860a1cba0c39bae7f1169d8a6",
       "status": "translated",
       "translatedText": "[18:09] rebirth failed.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "64f005fcf21afba3cb4fb9b75950df20db0b957860a1cba0c39bae7f1169d8a6"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1171",
       "locale": "en",
+      "sourceHashAtTranslation": "400f1856a25869f80881efe6cf92c86750f48394e886cb36a799c8ca0951b244",
       "status": "translated",
       "translatedText": "[18:0C] vanished.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "400f1856a25869f80881efe6cf92c86750f48394e886cb36a799c8ca0951b244"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1172",
       "locale": "en",
+      "sourceHashAtTranslation": "1458a1ea97e0b36143ff3a1145995b66a9c02686c4707bed6bba19ae04a36b1b",
       "status": "translated",
       "translatedText": "Ogre Blade did nothing.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "1458a1ea97e0b36143ff3a1145995b66a9c02686c4707bed6bba19ae04a36b1b"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1173",
       "locale": "en",
+      "sourceHashAtTranslation": "0a01e5fdfa72cf778903637fedabad3eed61137431b7a4e8ee3497cbfbea59af",
       "status": "translated",
       "translatedText": "Swapped with [18:09].",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "0a01e5fdfa72cf778903637fedabad3eed61137431b7a4e8ee3497cbfbea59af"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1174",
       "locale": "en",
+      "sourceHashAtTranslation": "49b82b2ba7bc900ed3c9d151ca024074e0d77c9da61e8101f0563379b2ca1590",
       "status": "translated",
       "translatedText": "[18:09]: Angel Knight!",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "49b82b2ba7bc900ed3c9d151ca024074e0d77c9da61e8101f0563379b2ca1590"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1175",
       "locale": "en",
+      "sourceHashAtTranslation": "6fa36f2fd36e5e740479a6dcf74b56f4900746f8032ea64bf6e7b6c379821d6a",
       "status": "translated",
       "translatedText": "[18:09] tried crafting.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "6fa36f2fd36e5e740479a6dcf74b56f4900746f8032ea64bf6e7b6c379821d6a"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1176",
       "locale": "en",
+      "sourceHashAtTranslation": "ed34d3e13d1f4be1e79874ea4785db298c435518c1ee970d8ec8bd1e90bdf65a",
       "status": "translated",
       "translatedText": "[18:09] is charmed.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "ed34d3e13d1f4be1e79874ea4785db298c435518c1ee970d8ec8bd1e90bdf65a"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1177",
       "locale": "en",
+      "sourceHashAtTranslation": "d7b10301b1df203798b5a5e8267768a4874da75bc940b837c525525f726fe99b",
       "status": "translated",
       "translatedText": "[18:09] status cured.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "d7b10301b1df203798b5a5e8267768a4874da75bc940b837c525525f726fe99b"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1178",
       "locale": "en",
+      "sourceHashAtTranslation": "2e03d21018cc9737ca98473c4f2da099ff7aed79d6cdc9542f8a2e12c05cc5a5",
       "status": "translated",
       "translatedText": "[18:09] regained wits.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "2e03d21018cc9737ca98473c4f2da099ff7aed79d6cdc9542f8a2e12c05cc5a5"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1179",
       "locale": "en",
+      "sourceHashAtTranslation": "f3afe141885b663426b8ca0cbc6ae35c654177233af66360ae7e42f53e796597",
       "status": "translated",
       "translatedText": "[18:09] rose as a Lich.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "f3afe141885b663426b8ca0cbc6ae35c654177233af66360ae7e42f53e796597"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1180",
       "locale": "en",
+      "sourceHashAtTranslation": "9faf5167d9af1e49ba93f1267790e63ec325f7d35f166fc0b6799ef6ef2d6b00",
       "status": "translated",
       "translatedText": "Got [1C:02] EXP!",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "9faf5167d9af1e49ba93f1267790e63ec325f7d35f166fc0b6799ef6ef2d6b00"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1181",
       "locale": "en",
+      "sourceHashAtTranslation": "a632d3caf3d77dd9bb4067cc23bc2b5aa51ac10b0187f033eacd872c9f642554",
       "status": "translated",
       "translatedText": "Got [1C:02] EXP!",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "a632d3caf3d77dd9bb4067cc23bc2b5aa51ac10b0187f033eacd872c9f642554"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1182",
       "locale": "en",
+      "sourceHashAtTranslation": "ac920b9d4baf321f9eaacbe77d23c1a649a1c137a142f7abfcd7d2d43bca775d",
       "status": "translated",
       "translatedText": "Got [1C:02] EXP!",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "ac920b9d4baf321f9eaacbe77d23c1a649a1c137a142f7abfcd7d2d43bca775d"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1183",
       "locale": "en",
+      "sourceHashAtTranslation": "fb47e2b8bb14354bd71756d0b2695fc3937bb01ec86cfe0ba292cb3b92ea1d53",
       "status": "translated",
       "translatedText": " [18:08] ",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "fb47e2b8bb14354bd71756d0b2695fc3937bb01ec86cfe0ba292cb3b92ea1d53"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1184",
       "locale": "en",
+      "sourceHashAtTranslation": "da6b237a6de453ece590c019bb11cb3dca876d28174011008e4d1ef3223c125c",
       "status": "translated",
       "translatedText": " [18:08] ",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "da6b237a6de453ece590c019bb11cb3dca876d28174011008e4d1ef3223c125c"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1185",
       "locale": "en",
+      "sourceHashAtTranslation": "4cabd7e877344191147608a393cef0c40d1232b2ae2778568f2139afcb738bfa",
       "status": "translated",
       "translatedText": " [18:08] ",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "4cabd7e877344191147608a393cef0c40d1232b2ae2778568f2139afcb738bfa"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1186",
       "locale": "en",
+      "sourceHashAtTranslation": "a83bd05f5165db471cce0ff7878f354675ea68486ccffd7d03d45733a62f6c2d",
       "status": "translated",
       "translatedText": " [18:08] ",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "a83bd05f5165db471cce0ff7878f354675ea68486ccffd7d03d45733a62f6c2d"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1187",
       "locale": "en",
+      "sourceHashAtTranslation": "34fcf061169666f5571aa23e4044725b51cc1ef1ab559b2ea65c0733911a58d8",
       "status": "translated",
       "translatedText": " [18:08] ",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "34fcf061169666f5571aa23e4044725b51cc1ef1ab559b2ea65c0733911a58d8"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1188",
       "locale": "en",
+      "sourceHashAtTranslation": "691a8dd6d89e86d8931a9ff6460ceec295c985fc738b6325a965cdbd1ea33d6d",
       "status": "translated",
       "translatedText": " [18:08] ",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "691a8dd6d89e86d8931a9ff6460ceec295c985fc738b6325a965cdbd1ea33d6d"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1189",
       "locale": "en",
+      "sourceHashAtTranslation": "f5ab5b45697454da4ad89a00c293cdcbd021dd78ea9bbf98dc8a5a304aae77c0",
       "status": "translated",
       "translatedText": " [18:08] ",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "f5ab5b45697454da4ad89a00c293cdcbd021dd78ea9bbf98dc8a5a304aae77c0"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1190",
       "locale": "en",
+      "sourceHashAtTranslation": "6b3664325f4c8c5487afa1a81a63cd67ca38bb03a801deab108e21bf25960976",
       "status": "translated",
       "translatedText": "Dorgalua shifts element!",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "6b3664325f4c8c5487afa1a81a63cd67ca38bb03a801deab108e21bf25960976"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1191",
       "locale": "en",
+      "sourceHashAtTranslation": "1a421cfd72c9dbaea43489f7f36c4fc82cf7daec5f96f4e21ceaa8d8db3cc546",
       "status": "translated",
       "translatedText": "[18:09] fell, vanished.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "1a421cfd72c9dbaea43489f7f36c4fc82cf7daec5f96f4e21ceaa8d8db3cc546"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1192",
       "locale": "en",
+      "sourceHashAtTranslation": "c3b08b9119e5e6178d05d2a2ed83af2a1a38755b27be24fc823a061fb3e02fba",
       "status": "translated",
       "translatedText": "[18:09] fell to death.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "c3b08b9119e5e6178d05d2a2ed83af2a1a38755b27be24fc823a061fb3e02fba"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1193",
       "locale": "en",
+      "sourceHashAtTranslation": "7e556dc0352e6cfbe4c9e268727f00e79c140e70b4866a707cd099e74a181c28",
       "status": "translated",
       "translatedText": "Equip\nRemove\nList\nSort",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "7e556dc0352e6cfbe4c9e268727f00e79c140e70b4866a707cd099e74a181c28"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1194",
       "locale": "en",
+      "sourceHashAtTranslation": "355baf40965747012ecfd0a3c71dff93dc290bd1beff53d37678c4e61ea5f0de",
       "status": "translated",
       "translatedText": "Equip\nRemove\nList",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "355baf40965747012ecfd0a3c71dff93dc290bd1beff53d37678c4e61ea5f0de"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1195",
       "locale": "en",
+      "sourceHashAtTranslation": "05f3e8404389f87f673efd0593e0227825f585ba9f775a947ae8f3b8592b6737",
       "status": "translated",
       "translatedText": "Discard\nUnequip",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "05f3e8404389f87f673efd0593e0227825f585ba9f775a947ae8f3b8592b6737"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1196",
       "locale": "en",
+      "sourceHashAtTranslation": "1dd18bbb42b3b3f1a15825a40600dac9762447b71869931e251259de7a5aee0a",
       "status": "translated",
       "translatedText": "An error has occurred.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "1dd18bbb42b3b3f1a15825a40600dac9762447b71869931e251259de7a5aee0a"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1197",
       "locale": "en",
+      "sourceHashAtTranslation": "243ba171b69ad2df671da2dcbfb8f244f88997659fa21d675d6dfeed97e26845",
       "status": "translated",
       "translatedText": "Over 128 characters.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "243ba171b69ad2df671da2dcbfb8f244f88997659fa21d675d6dfeed97e26845"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1198",
       "locale": "en",
+      "sourceHashAtTranslation": "e7eef5dc30fd9574b8f3338d30e694f5c9475cac3a2c4707f37f8a5d6df53b03",
       "status": "translated",
       "translatedText": "Decode_buf too small.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "e7eef5dc30fd9574b8f3338d30e694f5c9475cac3a2c4707f37f8a5d6df53b03"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1199",
       "locale": "en",
+      "sourceHashAtTranslation": "b44a268026d669cac0f33b1e906573518db435f861e16cdaf934ac43de390026",
       "status": "translated",
       "translatedText": "Stack overflow.",
-      "updatedAt": "2026-12-22T12:44:09.665178Z",
-      "updatedBy": "translator",
-      "sourceHashAtTranslation": "b44a268026d669cac0f33b1e906573518db435f861e16cdaf934ac43de390026"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1311",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "22715b213eb5416015e84d30002ed0091a486a7d31727c0241f66c159ef418f8",
+      "status": "translated",
+      "translatedText": "Base class of dragon kin,\npromoting to higher tiers.\nFour types: Red (Fire),\nBlue, Thunder, and Earth.",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1312",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "b09d171ffede5ac4867ad2de404ebf589642985e2c67df940a68b340d4f4c1d1",
+      "status": "translated",
+      "translatedText": "Welcomes your every move.\nYou have their full trust.",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1313",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "267c17fcae62663092c9d73c9ff59529ab9e2f1297a9564d7b24c9e39a3eaca1",
+      "status": "translated",
+      "translatedText": "Actively rallies others so\nplans go smoothly.",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1314",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "90a586aaa1450cbc8fca8c7fdcc0dec6987bf1791036afb39b4bab9db403d602",
+      "status": "translated",
+      "translatedText": "Shares many views on your\nways, most favorable…",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1315",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "072f6aaec2558f87990843adf8c190bae3bb098bc5f657a4b3874cf136d896ef",
+      "status": "translated",
+      "translatedText": "Holds no open complaint,\nyet does not fully agree.",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1316",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "9c7357ba5dece78d2087424e72795df9cd443ce20a992f36a607a65c21f81aa3",
+      "status": "translated",
+      "translatedText": "Voices harsh criticism of\nyour policies more often…",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1317",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "f8ceb69a896fdfd1e5e69529e7f7193752cc1ab3f450c34dab016c9db0188cba",
+      "status": "translated",
+      "translatedText": "Often voices open dissent\nin front of the others.",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1318",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "08114386a847b169445521ec7ce01f3de75897336d5470b99188861c16b7d7c5",
+      "status": "translated",
+      "translatedText": "Avoids your gaze and talk.\nYou lost their respect.",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1319",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "5ef0462e579d84fc23dbf55d68f349ee8d11218fc749614b8e68d85662c4b138",
+      "status": "translated",
+      "translatedText": "Wholeheartedly backs your\npolicy with open arms.",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1320",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "e8c2ba4e25c4bee457107fd8f4c9df7ddd42eb4975034b5d50495ce2c32f958d",
+      "status": "translated",
+      "translatedText": "Views your ways warmly.\nYou understand each other.",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1321",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "7bf272095f84e46c41d1f95e62e8ebafaaeadc3831da9a628b43acda17b317b2",
+      "status": "translated",
+      "translatedText": "No open gripe, yet lets\nothers grumble unchecked…",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1322",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "a18f07e615256bc6e9df5f54cdfdf085e6e5793097e681c482f79245ddfda1b2",
+      "status": "translated",
+      "translatedText": "Often looks away now, and\ngives no reply to you…",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1323",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "99b2e45591b0e087a997521da4b33e2f566d526dc6e3ccd4891e31d9b1036693",
+      "status": "translated",
+      "translatedText": "Wears a brooding look and\nkeeps a cold distance…",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1324",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "5dd09c524a0536b672b1b9d022c102ab8f73e95b0302339f28d31344063cb007",
+      "status": "translated",
+      "translatedText": "Glares at you at times.\nClearly harboring anger…",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1325",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "1e002f2bd6e5eaac5eff7d7ab41791a1f6fff4c93e7fd71e204ae13169cb5a77",
+      "status": "translated",
+      "translatedText": "Clicked their tongue and\nwalked off when called…",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1326",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "ce40dc99a52c32da30c4a7c5a7fb0c1baa2fc818149f61716c7c6c5023951d53",
+      "status": "translated",
+      "translatedText": "Never opposes your policy.\nRespects you as a leader.",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1327",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "cd5b55074f7c2d8029a76160e2f541874e7ee802ecb0b002bb61423c7cb35f29",
+      "status": "translated",
+      "translatedText": "Looks past petty gain to\nserve the greater cause.",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1328",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "45f4cd674be5e78983d52e21637ab501b69712b15643d4c55765f2c0eff44354",
+      "status": "translated",
+      "translatedText": "No open grievance, yet has\nno wish to join councils.",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1329",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "c3406ec42a4d4615d4d01870224a7a2704f24d98f8fe5421d67ddfb0fe46867a",
+      "status": "translated",
+      "translatedText": "Openly voices discontent.\nYour ways grate on them…",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1330",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "d6fb4b9cae6ff881d2cc1bb3ec6f420af7752c684fcf27456f7d8cd5d9db6303",
+      "status": "translated",
+      "translatedText": "Does nothing but complain.\nClearly bears hostility…",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1331",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "5c6d757492773e58d9e0bfceacec150f917bccc6a24d021bae50e733081371b7",
+      "status": "translated",
+      "translatedText": "Beyond mere complaints,\nnow hurls open insults…",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1332",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "3873d0df36cde15695812a6c2269274bfa2bcce6d5e83f89dea47102762c92fe",
+      "status": "translated",
+      "translatedText": "Cold glares and abuse cut\ndeep. Murder hangs near…",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1333",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "ae3f70b3c97f437def7d86274866dbe90a8406fdbdbdf46baad5f4bc1054e09f",
+      "status": "translated",
+      "translatedText": "Purrs and nuzzles up near.\nHardly seems a monster.",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1334",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "a6589c85a43cc0c60688ec55978c7dc046ab20af5b9545c85fb115967f1c53ab",
+      "status": "translated",
+      "translatedText": "Deeply attached to you.\nWill fight as loyal kin.",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1335",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "3f9d1fc6dd25da9ba6b8c6e9ff664067e7ad2a4cc92912def014f787c3791331",
+      "status": "translated",
+      "translatedText": "Still wary, yet content so\nlong as it gets fed.",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1336",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "80d19f03112c5242a01a51b2ac411f72383c8be87b505a2d8f92178e89af97d9",
+      "status": "translated",
+      "translatedText": "Backs away on guard when\nnear. Hardly tame at all…",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1337",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "20244323c10da7f046541967d367cf7923f41aa74aa8ef3b1221788848197043",
+      "status": "translated",
+      "translatedText": "Bristles with raw malice.\nReady to pounce at once…",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1338",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "be427a557a38d7291ea3bdaa0571e7fb687fcdc4cda1835d1286746874a4cf02",
+      "status": "translated",
+      "translatedText": "A leader is always alone.\nI know that well enough…",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.a3.1339",
       "locale": "en",
-      "status": "untranslated",
-      "translatedText": null,
-      "updatedAt": "2026-12-22T12:36:15.560Z",
-      "updatedBy": "extraction"
+      "sourceHashAtTranslation": "5d307d2065540d4a43aacf8a9842f3eed241b0edb4c9af2e36115ce031215f6d",
+      "status": "translated",
+      "translatedText": "No way to read that heart…\n",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.bank06.1443",
@@ -2435,7 +2464,7 @@
       "sourceHashAtTranslation": "99ac85c9a67d4f4d7560934310cd96957aaf586a4e04145bd77a6214deab9395",
       "status": "translated",
       "translatedText": "Dark Knights Loslorien",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2444,7 +2473,7 @@
       "sourceHashAtTranslation": "34489b4f2978e3b352ba0aa725e2f6d9cc76187c02660ad8a64f799dcca1ffd5",
       "status": "translated",
       "translatedText": "Kingdom of Bakram-Valeria",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2453,7 +2482,7 @@
       "sourceHashAtTranslation": "d3badbccc6587c6cf146d0be897e41cf9f5d77f9131d78bbd87e1bf82a8139a7",
       "status": "translated",
       "translatedText": "Kingdom of Galgastan",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2462,7 +2491,7 @@
       "sourceHashAtTranslation": "ed86b1c4e9789b2f151d71d74e5654d9f1b3e6bb63a4a972558f95c2e6f0c5f3",
       "status": "translated",
       "translatedText": "Walister Resistance",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2471,7 +2500,7 @@
       "sourceHashAtTranslation": "41b6dd78a9208accef606e780e8ec5c397d8deaf7d72745d710049db934dc283",
       "status": "translated",
       "translatedText": "Valeria Liberation Front",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2480,7 +2509,7 @@
       "sourceHashAtTranslation": "9c8da805a9b62849f9829591b0e0eb45b39b3d25122c457add17195783ea6732",
       "status": "translated",
       "translatedText": "Order of Philaha",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2489,7 +2518,7 @@
       "sourceHashAtTranslation": "15c4485dc099a81ef25e2be683d9fc78b44cf1eab9cbf29e6c496bc7ab6ec4fb",
       "status": "translated",
       "translatedText": "Former New Xenobia",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2498,7 +2527,7 @@
       "sourceHashAtTranslation": "37f4a45dcccfba1a27fb330397138b758256cb7f2db590eefb0940e92a113bda",
       "status": "translated",
       "translatedText": "Unknown",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2507,7 +2536,7 @@
       "sourceHashAtTranslation": "e48f3da5777a925b587bdb3592aad7c984e50b3530be3a220bbf6289a97d2e8d",
       "status": "translated",
       "translatedText": "Walister Resistance",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2516,7 +2545,7 @@
       "sourceHashAtTranslation": "630cd20f50a778cb96b71f2e0edfbf6b667d4c3bc0c29b0abf975086cfcde3a7",
       "status": "translated",
       "translatedText": "Bandits",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2525,7 +2554,7 @@
       "sourceHashAtTranslation": "64820c460915e8309c2de08da414b723469dceb5a527f37fe1e35789479483ec",
       "status": "translated",
       "translatedText": "Stragglers",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2534,7 +2563,7 @@
       "sourceHashAtTranslation": "6e8809d6b476c80dd1a9d257451e83ccac26e5d72c0a50d03805141dfac38be0",
       "status": "translated",
       "translatedText": "Pirates",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2543,7 +2572,7 @@
       "sourceHashAtTranslation": "dacdbcd56f624424fd4a13e1c69b551bbf876f7e8e77cc60f9028865c23c4280",
       "status": "translated",
       "translatedText": "Neo-Walister Liberation League",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2552,7 +2581,7 @@
       "sourceHashAtTranslation": "9295d3438ea7594e8cb22e801fa10cb6a3b81a4ca90d88a832c19d0f22ab6033",
       "status": "translated",
       "translatedText": "Bounty Hunters",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2561,7 +2590,7 @@
       "sourceHashAtTranslation": "10f4f34dc7b46fc516131438997559888c91ec13900db03322601b268ca02b42",
       "status": "translated",
       "translatedText": "Undead",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2570,7 +2599,7 @@
       "sourceHashAtTranslation": "dee1f13662aef3a9e8db755c1a01364e8d8621cc946410ebd1616d485d997b64",
       "status": "translated",
       "translatedText": "Xenobian",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2579,7 +2608,7 @@
       "sourceHashAtTranslation": "af36f2c28924cccc1b1454eaac028749f9626baa282946d81acffd2b65014b88",
       "status": "translated",
       "translatedText": "Lodisian",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2588,7 +2617,7 @@
       "sourceHashAtTranslation": "108d70946887a127f08952374f680e18d9d0d2197b19b18aaa160a8fabd2c107",
       "status": "translated",
       "translatedText": "Walister",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2597,7 +2626,7 @@
       "sourceHashAtTranslation": "339be4388be3931139f203643a0b7615e5d0ffeecd8a010f2a8f0901d3a8e35d",
       "status": "translated",
       "translatedText": "Galgastani",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2606,7 +2635,7 @@
       "sourceHashAtTranslation": "09ded1d3ffa3001f12e50ea212c8bcf19daae3696d3cc2dc756588d45969715a",
       "status": "translated",
       "translatedText": "Bakram",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2615,7 +2644,7 @@
       "sourceHashAtTranslation": "bf0a9320e9fb6784621442fa8f521df9e60eeb2cbe6c88de33c12ce89af51a08",
       "status": "translated",
       "translatedText": "Unknown",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2624,7 +2653,7 @@
       "sourceHashAtTranslation": "b1a87933c493ef7655e09977561f2b3dc769447c5f68aac6f525eee2205ca11f",
       "status": "translated",
       "translatedText": "Coritanae Castle",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2633,7 +2662,7 @@
       "sourceHashAtTranslation": "7b699a8517e361dd5975478a54be7e5794c388476c606c56dafb4c0a0ea78330",
       "status": "translated",
       "translatedText": "Capital Heim",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2642,7 +2671,7 @@
       "sourceHashAtTranslation": "993ddf1477aa00207d9c13f902caa306ba9889edf2c2bd92f7bc1cfaf11c4f0b",
       "status": "translated",
       "translatedText": "Port Golyat",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2651,7 +2680,7 @@
       "sourceHashAtTranslation": "97796a67e1e1c641232464a9f16d3833333557503cce4e9ef250a0dcdc7a023e",
       "status": "translated",
       "translatedText": "Heim Castle",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2660,7 +2689,7 @@
       "sourceHashAtTranslation": "4780b743380a7d9c7406a60a52e8575544f433d35e38ae0c8fe7e25ad08b9d5f",
       "status": "translated",
       "translatedText": "Krysaro",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2669,7 +2698,7 @@
       "sourceHashAtTranslation": "693321e0384663c7dad4e04ca42b10e9768d46b2dcbc7f551c391e5586607da8",
       "status": "translated",
       "translatedText": "Port Golyat",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2678,7 +2707,7 @@
       "sourceHashAtTranslation": "fd0416d594187283dcc7aa10789a4eeaea138ecd352c1822abc6a2b7365ef905",
       "status": "translated",
       "translatedText": "Ancient City Rhime",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2687,7 +2716,7 @@
       "sourceHashAtTranslation": "d7e9ebabafc1caad7e41a4196aaabe148e6182f3202df4095c6c28a796e0d8b2",
       "status": "translated",
       "translatedText": "Port Asyton",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2696,7 +2725,7 @@
       "sourceHashAtTranslation": "3430d5c3564ae8977ca871ee034ff930a43e6dc77990ed3f0ecc5aa7a7073012",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2705,7 +2734,7 @@
       "sourceHashAtTranslation": "82a99789437dce608120903ffde76d5c9c6986c698d2b925d497b7e58a6771eb",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2714,7 +2743,7 @@
       "sourceHashAtTranslation": "790815e2eb3f9f27150b0f6911d6adb36898346c244042efa486dd9fc0b57ba3",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2723,7 +2752,7 @@
       "sourceHashAtTranslation": "24798e1545a1300480d0ccbf7bc261562ace5c58fdb7561038741ee6cf57849b",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2732,7 +2761,7 @@
       "sourceHashAtTranslation": "0cd4d2f88605bd16eacca203bd14a984cb88ede6fb6bfb7a8099508eacdc9418",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2741,7 +2770,7 @@
       "sourceHashAtTranslation": "a895ab010b4531d4eb5a2b67fe11c619c65a774e3fdba4b134a42ee916b84989",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2750,7 +2779,7 @@
       "sourceHashAtTranslation": "4f206ab9c8516567112b1d242bc7e2f1f42102ccfaeda65cda84d3737a69f4a0",
       "status": "translated",
       "translatedText": "Ancient City Rhime",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2759,7 +2788,7 @@
       "sourceHashAtTranslation": "f62818e6ed5123a81d15d6ab894ff0c4f9c3657d98a81f1c4bce4727d1c5d552",
       "status": "translated",
       "translatedText": "Ancient City Rhime",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2768,7 +2797,7 @@
       "sourceHashAtTranslation": "e35465c3c571e06e1a0de31d3fcb136d03d33a2e842b5162fa674e04a898b6f6",
       "status": "translated",
       "translatedText": "Ancient City Rhime",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2777,7 +2806,7 @@
       "sourceHashAtTranslation": "41906496b66ed0524d0ef1f32026243d62cbda4ecf47a32c62e2b7dbf745cedb",
       "status": "translated",
       "translatedText": "Ancient City Rhime",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2786,7 +2815,7 @@
       "sourceHashAtTranslation": "cc8c9c4290cbe2579a3e57def10068a3283bed577c750b5c4171c2124172dca5",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2795,7 +2824,7 @@
       "sourceHashAtTranslation": "be88d84bd4f136499c546c9d93ecc029c54c5dddf767b4c0c4f93a5a7e5be9ac",
       "status": "translated",
       "translatedText": "Port Golyat",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2804,7 +2833,7 @@
       "sourceHashAtTranslation": "9e86837c2171063896a602c8f02c566fc5cb8533143f33338a8147290cde6fec",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2813,7 +2842,7 @@
       "sourceHashAtTranslation": "c7be493a577798e0c58023e03e1a218f0668a2a646b959afc441c99c3b5e47b3",
       "status": "translated",
       "translatedText": "Oeram",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2822,7 +2851,7 @@
       "sourceHashAtTranslation": "6b3ca2cb31395c20e642016ea2c142f86abcb7b349d2166c81f34191aad076b6",
       "status": "translated",
       "translatedText": "Balmamusa",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2831,7 +2860,7 @@
       "sourceHashAtTranslation": "eab5fce01353ef28004500fa6f9ef19c15d73577f7d9ed82101dceb290c80bf3",
       "status": "translated",
       "translatedText": "Krysaro",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2840,7 +2869,7 @@
       "sourceHashAtTranslation": "25f2ddbf8e07e5e8f8c1d87590b638c869ef96fa63c3bd6db9b7253e6a94cd96",
       "status": "translated",
       "translatedText": "Grimsby",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2849,7 +2878,7 @@
       "sourceHashAtTranslation": "3c58c2b1111b281079092ec8791dade8da0292a496faf9ab4dc0ad049ce1edc0",
       "status": "translated",
       "translatedText": "Balmamusa",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2858,7 +2887,7 @@
       "sourceHashAtTranslation": "2ad4fc587aceafda4808efcc28a4db536441afed5b5c9042a21259d58b6db706",
       "status": "translated",
       "translatedText": "Balmamusa",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2867,7 +2896,7 @@
       "sourceHashAtTranslation": "fa8c697001b37b1e7c90017db5d985809382b53a7c014751d2d966a10f9be134",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2876,7 +2905,7 @@
       "sourceHashAtTranslation": "be91fd68762901fff8fcbed357e4c5c2623c720a09c86356a92fa3797accf03d",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2885,7 +2914,7 @@
       "sourceHashAtTranslation": "7ab7a79c8e9aea465537e363286d115c15adf1dff275fa621731d5eb32f539ff",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2894,7 +2923,7 @@
       "sourceHashAtTranslation": "a60499eaeffec58baa1e330ff1156d5fe0fe620ceb3adf24f3121039941d9e7c",
       "status": "translated",
       "translatedText": "Almorica Castle Gate",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2903,7 +2932,7 @@
       "sourceHashAtTranslation": "8227d0ae665e642e8544e230a196bde3fea66044c854dd5777fa414c1c410108",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2912,7 +2941,7 @@
       "sourceHashAtTranslation": "5cc984d52b1da1a0fa8fc45522d02373cb0eaeb7241e23c030e8a89e06dd3fea",
       "status": "translated",
       "translatedText": "Coritanae Castle Gate",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2921,7 +2950,7 @@
       "sourceHashAtTranslation": "bc819caf7a1fbfb4df8e2de36bfa5efc484e760a321c3a587e97fa5e48b0120b",
       "status": "translated",
       "translatedText": "Brigantys Castle South",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2930,7 +2959,7 @@
       "sourceHashAtTranslation": "bb34b34351c3426f9364443227c8e74828a39e6574f2cc3a3bb3fdb9996565e7",
       "status": "translated",
       "translatedText": "Brigantys Castle West",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2939,7 +2968,7 @@
       "sourceHashAtTranslation": "8d9718b028d176b9bb21b004db71faf262660b0eb7d849e705f0f19db0cf547a",
       "status": "translated",
       "translatedText": "Phidoch Castle South",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2948,7 +2977,7 @@
       "sourceHashAtTranslation": "ef5f9b57fe1724b4f3e0a771d44f4547ea8de0892963f9011f3f9cca0be9d1d6",
       "status": "translated",
       "translatedText": "Phidoch Castle West",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2957,7 +2986,7 @@
       "sourceHashAtTranslation": "d9a8c7d02c13e2c6a470bb58280da37f8c56031868764996e5d9946fe84d6122",
       "status": "translated",
       "translatedText": "Barnicia Castle Gate",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2966,7 +2995,7 @@
       "sourceHashAtTranslation": "ea4dfa07227c94eda33b02067d1c2a6ad139208035fb8f9ad87367978d8795e8",
       "status": "translated",
       "translatedText": "Barnicia Castle Courtyard",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2975,7 +3004,7 @@
       "sourceHashAtTranslation": "f13ec93eb9e00ebfa14177c3930d127730b9bc60a65b781ccb5a7a956d099f92",
       "status": "translated",
       "translatedText": "Heim Castle Rear Gate",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2984,7 +3013,7 @@
       "sourceHashAtTranslation": "f711cf5d41cd79f828abf6a74de2634a3b03058728c82cc2add7aed34c9dfc06",
       "status": "translated",
       "translatedText": "Heim Castle Gate",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -2993,7 +3022,7 @@
       "sourceHashAtTranslation": "5fdba4276eab7420a5afac1aacbbd794e55383679dc53004683234362c099de8",
       "status": "translated",
       "translatedText": "Heim Castle South",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3002,7 +3031,7 @@
       "sourceHashAtTranslation": "f639b7f0bac6d2ea2d83a27b01f86035bf18b26c90dbdc5e29b03f063bcc47dd",
       "status": "translated",
       "translatedText": "Heim Castle Courtyard",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3011,7 +3040,7 @@
       "sourceHashAtTranslation": "8c38759ca3b27b2ada983782ceb044197c4b039a6ad556c8c07c3cb49c42987b",
       "status": "translated",
       "translatedText": "Almorica Castle Interior",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3020,7 +3049,7 @@
       "sourceHashAtTranslation": "552a96d12403143886c2251d11d42fad0d70da0d92cc69529d5765b099a3e2d9",
       "status": "translated",
       "translatedText": "Barnicia Castle Interior",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3029,7 +3058,7 @@
       "sourceHashAtTranslation": "bd786c5fe452803be44c01ef775c9d37d0b7ff6a6c8b1ac23393d8277c5b426d",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3038,7 +3067,7 @@
       "sourceHashAtTranslation": "4af2b22000e9d4f8de9acbce53b6d3a98f88bda09a543d4b3c25348b422f8f05",
       "status": "translated",
       "translatedText": "Brigantys Castle Interior",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3047,7 +3076,7 @@
       "sourceHashAtTranslation": "beca400e64878f0310eed04ba5e4ceee78e71cbf2dfaa5d507b468d57323a4f1",
       "status": "translated",
       "translatedText": "Coritanae Castle Interior",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3056,7 +3085,7 @@
       "sourceHashAtTranslation": "49305c1d478500c4b21e24fa9add454b4c90be505a49714ff9ac76cebd0f32c5",
       "status": "translated",
       "translatedText": "Phidoch Castle Interior",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3065,7 +3094,7 @@
       "sourceHashAtTranslation": "aaf3c861c8bc5f1ef29bd62c0f9418daffb847e93764ce2f495693ac2c5b2f41",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3074,7 +3103,7 @@
       "sourceHashAtTranslation": "ec299fa25254ec6f90211e49e67569fef7378fbec1e3d4ec38bd79352586482f",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3083,7 +3112,7 @@
       "sourceHashAtTranslation": "8b6bd14d4d1281375b00645d38ab0d8506a704ee494bad2303fbf5a314ed5a57",
       "status": "translated",
       "translatedText": "Heim Castle Interior",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3092,7 +3121,7 @@
       "sourceHashAtTranslation": "8ae584ee9204441de828377ed7cb94037e54b56f4826233e4f65643587d2ebd3",
       "status": "translated",
       "translatedText": "Qadriga Fortress",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3101,7 +3130,7 @@
       "sourceHashAtTranslation": "c841c0b09a2e3afb6f8d6d032e2917903693014d7703d0ceea21c2b09103524d",
       "status": "translated",
       "translatedText": "Boed Fortress",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3110,7 +3139,7 @@
       "sourceHashAtTranslation": "67bd80eeb995aadea8429e6830f4bab2cfed1c0fac69f4a7f47cb9a9dfed074a",
       "status": "translated",
       "translatedText": "Ndamsa Fortress",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3119,7 +3148,7 @@
       "sourceHashAtTranslation": "e046a446ac10d86563b6c39c20f6467f0e0e766b0f023511e30afb6a261d0a31",
       "status": "translated",
       "translatedText": "Gecho Fortress",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3128,7 +3157,7 @@
       "sourceHashAtTranslation": "c7a1307cea64a3353fa603ab2ab9760916c7c2bbc131d0f6db3715b95f7efa72",
       "status": "translated",
       "translatedText": "Lhazan Fortress",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3137,7 +3166,7 @@
       "sourceHashAtTranslation": "b1c4573a56cde4203590c9e883c283b2bd4dfb0e70ff472f2cbd1ca71bb07bd9",
       "status": "translated",
       "translatedText": "1F Hanging Gardens Entrance",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3146,7 +3175,7 @@
       "sourceHashAtTranslation": "7f2f3dce6a7b10a2d8ebf2601ec3ed3781817ea8a4bb39d5e6d9e80dbb04bc1b",
       "status": "translated",
       "translatedText": "6F Blue Corridor",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3155,7 +3184,7 @@
       "sourceHashAtTranslation": "dea92fef1d2d8b0c232f1afd361798c4de2fa6939ac2dfc95d581ae1d5590a6c",
       "status": "translated",
       "translatedText": "12F Red Corridor",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3164,7 +3193,7 @@
       "sourceHashAtTranslation": "5162111d540bfed86511abd994c04ffdacf005ce505eb67c9477984b4e45a07b",
       "status": "translated",
       "translatedText": "2F Back of the Water Serpent",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3173,7 +3202,7 @@
       "sourceHashAtTranslation": "c1432fc77700592625d3ae9e7653e46689c2ca32b6f056b22e4f90ed60f5e7c5",
       "status": "translated",
       "translatedText": "3F Man with Clenched Fist",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3182,7 +3211,7 @@
       "sourceHashAtTranslation": "5eb3396983d66a26ffc3b6c9204e899961263125d2ac879cff8db03ae5febc50",
       "status": "translated",
       "translatedText": "4F Woman of Clicking Heels",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3191,8 +3220,8 @@
       "sourceHashAtTranslation": "300bbf9e56c4d9afd09a7ddb7962c80c59c5644c8cb1493db72b4aeef8fee2d3",
       "status": "translated",
       "translatedText": "5F Topaz Tears",
-      "updatedAt": "2026-12-22T00:12:52.224Z",
-      "updatedBy": "manual"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.bank06.2027",
@@ -3200,7 +3229,7 @@
       "sourceHashAtTranslation": "f13adee818d2bc2ceb0bd23411e76aaf30f9a5b27cf2056dba812087cb181ac1",
       "status": "translated",
       "translatedText": "7F Song of Raven Hair",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3209,7 +3238,7 @@
       "sourceHashAtTranslation": "da5913ebf5e0580bf75671c8ba9e28499496d97475ae51236ce60264e22c1431",
       "status": "translated",
       "translatedText": "8F Dream of Bliss",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3218,7 +3247,7 @@
       "sourceHashAtTranslation": "d2ff65e1163dda71430dd2577a60842ba95cb0d9710d27ca2da37210a12516ca",
       "status": "translated",
       "translatedText": "9F Altar of Fine Wine",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3227,7 +3256,7 @@
       "sourceHashAtTranslation": "4feb0c7c0e941f33174f1ce45785cf9fdc5f5441115ba3fdd6f36f4e6e82f4fd",
       "status": "translated",
       "translatedText": "10F Honeymoon Days",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3236,7 +3265,7 @@
       "sourceHashAtTranslation": "95201669d258b1ca74e1583d3f944d7d8eaa7ffb61f157eb9c333c377f2ad029",
       "status": "translated",
       "translatedText": "11F Beast Baring Fangs",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3245,7 +3274,7 @@
       "sourceHashAtTranslation": "f1d195ab354cf4a1da1af3b18e1138aee80aa705648e9ea3900e04fa1d219747",
       "status": "translated",
       "translatedText": "16F Black Corridor",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3254,7 +3283,7 @@
       "sourceHashAtTranslation": "d899a82082292617c554365d1169231f7eeb25e46d13c53e4064babacf1bba19",
       "status": "translated",
       "translatedText": "14F Chamber of Vows",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3263,7 +3292,7 @@
       "sourceHashAtTranslation": "1dfa85d72b44f30d3a2699789d4f96752d6fbb25eb2583ab915d947ae667e0b1",
       "status": "translated",
       "translatedText": "15F Stargazer",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3272,7 +3301,7 @@
       "sourceHashAtTranslation": "f46c73e496ce140d183ef4cb6409331d41aab0f05dd79f1c5850d5f454cf64bd",
       "status": "translated",
       "translatedText": "13F Chime of Passing Time",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3281,7 +3310,7 @@
       "sourceHashAtTranslation": "44cb0f3026cd9be41c91785d68cf2f72e09acba8cec46473545d37ac8b8046a4",
       "status": "translated",
       "translatedText": "17F White Corridor",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3290,7 +3319,7 @@
       "sourceHashAtTranslation": "fc41d0c6de82c682be993b0ac8cf79baaab5e21c70d0cda0555e2a0eb8912f3d",
       "status": "translated",
       "translatedText": "18F Between Heaven and Earth",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3299,7 +3328,7 @@
       "sourceHashAtTranslation": "30562c4cd69960aa5dd390ae2b678c50e917e411106bbfa8e29a19db0d96780f",
       "status": "translated",
       "translatedText": "Bahanna Highlands",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3308,7 +3337,7 @@
       "sourceHashAtTranslation": "a839b034279c4fe38faa262d7a9bc9e9578a38db8933dcf598ba3c1f2241ad01",
       "status": "translated",
       "translatedText": "Madura Drift",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3317,7 +3346,7 @@
       "sourceHashAtTranslation": "7e77f9e583a687a8db66a966c27a166a7e259141968c2e017c3f6d68c725b8d2",
       "status": "translated",
       "translatedText": "Tynemouth Hill",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3326,7 +3355,7 @@
       "sourceHashAtTranslation": "7a430de98a5d77e0305cb0fb587632ae71aa9cd93e5657a8fa96610598636b33",
       "status": "translated",
       "translatedText": "Lambiss Hill",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3335,7 +3364,7 @@
       "sourceHashAtTranslation": "6aa4c8effd21038730c510391288d19402b41f93e29f1624e4ff8eddcceb23ef",
       "status": "translated",
       "translatedText": "Golborza Plain",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3344,7 +3373,7 @@
       "sourceHashAtTranslation": "1250044330515e7b454a7798f66f4a9aa303c0fd04dc81006f0ec81677323ac1",
       "status": "translated",
       "translatedText": "Belmorose Plateau",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3353,7 +3382,7 @@
       "sourceHashAtTranslation": "898bb80df5157eb918889ceabf9f23c37baccdab78d9408e93906c8e92580185",
       "status": "translated",
       "translatedText": "Xeod Moors",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3362,7 +3391,7 @@
       "sourceHashAtTranslation": "7b15b0350df8a8ceff53ba7c0174d737b14fc0a96f2573b59276b166ab36504a",
       "status": "translated",
       "translatedText": "Bortegun Plains",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3371,7 +3400,7 @@
       "sourceHashAtTranslation": "1c0cf4f0e3d715926b2c7d36343b346280b41f1ff722c621eca0481bb2a333ef",
       "status": "translated",
       "translatedText": "Swansea Forest",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3380,7 +3409,7 @@
       "sourceHashAtTranslation": "6d285204d1a0bd283ea4db5b4e4d85ca831dc59f02ddb5d9d6694863ea6e1d77",
       "status": "translated",
       "translatedText": "Nimrah Woods",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3389,7 +3418,7 @@
       "sourceHashAtTranslation": "6285b814c7b8bef964047d5b040ec9d990eb36c66c45a8d9ff0ec5a7333d7fcb",
       "status": "translated",
       "translatedText": "Lake Bordu",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3398,7 +3427,7 @@
       "sourceHashAtTranslation": "39db4cd998d7ffff9c271d811cb26b698e7edc1ac2e11c144867bd9e566bf792",
       "status": "translated",
       "translatedText": "　",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3407,7 +3436,7 @@
       "sourceHashAtTranslation": "e04dc7f087af7b295e3c2745536d4cda64e230aeb1e8da23a4f698e2309eec0b",
       "status": "translated",
       "translatedText": "Bolder Desert",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3416,7 +3445,7 @@
       "sourceHashAtTranslation": "4d52fe16947c4cd4233eb3bed593e44ad6c40f4291931f91c49622e2ef817f14",
       "status": "translated",
       "translatedText": "Yoromza Canyon",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3425,7 +3454,7 @@
       "sourceHashAtTranslation": "a7f9dc73e3d8fd5c8f7f1466b8c50d8512360355ceb5d1256558f2aea7097855",
       "status": "translated",
       "translatedText": "Mount Hedon",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3434,7 +3463,7 @@
       "sourceHashAtTranslation": "f4ba1923bbf637e6a4966cb56e79808dd5e0c38abec03eb24ffce51063ec753b",
       "status": "translated",
       "translatedText": "Mount Weobry",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3443,7 +3472,7 @@
       "sourceHashAtTranslation": "4c702893b93180709daf625bc076227e1f7a7aae463642458fb36eb86f63bc73",
       "status": "translated",
       "translatedText": "Palace of the Dead Depths",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3452,7 +3481,7 @@
       "sourceHashAtTranslation": "3d7ed6eb06eaed78eac82e3c17934195b07f6efae2acbd2986e1df0ed1471354",
       "status": "translated",
       "translatedText": "Temple of Hahnela",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3461,7 +3490,7 @@
       "sourceHashAtTranslation": "d070f0a9d41a231f051977ab0751904a5d10e3c5887bc0575c4fea1eb8e8cc16",
       "status": "translated",
       "translatedText": "Temple of Zoshonel",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3470,7 +3499,7 @@
       "sourceHashAtTranslation": "d72b974853b246e38b13fdda9fea292fcbe805e68340963dd85d9dd5e177efd9",
       "status": "translated",
       "translatedText": "Temple of Vaasa",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3479,7 +3508,7 @@
       "sourceHashAtTranslation": "91addb21ed3895a33ea5daad8b85fb6bf30731e035629d3cdd07367308cd5923",
       "status": "translated",
       "translatedText": "Temple of Gruza",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3488,7 +3517,7 @@
       "sourceHashAtTranslation": "1700499f0d5656fd3d1adb86399b9cc36bdcf1caf419ca10a44ce627f8d1b833",
       "status": "translated",
       "translatedText": "Temple of Banhamuba",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3497,7 +3526,7 @@
       "sourceHashAtTranslation": "9374f0245f5f5b9c64f823a132989c5bd002b3298df07cbf4eb087249a80c32a",
       "status": "translated",
       "translatedText": "Palace of the Dead B1",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3506,7 +3535,7 @@
       "sourceHashAtTranslation": "950d6cd906ef268e6eed5105a8a58fb5f346f3318255d1a37a0b7a0cdce45f07",
       "status": "translated",
       "translatedText": "Palace of the Dead B2",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3515,7 +3544,7 @@
       "sourceHashAtTranslation": "5e8364dbd68c0f9b3f4938810fb0ee94e8487da6a542591d62b8d3bc5dc49fb4",
       "status": "translated",
       "translatedText": "Palace of the Dead B3",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3524,7 +3553,7 @@
       "sourceHashAtTranslation": "05bb472230ee49963b5964bc168162a5cc4b6ed549308b5a3622c3842b68ed04",
       "status": "translated",
       "translatedText": "Palace of the Dead B4",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3533,7 +3562,7 @@
       "sourceHashAtTranslation": "eafc6554de43517cfa42b4ac48f45d6914a68f58f0726f101bf9260cea6b302b",
       "status": "translated",
       "translatedText": "Palace of the Dead B5",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3542,7 +3571,7 @@
       "sourceHashAtTranslation": "1adedcfb303879be68c27007e256e19cc2aa8a62eb5b6b9f48f617454664d10d",
       "status": "translated",
       "translatedText": "Palace of the Dead B10",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3551,7 +3580,7 @@
       "sourceHashAtTranslation": "af5d38c68a8c9d206b00149167bb7bee304913c68615b7c62a65c335c0ed9e48",
       "status": "translated",
       "translatedText": "Palace of the Dead B15",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3560,7 +3589,7 @@
       "sourceHashAtTranslation": "3bf0148bf345355d17dc83dc95bbceb942b3f035325606495a532da4b77abcf8",
       "status": "translated",
       "translatedText": "Palace of the Dead B20",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3569,7 +3598,7 @@
       "sourceHashAtTranslation": "307577471414454762a700088749969ef4cd0ee25e9ae43c77f4ff2ab9a44e7d",
       "status": "translated",
       "translatedText": "Palace of the Dead B25",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3578,7 +3607,7 @@
       "sourceHashAtTranslation": "d1968ecb597940367a892d7b4af918a9b1015a98f49e497769aa1d5a16c84c17",
       "status": "translated",
       "translatedText": "Palace of the Dead B30",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3587,7 +3616,7 @@
       "sourceHashAtTranslation": "596ea07eb0de7c0aad7ff6ff11dbb90eccee302e1dd455c504ba5a9a597d2f11",
       "status": "translated",
       "translatedText": "Palace of the Dead B35",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3596,7 +3625,7 @@
       "sourceHashAtTranslation": "dc5269464ce7f161a558c70d258b9a4f2d8ff8d8926e9179f40dabf5817af5fc",
       "status": "translated",
       "translatedText": "Palace of the Dead B40",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3605,7 +3634,7 @@
       "sourceHashAtTranslation": "20ee411e0470e13d53fe9c1882ea138631caf4cbb1954e3cd6d506a3d62492fb",
       "status": "translated",
       "translatedText": "Palace of the Dead B45",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3614,7 +3643,7 @@
       "sourceHashAtTranslation": "3b020befc7da71054ee28d8d9744c602632fe94edccd3aaa656fcec59ea0480b",
       "status": "translated",
       "translatedText": "Palace of the Dead B50",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3623,7 +3652,7 @@
       "sourceHashAtTranslation": "895bd8a9728f5153cbf3448185eca7d9f1cd0a08cfeb7620de3d728d79cca6be",
       "status": "translated",
       "translatedText": "Palace of the Dead B55",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3632,7 +3661,7 @@
       "sourceHashAtTranslation": "195aa148f68988d9d0a20828a60c3dcbb6a7adc53e53388ce5457ef00a96ee81",
       "status": "translated",
       "translatedText": "Palace of the Dead B60",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3641,7 +3670,7 @@
       "sourceHashAtTranslation": "3a7ef71ca2b427900386d312f37a4ef9ae9cf4ee7a90549391c3edf19e7a47d5",
       "status": "translated",
       "translatedText": "Palace of the Dead B65",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3650,7 +3679,7 @@
       "sourceHashAtTranslation": "aa27bac62afc57a456ac95d2ac23a5508a1fc8274c1bc7f660e8b0d4037d6dce",
       "status": "translated",
       "translatedText": "Palace of the Dead B70",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3659,7 +3688,7 @@
       "sourceHashAtTranslation": "8d6b93c4f29a2afa0ef569e1f5c6c95106aa4a4e3238e42d3dbead85ca9eb9a4",
       "status": "translated",
       "translatedText": "Palace of the Dead B75",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3668,7 +3697,7 @@
       "sourceHashAtTranslation": "921730fcf1ad421930d2874170aa7fc0d8b5915ecead0504513a60359ba2b1e3",
       "status": "translated",
       "translatedText": "Palace of the Dead B80",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3677,7 +3706,7 @@
       "sourceHashAtTranslation": "9897e1d4d984b889504da0eca1b59b8439da15e9be8af9ff0954ca5cc0b9fda9",
       "status": "translated",
       "translatedText": "Palace of the Dead B85",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3686,7 +3715,7 @@
       "sourceHashAtTranslation": "6af645491b3d2290987b5de38c1d4bcdd10f7070a3a0759c8186de87745577d1",
       "status": "translated",
       "translatedText": "Palace of the Dead B90",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3695,7 +3724,7 @@
       "sourceHashAtTranslation": "78acf833c8d38a5e53ea1c16ba12eb174a0cf90eeafc835c85b6b6783cf3fb07",
       "status": "translated",
       "translatedText": "Palace of the Dead B95",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3704,7 +3733,7 @@
       "sourceHashAtTranslation": "46ab34d99d0d4c0acad02fe8dda87018f987ce4e92ea3c1dc872c78629895173",
       "status": "translated",
       "translatedText": "Palace of the Dead",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3713,7 +3742,7 @@
       "sourceHashAtTranslation": "61053fe47e8195ad9525db7f6868f6393d3f766a98f73c4ef0ce4d6a97aa0f9c",
       "status": "translated",
       "translatedText": "Catacombs Entrance",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3722,7 +3751,7 @@
       "sourceHashAtTranslation": "3855e30db3102437b4473fb7fa489aee14a7e3e256ca32c8b935e282154388c1",
       "status": "translated",
       "translatedText": "Ruins of the Old Era",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3731,7 +3760,7 @@
       "sourceHashAtTranslation": "410f491ad1a87911eb8930e0c750dcdeaefb71ef8e7885dfcdced16f2f30c2f8",
       "status": "translated",
       "translatedText": "Chamber of the Seal",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3740,7 +3769,7 @@
       "sourceHashAtTranslation": "869ba88c7631fb1c79c4dea920c90a818cef67b48efe1708aa986aaed2c69002",
       "status": "translated",
       "translatedText": "Chamber of the Seal",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3749,7 +3778,7 @@
       "sourceHashAtTranslation": "ffa98630177f645e9c75f5cdb8c97ac8d9e79f21a8137ddb7c150c41ef82e065",
       "status": "translated",
       "translatedText": "Retreat",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3758,7 +3787,7 @@
       "sourceHashAtTranslation": "06548d4fb7cd46135ca887fc23f17592eaafefe50e73b2d1c4757ed47afc2b60",
       "status": "translated",
       "translatedText": "Palace of the Dead",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3767,7 +3796,7 @@
       "sourceHashAtTranslation": "5d14e1ed8404b7207e5d9a323cc6d7e3e9f8b384c76b8c26de82871dcda5f55f",
       "status": "translated",
       "translatedText": "Bortegun Plains",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3776,7 +3805,7 @@
       "sourceHashAtTranslation": "f590f121e40ef598ca9b53b3eaa4a1bf036939d8a36d39bfdf0d0759f65a96a8",
       "status": "translated",
       "translatedText": "Belmorose Plateau",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3785,7 +3814,7 @@
       "sourceHashAtTranslation": "856908fb7d8278f6a726a19790e353d7419969b3a92027acdf1718cc92cca6fe",
       "status": "translated",
       "translatedText": "Madura Drift",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3794,7 +3823,7 @@
       "sourceHashAtTranslation": "aaf818b922ba340034a91d3ebf6ac403581745c426c2c2e51ca2c4836c03015e",
       "status": "translated",
       "translatedText": "Brigantys Castle",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3803,7 +3832,7 @@
       "sourceHashAtTranslation": "cfce34134deaf70b376ee0caee24d049881304eb84d6d34a7fc1d51ee942ce40",
       "status": "translated",
       "translatedText": "Ndamsa Fortress",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3812,7 +3841,7 @@
       "sourceHashAtTranslation": "5bb337c90c540d43397904f710a5a0897b4299461d10287cfd1597aa97d7b388",
       "status": "translated",
       "translatedText": "Temple of Banhamuba",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3821,7 +3850,7 @@
       "sourceHashAtTranslation": "f42b50244a363228fc0f5204e2b8d653e814421f0b07bb0564fb687eafc6b21c",
       "status": "translated",
       "translatedText": "Mount Hedon",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3830,7 +3859,7 @@
       "sourceHashAtTranslation": "19ddc865ae8e48c8e5f54597df3af85c0b815b3e2a1b9f7114ffd3c3ea1794d5",
       "status": "translated",
       "translatedText": "Port Asyton",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3839,7 +3868,7 @@
       "sourceHashAtTranslation": "15fdeaa70e64af509344a329e9ffa31318addf23e634bbd081da38ca3e5f2daf",
       "status": "translated",
       "translatedText": "Bahanna Highlands",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3848,7 +3877,7 @@
       "sourceHashAtTranslation": "9291e448561e62d124655d02853f17f0f767891acf23bea1d2719c6e0aaf3b33",
       "status": "translated",
       "translatedText": "Coritanae Castle",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3857,7 +3886,7 @@
       "sourceHashAtTranslation": "4878f7270014776d2e2f590520960f0d53515afc342c2c9e7ceb0aa118a820ff",
       "status": "translated",
       "translatedText": "Xeod Moors",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3866,7 +3895,7 @@
       "sourceHashAtTranslation": "722b5410ce147dda93a8e9fae9971a3d89717095e808ee82a279b4b9ba1fe2fa",
       "status": "translated",
       "translatedText": "Balmamusa",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3875,7 +3904,7 @@
       "sourceHashAtTranslation": "ee69c37bc2f5aad022460da9cc9e2dc80011e5cb24d5e4fb6d77c53be475d5c6",
       "status": "translated",
       "translatedText": "Lambiss Hill",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3884,7 +3913,7 @@
       "sourceHashAtTranslation": "4e49aa9b61fb74506054aaa850ce7d6b7c7c2901e581f0640b4722b131883310",
       "status": "translated",
       "translatedText": "Phidoch Castle",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3893,7 +3922,7 @@
       "sourceHashAtTranslation": "584f2bf041f7a391791eb3b48b9bf0f6cfc76efe738e82d1bda03e1e7c10de1b",
       "status": "translated",
       "translatedText": "Mount Weobry",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3902,7 +3931,7 @@
       "sourceHashAtTranslation": "62f038d81de28b0f79b7591165e8c45fb8bde0ae459b880d373b4f33a3c453bf",
       "status": "translated",
       "translatedText": "Swansea Forest",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3911,7 +3940,7 @@
       "sourceHashAtTranslation": "863c0d1070ab68c09015716746b39cfb82df9696611738ec043fe1e22a4d0251",
       "status": "translated",
       "translatedText": "Lake Bordu",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3920,7 +3949,7 @@
       "sourceHashAtTranslation": "5c478da908bc052b036a1db57ce947c00b01d726598e84c65cd21d053fecf8fc",
       "status": "translated",
       "translatedText": "Tynemouth Hill",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3929,7 +3958,7 @@
       "sourceHashAtTranslation": "7ec945bcf52b77c205a318d2f20c6d39d8ec32cdf388f8b1890b6bd9ed03ce65",
       "status": "translated",
       "translatedText": "Krysaro",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3938,7 +3967,7 @@
       "sourceHashAtTranslation": "cba14efbd5e95e6a3673fbc7beb09513a9d9c92f023ddd252bc935650b6eb346",
       "status": "translated",
       "translatedText": "Qadriga Fortress",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3947,7 +3976,7 @@
       "sourceHashAtTranslation": "645768ad9cba84560208ead4e7bf8b3ff52a5be7196b7266998339bd9e4b5b79",
       "status": "translated",
       "translatedText": "Yoromza Canyon",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3956,7 +3985,7 @@
       "sourceHashAtTranslation": "4aceecb799403b2de02105bd9931480513287e39372952894e8b4d19be30a32b",
       "status": "translated",
       "translatedText": "Ancient City Rhime",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3965,7 +3994,7 @@
       "sourceHashAtTranslation": "b65bdb8482295d9d27d2400c5328dd273764e98eb65f0de39646da00c72baa50",
       "status": "translated",
       "translatedText": "Golborza Plain",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3974,7 +4003,7 @@
       "sourceHashAtTranslation": "b41092f1357862389c07b0cf216b3ee019cdbf3a0728dd8948f68a6bd552a335",
       "status": "translated",
       "translatedText": "Almorica Castle",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3983,7 +4012,7 @@
       "sourceHashAtTranslation": "0583e9fa556567ca064eeadc0a97bdcf508590d6626876dd2bad760850446d8a",
       "status": "translated",
       "translatedText": "Port Golyat",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -3992,7 +4021,7 @@
       "sourceHashAtTranslation": "f6581e2880fcc158cb7ca785f0feede49f87e998f60defb13b78f541367ac115",
       "status": "translated",
       "translatedText": "Lhazan Fortress",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4001,7 +4030,7 @@
       "sourceHashAtTranslation": "7b8556ed6f24bf8d45b37606ba142f848c5f32cd984813236033962a251cb7bd",
       "status": "translated",
       "translatedText": "Barnicia Castle",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4010,7 +4039,7 @@
       "sourceHashAtTranslation": "37c3eb76589256d035487ab69f829cd71024a69ecc0aaa655cacbbcf34bbd2c9",
       "status": "translated",
       "translatedText": "Bolder Desert",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4019,7 +4048,7 @@
       "sourceHashAtTranslation": "94839a9979a3db7c3cbfed69777273a81142b7e8ca8b231c9b3e4b7d2e352fe6",
       "status": "translated",
       "translatedText": "Oeram",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4028,7 +4057,7 @@
       "sourceHashAtTranslation": "6a2347e1a64b3635e49870c4d7ad58bf70f92125ad326323c5097aab4cc565d8",
       "status": "translated",
       "translatedText": "Capital Heim",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4037,7 +4066,7 @@
       "sourceHashAtTranslation": "90e8239e4a39d80d5efbcdce337fa0e1ae0ccf08e0f729964383937b400947fe",
       "status": "translated",
       "translatedText": "Boed Fortress",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4046,7 +4075,7 @@
       "sourceHashAtTranslation": "8f00a3c2c98abfd8b0bf77d829aa8343ac317b48069e5743162bb9a94fc7bdb2",
       "status": "translated",
       "translatedText": "Hanging Gardens",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4055,7 +4084,7 @@
       "sourceHashAtTranslation": "f4dd555f63a9913099bead6b471cfb5d89be929e049f897fe2dd4b1d5185744d",
       "status": "translated",
       "translatedText": "Nimrah Woods",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4064,7 +4093,7 @@
       "sourceHashAtTranslation": "f1a0dff7c3053733de7d732dcc0a2c4ca0f9c545b8a4330bfdffd9fa303c611c",
       "status": "translated",
       "translatedText": "Grimsby",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4073,7 +4102,7 @@
       "sourceHashAtTranslation": "d6d75ee59b4890f94beee682a48ea97805daffba96c1a33e2a4f72d5ee3dab4a",
       "status": "translated",
       "translatedText": "Gecho Fortress",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4082,8 +4111,8 @@
       "sourceHashAtTranslation": "9f8a56423cf7d69ce580c6d49679033ed5b74bd2d6120839421d8e1156f55d10",
       "status": "translated",
       "translatedText": "Start of Chapter 2",
-      "updatedAt": "2026-12-22T00:12:52.229Z",
-      "updatedBy": "manual"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.bank06.2126",
@@ -4091,8 +4120,8 @@
       "sourceHashAtTranslation": "c3daf025b5fc609da822141249ec5af78b8ba397df667be9647b727ae5f0f218",
       "status": "translated",
       "translatedText": "Start of Chapter 3",
-      "updatedAt": "2026-12-22T00:12:52.234Z",
-      "updatedBy": "manual"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.bank06.2127",
@@ -4100,8 +4129,8 @@
       "sourceHashAtTranslation": "f871aaa37a9b2efb38b5f7bb23f4b060eafa03db3096f0a1f793b01400d9ec14",
       "status": "translated",
       "translatedText": "Start of Chapter 4",
-      "updatedAt": "2026-12-22T00:12:52.240Z",
-      "updatedBy": "manual"
+      "updatedAt": "2026-12-22T22:44:47.520Z",
+      "updatedBy": "import:json"
     },
     {
       "entryId": "messages.bank06.2128",
@@ -4109,7 +4138,7 @@
       "sourceHashAtTranslation": "9ef17dd4837f64d03cb84682cabfaa0ee566365c586decb55c748e2fd5379fe2",
       "status": "translated",
       "translatedText": "Godscale",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4118,7 +4147,7 @@
       "sourceHashAtTranslation": "eeabb165498d60333f56d4413583249a526614ae990ba093a03dc7e8d4a96ce0",
       "status": "translated",
       "translatedText": "Earthscale",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4127,7 +4156,7 @@
       "sourceHashAtTranslation": "19f59c49d55f0d7f38e96c2367c4da1014a57bc843921b174c6b52a7c1f94a20",
       "status": "translated",
       "translatedText": "Waterscale",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4136,7 +4165,7 @@
       "sourceHashAtTranslation": "38787ef359b81fca7be22b2f0073196a7b267ea2daaef9ab33cce72c0df88844",
       "status": "translated",
       "translatedText": "Shadowscale",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4145,7 +4174,7 @@
       "sourceHashAtTranslation": "3d5270959b6d8e5b0bd2925ce1db1e8c80c11a833e410fc9d99b89d861202e59",
       "status": "translated",
       "translatedText": "Whitescale",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4154,7 +4183,7 @@
       "sourceHashAtTranslation": "2d878d54994181ea2f8cce448f25f69a4446a0a11c25a71325599e856b1301f6",
       "status": "translated",
       "translatedText": "Flamescale",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4163,7 +4192,7 @@
       "sourceHashAtTranslation": "73ef0e70b8299c9cdef82b99b072f0a675bf9fd3073a3d0a35aace282f8379bc",
       "status": "translated",
       "translatedText": "Windscale",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4172,7 +4201,7 @@
       "sourceHashAtTranslation": "63dd0996d8f9306d362faef97c43f0633d8fada5f7393f8279824148efb1aa2a",
       "status": "translated",
       "translatedText": "Goldscale",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4181,7 +4210,7 @@
       "sourceHashAtTranslation": "5d225d86cbc26962cd993b1971cd394f992074f57388070bc61f4db38038f61e",
       "status": "translated",
       "translatedText": "Thunderscale",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4190,7 +4219,7 @@
       "sourceHashAtTranslation": "d77684099060c7a69040c427ae25edee2801398f1973134bd1a96252731cd230",
       "status": "translated",
       "translatedText": "Darkscale",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4199,7 +4228,7 @@
       "sourceHashAtTranslation": "0f1d22260524dcb1cb9bc2e2d4607e5e54b027d8e1cc1ece8ad3817cddce283b",
       "status": "translated",
       "translatedText": "Seascale",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4208,7 +4237,7 @@
       "sourceHashAtTranslation": "005e942405e301dce1dc8e60134c5e91cae0635f93456c1cdc950e181458e2e4",
       "status": "translated",
       "translatedText": "Blackscale",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4217,7 +4246,7 @@
       "sourceHashAtTranslation": "8cf6816766a66496f17ab5edf051c15b584c7634b1385ac61b644249b8d9ab1d",
       "status": "translated",
       "translatedText": "Twinscale",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4226,7 +4255,7 @@
       "sourceHashAtTranslation": "816a2000da7eebe7ea66a6841ddb3ea57363166308434be27ceff9d1592902a3",
       "status": "translated",
       "translatedText": "Firescale",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     },
     {
@@ -4235,7 +4264,7 @@
       "sourceHashAtTranslation": "52405269448c4a4a5137bd128ac71a0f54ebe25e4daa3b8870de23109f426de4",
       "status": "translated",
       "translatedText": "Lightscale",
-      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedAt": "2026-12-22T22:44:47.520Z",
       "updatedBy": "import:json"
     }
   ],

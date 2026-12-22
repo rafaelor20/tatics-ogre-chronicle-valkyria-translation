@@ -610,15 +610,38 @@ export class ToCv2InsertionAdapter implements InsertionAdapter {
         rom,
         replacedPointerPcs,
       );
-      const allocationRegions = [
-        ...COMPRESSED_FREE_REGIONS,
-        ...reclaimedRegions,
-      ];
 
-      let freeRegionIdx = 0;
-      let cursor = allocationRegions[0]?.start ?? 0x34a400;
-      let usedCompressedBytes = 0;
-      let usedReclaimedBytes = 0;
+      // Split all primary and reclaimed regions cleanly along 32 KiB SNES LoROM bank boundaries
+      // so no compressed stream ever crosses $xx:FFFF -> $(xx+1):8000, and pack with Best-Fit Decreasing.
+      interface FreeSlot {
+        cursor: number;
+        readonly end: number;
+        readonly isReclaimed: boolean;
+      }
+
+      const freeSlots: FreeSlot[] = [];
+      const pushBankSplitSlots = (
+        regions: ReadonlyArray<{
+          readonly start: number;
+          readonly end: number;
+        }>,
+        isReclaimed: boolean,
+      ) => {
+        for (const region of regions) {
+          let cur = region.start;
+          while (cur < region.end) {
+            const bankEnd = Math.min(region.end, ((cur >> 15) + 1) << 15);
+            if (bankEnd > cur) {
+              freeSlots.push({ cursor: cur, end: bankEnd, isReclaimed });
+            }
+            cur = bankEnd;
+          }
+        }
+      };
+
+      pushBankSplitSlots(COMPRESSED_FREE_REGIONS, false);
+      pushBankSplitSlots(reclaimedRegions, true);
+
       const primaryCompressedCapacity = COMPRESSED_FREE_REGIONS.reduce(
         (sum, r) => sum + (r.end - r.start),
         0,
@@ -629,60 +652,83 @@ export class ToCv2InsertionAdapter implements InsertionAdapter {
       );
       const totalCompressedCapacity =
         primaryCompressedCapacity + reclaimedCapacity;
+
+      // Compress and deduplicate first, then allocate largest unique blobs first (Best-Fit Decreasing)
+      const encodedBlobs = compressedReplacements.map((item) => {
+        const blob = compressToCv2Mode4(item.rawPayload, dictIndex);
+        return {
+          ...item,
+          blob,
+          key: bytesKey(blob),
+        };
+      });
+
+      const uniqueBlobMap = new Map<
+        string,
+        { readonly id: string; readonly blob: Uint8Array }
+      >();
+      for (const item of encodedBlobs) {
+        if (!uniqueBlobMap.has(item.key)) {
+          uniqueBlobMap.set(item.key, { id: item.id, blob: item.blob });
+        }
+      }
+
+      const sortedUnique = Array.from(uniqueBlobMap.entries()).sort(
+        (a, b) => b[1].blob.length - a[1].blob.length,
+      );
+
+      let usedPrimaryBytes = 0;
+      let usedReclaimedBytes = 0;
       const dedupCompressedPc = new Map<string, number>();
 
-      const allocateCompressedBlob = (
-        blob: Uint8Array,
-        entryId: string,
-      ): number => {
-        const key = bytesKey(blob);
-        const existingPc = dedupCompressedPc.get(key);
-        if (existingPc !== undefined) {
-          return existingPc;
-        }
+      for (const [key, { id, blob }] of sortedUnique) {
+        // Prefer primary 0x00 banks first (best-fit), falling back to reclaimed dead-blob slots (best-fit)
+        let bestPrimaryIdx = -1;
+        let bestPrimarySlack = Number.POSITIVE_INFINITY;
+        let bestReclaimedIdx = -1;
+        let bestReclaimedSlack = Number.POSITIVE_INFINITY;
 
-        while (freeRegionIdx < allocationRegions.length) {
-          const region = allocationRegions[freeRegionIdx];
-          if (!region) break;
-          if (cursor < region.start) {
-            cursor = region.start;
-          }
-
-          // Never cross a 32 KiB SNES LoROM bank boundary ($xx:FFFF -> $(xx+1):8000)
-          const bankEnd = Math.min(region.end, ((cursor >> 15) + 1) << 15);
-          if (cursor + blob.length <= bankEnd) {
-            const targetPc = cursor;
-            rom.set(blob, targetPc);
-            cursor += blob.length;
-            usedCompressedBytes += blob.length;
-            if (freeRegionIdx >= COMPRESSED_FREE_REGIONS.length) {
-              usedReclaimedBytes += blob.length;
+        for (let i = 0; i < freeSlots.length; i += 1) {
+          const slot = freeSlots[i];
+          if (!slot) continue;
+          const remaining = slot.end - slot.cursor;
+          if (remaining < blob.length) continue;
+          const slack = remaining - blob.length;
+          if (!slot.isReclaimed) {
+            if (slack < bestPrimarySlack) {
+              bestPrimarySlack = slack;
+              bestPrimaryIdx = i;
+              if (slack === 0) break;
             }
-            dedupCompressedPc.set(key, targetPc);
-            return targetPc;
-          }
-
-          if (bankEnd < region.end) {
-            cursor = bankEnd;
-            continue;
-          }
-
-          freeRegionIdx += 1;
-          const nextRegion = allocationRegions[freeRegionIdx];
-          if (nextRegion) {
-            cursor = nextRegion.start;
+          } else if (slack < bestReclaimedSlack) {
+            bestReclaimedSlack = slack;
+            bestReclaimedIdx = i;
           }
         }
 
-        throw new InsertionError(
-          'COMPRESSED_SPACE_EXHAUSTED',
-          `CV2 compressed free space exhausted while relocating "${entryId}" (need ${blob.length} bytes; used ${usedCompressedBytes}/${totalCompressedCapacity} bytes).`,
-        );
-      };
+        const chosenIdx =
+          bestPrimaryIdx !== -1 ? bestPrimaryIdx : bestReclaimedIdx;
+        if (chosenIdx === -1) {
+          throw new InsertionError(
+            'COMPRESSED_SPACE_EXHAUSTED',
+            `CV2 compressed free space exhausted while relocating "${id}" (need ${blob.length} bytes; used ${usedPrimaryBytes + usedReclaimedBytes}/${totalCompressedCapacity} bytes).`,
+          );
+        }
 
-      for (const item of compressedReplacements) {
-        const compressedBlob = compressToCv2Mode4(item.rawPayload, dictIndex);
-        const targetPc = allocateCompressedBlob(compressedBlob, item.id);
+        const chosen = freeSlots[chosenIdx]!;
+        const targetPc = chosen.cursor;
+        rom.set(blob, targetPc);
+        chosen.cursor += blob.length;
+        if (chosen.isReclaimed) {
+          usedReclaimedBytes += blob.length;
+        } else {
+          usedPrimaryBytes += blob.length;
+        }
+        dedupCompressedPc.set(key, targetPc);
+      }
+
+      for (const item of encodedBlobs) {
+        const targetPc = dedupCompressedPc.get(item.key)!;
         const bank = 0x80 | (targetPc >> 15);
         const addr = 0x8000 | (targetPc & 0x7fff);
         rom[item.pointerPc] = addr & 0xff;
@@ -691,7 +737,7 @@ export class ToCv2InsertionAdapter implements InsertionAdapter {
       }
 
       logs.push(
-        `Relocated ${compressedReplacements.length} Mode 4 compressed entries (${dedupCompressedPc.size} unique blobs, ${usedCompressedBytes}/${primaryCompressedCapacity} primary bytes + ${usedReclaimedBytes}/${reclaimedCapacity} reclaimed bytes).`,
+        `Relocated ${compressedReplacements.length} Mode 4 compressed entries (${dedupCompressedPc.size} unique blobs, ${usedPrimaryBytes}/${primaryCompressedCapacity} primary bytes + ${usedReclaimedBytes}/${reclaimedCapacity} reclaimed bytes).`,
       );
     }
 

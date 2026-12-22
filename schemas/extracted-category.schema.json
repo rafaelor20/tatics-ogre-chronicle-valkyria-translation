@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "category": {
+      "enum": [
+        "dialogue",
+        "events",
+        "characters",
+        "classes",
+        "items",
+        "skills_sp",
+        "help_text",
+        "menus",
+        "messages",
+        "uncategorized"
+      ],
+      "type": "string"
+    },
+    "entries": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "category": {
+            "enum": [
+              "dialogue",
+              "events",
+              "characters",
+              "classes",
+              "items",
+              "skills_sp",
+              "help_text",
+              "menus",
+              "messages",
+              "uncategorized"
+            ],
+            "type": "string"
+          },
+          "constraints": {
+            "additionalProperties": false,
+            "properties": {
+              "controlCodes": {
+                "items": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "encodingProfile": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "maxBytes": {
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991,
+                "type": "integer"
+              },
+              "maxChars": {
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991,
+                "type": "integer"
+              },
+              "maxLineWidthPx": {
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991,
+                "type": "integer"
+              },
+              "maxLines": {
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991,
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          },
+          "context": {
+            "additionalProperties": false,
+            "properties": {
+              "eventId": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "notes": {
+                "type": "string"
+              },
+              "screen": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "speaker": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "location": {
+            "additionalProperties": false,
+            "properties": {
+              "compression": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "encodingProfile": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "offsetHex": {
+                "pattern": "^0x[0-9a-f]+$",
+                "type": "string"
+              },
+              "pointerAddressHex": {
+                "pattern": "^0x[0-9a-f]+$",
+                "type": "string"
+              },
+              "region": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "tableIndex": {
+                "maximum": 9007199254740991,
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": ["region", "offsetHex"],
+            "type": "object"
+          },
+          "origin": {
+            "enum": ["vanilla", "mod_cv2", "mod_modified"],
+            "type": "string"
+          },
+          "sourceHash": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "sourceText": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "category",
+          "origin",
+          "sourceText",
+          "location",
+          "sourceHash"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "extractedAt": {
+      "format": "date-time",
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$",
+      "type": "string"
+    },
+    "schemaVersion": {
+      "const": 1,
+      "type": "number"
+    }
+  },
+  "required": ["schemaVersion", "category", "extractedAt", "entries"],
+  "type": "object"
+}

@@ -1,0 +1,4073 @@
+{
+  "category": "classes",
+  "entries": [
+    {
+      "category": "classes",
+      "id": "classes.bank06.1204",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61b81",
+        "pointerAddressHex": "0x64a2f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1204
+      },
+      "origin": "vanilla",
+      "sourceHash": "b50cc73bc6f4da433f52ad6b0e8654c4e90c52a6e8fc5f0adbcef64d278c10c1",
+      "sourceText": "ソルジャー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1205",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61b87",
+        "pointerAddressHex": "0x64a31",
+        "region": "bank06_master_strings",
+        "tableIndex": 1205
+      },
+      "origin": "vanilla",
+      "sourceHash": "7ba6fc00f86bae5d41e3af30b80fa0f6504ee917a9dce9cba747ab4a1e4a5953",
+      "sourceText": "ナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1206",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61b8b",
+        "pointerAddressHex": "0x64a33",
+        "region": "bank06_master_strings",
+        "tableIndex": 1206
+      },
+      "origin": "vanilla",
+      "sourceHash": "45d90c87469613e66259076d048b213c718be306206a6b8c9ef83b33e5084ce6",
+      "sourceText": "バーサーカー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1207",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61b92",
+        "pointerAddressHex": "0x64a35",
+        "region": "bank06_master_strings",
+        "tableIndex": 1207
+      },
+      "origin": "vanilla",
+      "sourceHash": "337060a2ca328b9db946acd05151bd705ff7ff24a9e4815403a5105fd47c74be",
+      "sourceText": "テラーナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1208",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61b99",
+        "pointerAddressHex": "0x64a37",
+        "region": "bank06_master_strings",
+        "tableIndex": 1208
+      },
+      "origin": "vanilla",
+      "sourceHash": "604ff74d29e2e148d0b5d171e2e987e7e8c298b07538c59d102352f6cb371595",
+      "sourceText": "ソードマスター"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1209",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ba1",
+        "pointerAddressHex": "0x64a39",
+        "region": "bank06_master_strings",
+        "tableIndex": 1209
+      },
+      "origin": "vanilla",
+      "sourceHash": "6b4c6459a0c0dfba1295ea6017bccc00b57747298ca9a796b00e37bceae8e1dc",
+      "sourceText": "ドラグーン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1210",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ba7",
+        "pointerAddressHex": "0x64a3b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1210
+      },
+      "origin": "vanilla",
+      "sourceHash": "6170a1eab9c1b90da667bed1595d789f72684af1b2a7980696696efddc621265",
+      "sourceText": "ニンジャ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1211",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61bac",
+        "pointerAddressHex": "0x64a3d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1211
+      },
+      "origin": "vanilla",
+      "sourceHash": "a85e2f1576fcb8085aea1e9132fc05de7355c936227faca092f7c67342122ba0",
+      "sourceText": "ビーストテイマー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1212",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61bb5",
+        "pointerAddressHex": "0x64a3f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1212
+      },
+      "origin": "vanilla",
+      "sourceHash": "292c92f595b3245306b3d76e0b2c7e280d38f9a17a5929657bd01aa02b008ea3",
+      "sourceText": "ウィザード"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1213",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61bbb",
+        "pointerAddressHex": "0x64a41",
+        "region": "bank06_master_strings",
+        "tableIndex": 1213
+      },
+      "origin": "mod_modified",
+      "sourceHash": "126244c2d099a26fd0d9d377305a8fc24f3e2d5de920247c06c34ddc2961b986",
+      "sourceText": "エンチャンター"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1214",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61bc3",
+        "pointerAddressHex": "0x64a43",
+        "region": "bank06_master_strings",
+        "tableIndex": 1214
+      },
+      "origin": "vanilla",
+      "sourceHash": "5f85645285e06a51d642eae3d8270bf3e16b17a988d438c9b2db97c3738162dd",
+      "sourceText": "エクソシスト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1215",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61bca",
+        "pointerAddressHex": "0x64a45",
+        "region": "bank06_master_strings",
+        "tableIndex": 1215
+      },
+      "origin": "vanilla",
+      "sourceHash": "ea10bf1926a6eea7f66615bbd92ee63318e26ead9a1b99072edb03bcf5908803",
+      "sourceText": "リッチ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1216",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61bce",
+        "pointerAddressHex": "0x64a47",
+        "region": "bank06_master_strings",
+        "tableIndex": 1216
+      },
+      "origin": "vanilla",
+      "sourceHash": "722422c5a1e28c211d2bad88fe223fee6bb04b12fb8538af72e819da0623c0b1",
+      "sourceText": "ガンナー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1217",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61bd3",
+        "pointerAddressHex": "0x64a49",
+        "region": "bank06_master_strings",
+        "tableIndex": 1217
+      },
+      "origin": "vanilla",
+      "sourceHash": "f9096d5e92236dac79ee6822793eb0fc725e2afe011918932966f446ac2d1479",
+      "sourceText": "アマゾネス"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1218",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61bd9",
+        "pointerAddressHex": "0x64a4b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1218
+      },
+      "origin": "vanilla",
+      "sourceHash": "fad62f53eb9f3528ec3b8fd4f60b2f9273dd1de155ad7b3359da7641a51c003d",
+      "sourceText": "ヴァルキリー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1219",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61be0",
+        "pointerAddressHex": "0x64a4d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1219
+      },
+      "origin": "vanilla",
+      "sourceHash": "d1929b41eacf7b915aa8e6189ff6ab672b0a6e402961c067e8ff474d4dbffb74",
+      "sourceText": "アーチャー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1220",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61be6",
+        "pointerAddressHex": "0x64a4f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1220
+      },
+      "origin": "vanilla",
+      "sourceHash": "750c89832da67592e4f35b10af2d10e647ef07c03b29c84a9cdee91b41e46769",
+      "sourceText": "ドラゴンテイマー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1221",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61bef",
+        "pointerAddressHex": "0x64a51",
+        "region": "bank06_master_strings",
+        "tableIndex": 1221
+      },
+      "origin": "vanilla",
+      "sourceHash": "549c9c97eb2fbb8c6dcf592f94c50fb1ff04e87cfcb3169587c92532f5ba0e22",
+      "sourceText": "セイレーン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1222",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61bf5",
+        "pointerAddressHex": "0x64a53",
+        "region": "bank06_master_strings",
+        "tableIndex": 1222
+      },
+      "origin": "vanilla",
+      "sourceHash": "44d3a358c4b0ed6f8eea957a771b8b5b233e129cfadf94d31c6416aaf05e0cc9",
+      "sourceText": "ウィッチ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1223",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61bfa",
+        "pointerAddressHex": "0x64a55",
+        "region": "bank06_master_strings",
+        "tableIndex": 1223
+      },
+      "origin": "vanilla",
+      "sourceHash": "7f0b5593cc0839675c7ae1a238403330d9d8e06470a1d96d4c1549a227e78730",
+      "sourceText": "クレリック"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1224",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c00",
+        "pointerAddressHex": "0x64a57",
+        "region": "bank06_master_strings",
+        "tableIndex": 1224
+      },
+      "origin": "vanilla",
+      "sourceHash": "70f7b751348e56895c513d00f52fc345617cb4529e73672773921b938dfaaaae",
+      "sourceText": "プリースト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1225",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c06",
+        "pointerAddressHex": "0x64a59",
+        "region": "bank06_master_strings",
+        "tableIndex": 1225
+      },
+      "origin": "vanilla",
+      "sourceHash": "5c1427a377bf460615fb8b2491b6b0d34a9802e139644cac190018831f4dc4e2",
+      "sourceText": "エンジェルナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1226",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c0f",
+        "pointerAddressHex": "0x64a5b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1226
+      },
+      "origin": "vanilla",
+      "sourceHash": "1007b28928b5c5356dd36656fcc2d4e9924d86e65560825a601524276cedc043",
+      "sourceText": "フェアリー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1227",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c15",
+        "pointerAddressHex": "0x64a5d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1227
+      },
+      "origin": "vanilla",
+      "sourceHash": "4070dc66635934e9061bf05a357f7a94759394d670cc3b756e8290a396392772",
+      "sourceText": "グレムリン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1228",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c1b",
+        "pointerAddressHex": "0x64a5f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1228
+      },
+      "origin": "vanilla",
+      "sourceHash": "5b40b9d1e67fb6c2f7413b2ea793ad04c37f7a0bbcc3462fb458fb47aa5d6113",
+      "sourceText": "ホークマン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1229",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c21",
+        "pointerAddressHex": "0x64a61",
+        "region": "bank06_master_strings",
+        "tableIndex": 1229
+      },
+      "origin": "vanilla",
+      "sourceHash": "48675c3d3ac8b7df27b5b459044ae6a2219bf31a015c6f49afab7f82553d1346",
+      "sourceText": "リザードマン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1230",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c28",
+        "pointerAddressHex": "0x64a63",
+        "region": "bank06_master_strings",
+        "tableIndex": 1230
+      },
+      "origin": "vanilla",
+      "sourceHash": "5a54b96b553f5ffb01afdc8972c8dc67754b5cb5dc88d5ee6b7521f16d10f872",
+      "sourceText": "パンプキンヘッド"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1231",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c31",
+        "pointerAddressHex": "0x64a65",
+        "region": "bank06_master_strings",
+        "tableIndex": 1231
+      },
+      "origin": "vanilla",
+      "sourceHash": "1765bdfaeed6c12ff0d3906ff442fd343215cec3582cdacd6501a45066e505e5",
+      "sourceText": "スケルトン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1232",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c37",
+        "pointerAddressHex": "0x64a67",
+        "region": "bank06_master_strings",
+        "tableIndex": 1232
+      },
+      "origin": "vanilla",
+      "sourceHash": "9b306b9872a13ab6a272d6f802e24ee4de5a1e096d4b77a1dc1140e9f0f33dff",
+      "sourceText": "ゴースト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1233",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c3c",
+        "pointerAddressHex": "0x64a69",
+        "region": "bank06_master_strings",
+        "tableIndex": 1233
+      },
+      "origin": "vanilla",
+      "sourceHash": "98aa6887f5959efc7ec1c37d58ad922f2aa43c11378d7698c7bc3350e965d57a",
+      "sourceText": "テンプルナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1234",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c44",
+        "pointerAddressHex": "0x64a6b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1234
+      },
+      "origin": "vanilla",
+      "sourceHash": "ea96ac57850c60a8a0c9de9926ae73291c51468d21579aeafa153a6d6d7beb11",
+      "sourceText": "サンダードラゴン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1235",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c4d",
+        "pointerAddressHex": "0x64a6d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1235
+      },
+      "origin": "vanilla",
+      "sourceHash": "9258d089795a872eb199641a7c806edb0337ddc826beec50d79d0ee8af002b50",
+      "sourceText": "レッドドラゴン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1236",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c55",
+        "pointerAddressHex": "0x64a6f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1236
+      },
+      "origin": "vanilla",
+      "sourceHash": "b5fbb45c360331d848011eead8da23def0f49fb15d1fb94a1671d76f2d775157",
+      "sourceText": "アースドラゴン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1237",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c5d",
+        "pointerAddressHex": "0x64a71",
+        "region": "bank06_master_strings",
+        "tableIndex": 1237
+      },
+      "origin": "vanilla",
+      "sourceHash": "0c99acc22e5921dc93ceec349090ed64b2dbab812aea5cd5f68096f0a3678311",
+      "sourceText": "ブルードラゴン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1238",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c65",
+        "pointerAddressHex": "0x64a73",
+        "region": "bank06_master_strings",
+        "tableIndex": 1238
+      },
+      "origin": "vanilla",
+      "sourceHash": "496d2baa005feb93f0e9387de36c925980b6b2a173ea9699d25b2a4dffdb2379",
+      "sourceText": "ホワイトドラゴン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1239",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c6e",
+        "pointerAddressHex": "0x64a75",
+        "region": "bank06_master_strings",
+        "tableIndex": 1239
+      },
+      "origin": "vanilla",
+      "sourceHash": "98fb57e461cecbd3ffd41e8eba36d7e401189f9a9c2e3ad9d2831933f7807236",
+      "sourceText": "バハムート"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1240",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c74",
+        "pointerAddressHex": "0x64a77",
+        "region": "bank06_master_strings",
+        "tableIndex": 1240
+      },
+      "origin": "vanilla",
+      "sourceHash": "e8516055f54179534f65b896e1b10fa7c49704ca592491b23f6ec747139b20bc",
+      "sourceText": "ブラックドラゴン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1241",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c7d",
+        "pointerAddressHex": "0x64a79",
+        "region": "bank06_master_strings",
+        "tableIndex": 1241
+      },
+      "origin": "vanilla",
+      "sourceHash": "4a5184162104c7de333fc447933e292dcaa1a531ce59db347748428e22924635",
+      "sourceText": "ティアマット"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1242",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c84",
+        "pointerAddressHex": "0x64a7b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1242
+      },
+      "origin": "vanilla",
+      "sourceHash": "3bf1eac4082553f5192402321c92f6410cce56d2ebeb91bae0647f4d39f19840",
+      "sourceText": "グリフォン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1243",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c8a",
+        "pointerAddressHex": "0x64a7d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1243
+      },
+      "origin": "vanilla",
+      "sourceHash": "8cc14ae66ed1a1ed130305f313b34b3be417e4d4399c2639e6cf7f3344aa8fc9",
+      "sourceText": "コカトリス"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1244",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c90",
+        "pointerAddressHex": "0x64a7f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1244
+      },
+      "origin": "vanilla",
+      "sourceHash": "5107249b21cabfa97b132351f9ee15c601eb5bb6d6f25a2e74f1051eff131aec",
+      "sourceText": "オクトパス"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1245",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c96",
+        "pointerAddressHex": "0x64a81",
+        "region": "bank06_master_strings",
+        "tableIndex": 1245
+      },
+      "origin": "vanilla",
+      "sourceHash": "84dc8d5baf280cf591db1debac2c0aa2dbf274091da9d8c3c0fca71464863e88",
+      "sourceText": "オクトパス"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1246",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61c9c",
+        "pointerAddressHex": "0x64a83",
+        "region": "bank06_master_strings",
+        "tableIndex": 1246
+      },
+      "origin": "vanilla",
+      "sourceHash": "c481e47db4fce37ca2a7a58a671f785cd169dbf31e5d5a751f325fb2008b75cc",
+      "sourceText": "ゴーレム"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1247",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ca1",
+        "pointerAddressHex": "0x64a85",
+        "region": "bank06_master_strings",
+        "tableIndex": 1247
+      },
+      "origin": "vanilla",
+      "sourceHash": "5c4cfb10e429ea7b60f3b087fa8d76df9c8d1af06f93a8adfe2bd0f9039ec9f1",
+      "sourceText": "ヒドラ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1248",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ca5",
+        "pointerAddressHex": "0x64a87",
+        "region": "bank06_master_strings",
+        "tableIndex": 1248
+      },
+      "origin": "vanilla",
+      "sourceHash": "17bffa3d3b23b6a3ec794e7dc7394b650f2ae80c196f4333f634b5dfa9e3b865",
+      "sourceText": "サイクロプス"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1249",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61cac",
+        "pointerAddressHex": "0x64a89",
+        "region": "bank06_master_strings",
+        "tableIndex": 1249
+      },
+      "origin": "vanilla",
+      "sourceHash": "a36ad27879f4f912baa21caed4d9504912ca47c21562d7485772d850bfe07db0",
+      "sourceText": "ゴーゴン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1250",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61cb1",
+        "pointerAddressHex": "0x64a8b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1250
+      },
+      "origin": "vanilla",
+      "sourceHash": "bcea96ae0f2d4006c328e99cd618aa371e145c15c4d0f38e191872a4dffc5ed4",
+      "sourceText": "ゴブリン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1251",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61cb6",
+        "pointerAddressHex": "0x64a8d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1251
+      },
+      "origin": "vanilla",
+      "sourceHash": "7e433179c7cd44a0021a351bd2253e752f5e2ae27e87ec41edfae649ad6b5e1f",
+      "sourceText": "ビーストマスター"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1252",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61cbf",
+        "pointerAddressHex": "0x64a8f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1252
+      },
+      "origin": "vanilla",
+      "sourceHash": "a7dd004c11d1aaf22b1e7cc49824a7bf11ba066521b6f14e4f3bf8e761288894",
+      "sourceText": "うぃっち"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1253",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61cc4",
+        "pointerAddressHex": "0x64a91",
+        "region": "bank06_master_strings",
+        "tableIndex": 1253
+      },
+      "origin": "vanilla",
+      "sourceHash": "dba9f1536c8cb85f48948d469c651502a6acd5cab19779aba90810b3791de129",
+      "sourceText": "デニム"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1254",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61cc8",
+        "pointerAddressHex": "0x64a93",
+        "region": "bank06_master_strings",
+        "tableIndex": 1254
+      },
+      "origin": "vanilla",
+      "sourceHash": "5c3cc7cc75999d9d44efbf387ae82209863eb3fc0ab0ac29552cc603acefe916",
+      "sourceText": "ロード"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1255",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ccc",
+        "pointerAddressHex": "0x64a95",
+        "region": "bank06_master_strings",
+        "tableIndex": 1255
+      },
+      "origin": "vanilla",
+      "sourceHash": "3042f5d204e341bd1eecf4fafecb35663935f73e52694a8215e33c96639601bf",
+      "sourceText": "ソルジャー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1256",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61cd2",
+        "pointerAddressHex": "0x64a97",
+        "region": "bank06_master_strings",
+        "tableIndex": 1256
+      },
+      "origin": "vanilla",
+      "sourceHash": "20edd0e9c814df757f69802e82c6a037cadca3e78518ce9d5760d29da2b8b4ea",
+      "sourceText": "ハイプリースト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1257",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61cda",
+        "pointerAddressHex": "0x64a99",
+        "region": "bank06_master_strings",
+        "tableIndex": 1257
+      },
+      "origin": "vanilla",
+      "sourceHash": "c7a6c7b55dbfe01a97d0132843105693bc573f5df1752febcb76d182a057d5f8",
+      "sourceText": "ダークプリースト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1258",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ce3",
+        "pointerAddressHex": "0x64a9b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1258
+      },
+      "origin": "vanilla",
+      "sourceHash": "1bba3c4a4095ec2035f7d2cf7ef476b52c7542d426d1eba6517d906f024b713e",
+      "sourceText": "プリンセス"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1259",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ce9",
+        "pointerAddressHex": "0x64a9d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1259
+      },
+      "origin": "vanilla",
+      "sourceHash": "7e9a1348d756710858e7f6883a6dc551f75de2f28e89f756d839ab8c31905737",
+      "sourceText": "パラディン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1260",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61cef",
+        "pointerAddressHex": "0x64a9f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1260
+      },
+      "origin": "vanilla",
+      "sourceHash": "3eb6a43c713b610ccf6029bbd5e9c262fce0eaee384e4905ba3dc3d2023a1976",
+      "sourceText": "ロードマンサー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1261",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61cf7",
+        "pointerAddressHex": "0x64aa1",
+        "region": "bank06_master_strings",
+        "tableIndex": 1261
+      },
+      "origin": "vanilla",
+      "sourceHash": "b4b12be8c68ec121483e515a6aa918ec415fa9c23c0b3cb3e14ceae2dda27744",
+      "sourceText": "バルタン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1262",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61cfc",
+        "pointerAddressHex": "0x64aa3",
+        "region": "bank06_master_strings",
+        "tableIndex": 1262
+      },
+      "origin": "vanilla",
+      "sourceHash": "e31caa73c9a9fb64ee0175cbc3ceaa76ee5232e850b4786d4106447fb63df1ef",
+      "sourceText": "ホワイトナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1263",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d04",
+        "pointerAddressHex": "0x64aa5",
+        "region": "bank06_master_strings",
+        "tableIndex": 1263
+      },
+      "origin": "vanilla",
+      "sourceHash": "ba0efa4fec8ea10e299757a909d49737bb5a3e518be81e54e1fd51fa75b2baab",
+      "sourceText": "ホワイトナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1264",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d0c",
+        "pointerAddressHex": "0x64aa7",
+        "region": "bank06_master_strings",
+        "tableIndex": 1264
+      },
+      "origin": "vanilla",
+      "sourceHash": "4536182aea4662e192bef09c39cbb431f551a29745e4fd9f0ab307f7c3599021",
+      "sourceText": "シャーマン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1265",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d12",
+        "pointerAddressHex": "0x64aa9",
+        "region": "bank06_master_strings",
+        "tableIndex": 1265
+      },
+      "origin": "vanilla",
+      "sourceHash": "d84c8a507577c177375432f088ebbef94ee27314b7ac0aeaade53dfc0f1e2b4a",
+      "sourceText": "シャーマン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1266",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d18",
+        "pointerAddressHex": "0x64aab",
+        "region": "bank06_master_strings",
+        "tableIndex": 1266
+      },
+      "origin": "vanilla",
+      "sourceHash": "bee8dc5f8f1b14371339a76c16b72deeee575983be8a8847f191c76b4173b842",
+      "sourceText": "シャーマン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1267",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d1e",
+        "pointerAddressHex": "0x64aad",
+        "region": "bank06_master_strings",
+        "tableIndex": 1267
+      },
+      "origin": "vanilla",
+      "sourceHash": "599982b7513945b845360fb0feb7d30d62ef4fc818d62022f48163d9752fa638",
+      "sourceText": "シャーマン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1268",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d24",
+        "pointerAddressHex": "0x64aaf",
+        "region": "bank06_master_strings",
+        "tableIndex": 1268
+      },
+      "origin": "vanilla",
+      "sourceHash": "6566170f72bef3ce13ccbbc96d7db8f53fcee06eb4466a687f884b598e3e0543",
+      "sourceText": "デステンプラー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1269",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d2c",
+        "pointerAddressHex": "0x64ab1",
+        "region": "bank06_master_strings",
+        "tableIndex": 1269
+      },
+      "origin": "vanilla",
+      "sourceHash": "712968a8fd2dd0ae496cc44012d87a24eaf9544d536d6b0b59977f7ada2f3a85",
+      "sourceText": "ビショップ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1270",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d32",
+        "pointerAddressHex": "0x64ab3",
+        "region": "bank06_master_strings",
+        "tableIndex": 1270
+      },
+      "origin": "vanilla",
+      "sourceHash": "585b429d86b5fcf7e7a32d6f89250d60ebd095843515c9c2dbfdd623fdb74c2f",
+      "sourceText": "ダークエレメント"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1271",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d3b",
+        "pointerAddressHex": "0x64ab5",
+        "region": "bank06_master_strings",
+        "tableIndex": 1271
+      },
+      "origin": "vanilla",
+      "sourceHash": "79588fd93c62c7d88908c2672c33f676819291a9dc8a6f5f81a48b4b60763152",
+      "sourceText": "テンプルコマンド"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1272",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d44",
+        "pointerAddressHex": "0x64ab7",
+        "region": "bank06_master_strings",
+        "tableIndex": 1272
+      },
+      "origin": "vanilla",
+      "sourceHash": "b53e2a88d7a8a9c67ee8df09976bb82ac48b9afb56b58cb6c738f7432bb76d3d",
+      "sourceText": "テンプルコマンド"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1273",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d4d",
+        "pointerAddressHex": "0x64ab9",
+        "region": "bank06_master_strings",
+        "tableIndex": 1273
+      },
+      "origin": "vanilla",
+      "sourceHash": "0bffff208c258a2c4e61f2f2281806d5d9546d013411a6651c54c20ee6956569",
+      "sourceText": "テンプルコマンド"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1274",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d56",
+        "pointerAddressHex": "0x64abb",
+        "region": "bank06_master_strings",
+        "tableIndex": 1274
+      },
+      "origin": "vanilla",
+      "sourceHash": "fc30d17d1d42850fc85c4092c174201e705096de0bba9621deb1c4636a2c9894",
+      "sourceText": "テンプルコマンド"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1275",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d5f",
+        "pointerAddressHex": "0x64abd",
+        "region": "bank06_master_strings",
+        "tableIndex": 1275
+      },
+      "origin": "vanilla",
+      "sourceHash": "d5ee5dd77032dff404f824852a876072670cb8567b6bf7158d9fccdd8204e9df",
+      "sourceText": "テンプルコマンド"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1276",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d68",
+        "pointerAddressHex": "0x64abf",
+        "region": "bank06_master_strings",
+        "tableIndex": 1276
+      },
+      "origin": "vanilla",
+      "sourceHash": "f045471784f0ddefac8691f4e0d5f7a80a1f9cbfedbaf5d422c2a8554bdf06cd",
+      "sourceText": "テンプルコマンド"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1277",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d71",
+        "pointerAddressHex": "0x64ac1",
+        "region": "bank06_master_strings",
+        "tableIndex": 1277
+      },
+      "origin": "vanilla",
+      "sourceHash": "ee149379b00647e8e5aa55a7f63ba8268dbf8d5159038b60498c910799ba9bab",
+      "sourceText": "テンプルコマンド"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1278",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d7a",
+        "pointerAddressHex": "0x64ac3",
+        "region": "bank06_master_strings",
+        "tableIndex": 1278
+      },
+      "origin": "mod_modified",
+      "sourceHash": "ea37486ecb7cd02ca381d5897108374578961993cb755c571baf39e66cc3980a",
+      "sourceText": "スペリオルナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1279",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d83",
+        "pointerAddressHex": "0x64ac5",
+        "region": "bank06_master_strings",
+        "tableIndex": 1279
+      },
+      "origin": "vanilla",
+      "sourceHash": "0a8ccfca256cce87d7596ff2a1d41220dcf5d06e5fe6d40979fb977a1bf6ca90",
+      "sourceText": "アマゾネス"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1280",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d89",
+        "pointerAddressHex": "0x64ac7",
+        "region": "bank06_master_strings",
+        "tableIndex": 1280
+      },
+      "origin": "vanilla",
+      "sourceHash": "d210203ecd145484a27f2e63bfa4712e18f460b77d23ba9237f1f23fa69fd5f5",
+      "sourceText": "ヴァルキリー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1281",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d90",
+        "pointerAddressHex": "0x64ac9",
+        "region": "bank06_master_strings",
+        "tableIndex": 1281
+      },
+      "origin": "vanilla",
+      "sourceHash": "9faf5bd3ece2b503a2aa3c495bf962c78cdba9414124fa41f947b13a2c170008",
+      "sourceText": "セイレーン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1282",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d96",
+        "pointerAddressHex": "0x64acb",
+        "region": "bank06_master_strings",
+        "tableIndex": 1282
+      },
+      "origin": "vanilla",
+      "sourceHash": "fa66965785c5126c0e4983ce277f30fbb1d0e1c798e242f094df31c6e1e24965",
+      "sourceText": "プリースト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1283",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61d9c",
+        "pointerAddressHex": "0x64acd",
+        "region": "bank06_master_strings",
+        "tableIndex": 1283
+      },
+      "origin": "vanilla",
+      "sourceHash": "1be93ac61c855389eb5f8e406a9023aba8c0546f07cc5b73aa1c2e7807d472a0",
+      "sourceText": "エクソシスト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1284",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61da3",
+        "pointerAddressHex": "0x64acf",
+        "region": "bank06_master_strings",
+        "tableIndex": 1284
+      },
+      "origin": "mod_modified",
+      "sourceHash": "5f226a06d0b4adad6d44925f82482eecddd8e9e9b04fdf3c5f5d89a671cd0dcb",
+      "sourceText": "剣聖"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1285",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61da7",
+        "pointerAddressHex": "0x64ad1",
+        "region": "bank06_master_strings",
+        "tableIndex": 1285
+      },
+      "origin": "vanilla",
+      "sourceHash": "9f4cf0a50116c29a3670185fd35c230dc1bd5df7b9659ac4ce295715e64a2f33",
+      "sourceText": "ナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1286",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61dab",
+        "pointerAddressHex": "0x64ad3",
+        "region": "bank06_master_strings",
+        "tableIndex": 1286
+      },
+      "origin": "vanilla",
+      "sourceHash": "45694753c7c1ca405f2fe9756fd73600bb735376a0ceef33d22679e38733befc",
+      "sourceText": "ウィザード"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1287",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61db1",
+        "pointerAddressHex": "0x64ad5",
+        "region": "bank06_master_strings",
+        "tableIndex": 1287
+      },
+      "origin": "vanilla",
+      "sourceHash": "26a7a85b09323298b75d5aa02b54cb31d3b9d618fe699d316173de1bd8b8f4cb",
+      "sourceText": "アーチャー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1288",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61db7",
+        "pointerAddressHex": "0x64ad7",
+        "region": "bank06_master_strings",
+        "tableIndex": 1288
+      },
+      "origin": "vanilla",
+      "sourceHash": "71527194154a52a8c142c50e9b5c3a91082c4d636fae1dd3faaa5e4c7375e459",
+      "sourceText": "ドラゴンテイマー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1289",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61dc0",
+        "pointerAddressHex": "0x64ad9",
+        "region": "bank06_master_strings",
+        "tableIndex": 1289
+      },
+      "origin": "vanilla",
+      "sourceHash": "a4ef236198ed83bafab8043314ecb1acdf77b1bca15f9d00967c54647b644813",
+      "sourceText": "ドラグーン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1290",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61dc6",
+        "pointerAddressHex": "0x64adb",
+        "region": "bank06_master_strings",
+        "tableIndex": 1290
+      },
+      "origin": "vanilla",
+      "sourceHash": "8a38ced5b440199adadf5dd2f4cdc40331ce0a28290a1ac6a3cdccc0e8b42aaf",
+      "sourceText": "バーサーカー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1291",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61dcd",
+        "pointerAddressHex": "0x64add",
+        "region": "bank06_master_strings",
+        "tableIndex": 1291
+      },
+      "origin": "vanilla",
+      "sourceHash": "f1213d766d292e921b508f64acd4539b6a9fba955cc93096449dc134b1b1c400",
+      "sourceText": "テラーナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1292",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61dd4",
+        "pointerAddressHex": "0x64adf",
+        "region": "bank06_master_strings",
+        "tableIndex": 1292
+      },
+      "origin": "vanilla",
+      "sourceHash": "eea07c5eb1f385b8966c07c18273c173349ac99d4d6f13ff18d3f3aef25fa0ad",
+      "sourceText": "プリースト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1293",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61dda",
+        "pointerAddressHex": "0x64ae1",
+        "region": "bank06_master_strings",
+        "tableIndex": 1293
+      },
+      "origin": "vanilla",
+      "sourceHash": "20408b5c6d997f2ec7384454308db8981ee94280f0ed1debfb43f08af096b19a",
+      "sourceText": "ウォーロック"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1294",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61de1",
+        "pointerAddressHex": "0x64ae3",
+        "region": "bank06_master_strings",
+        "tableIndex": 1294
+      },
+      "origin": "vanilla",
+      "sourceHash": "2a81dcabd549ba6eee7376c6ae5c816f47355c386f2a0baeb257b05f73aaf341",
+      "sourceText": "ソードマスター"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1295",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61de9",
+        "pointerAddressHex": "0x64ae5",
+        "region": "bank06_master_strings",
+        "tableIndex": 1295
+      },
+      "origin": "mod_modified",
+      "sourceHash": "3359c361c3e5ec0f2147c10f2bc726fe3b9b012a0c965849f305eb836dc1cc4b",
+      "sourceText": "スペリオルナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1296",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61df2",
+        "pointerAddressHex": "0x64ae7",
+        "region": "bank06_master_strings",
+        "tableIndex": 1296
+      },
+      "origin": "vanilla",
+      "sourceHash": "d014e34593b0cc0e874d783badb0cd79972ad48bea4066d0b720134ee572fc56",
+      "sourceText": "ネクロマンサー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1297",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61dfa",
+        "pointerAddressHex": "0x64ae9",
+        "region": "bank06_master_strings",
+        "tableIndex": 1297
+      },
+      "origin": "vanilla",
+      "sourceHash": "63cb6262290d72962768ad5f103d98cdd7ca2f3268a249e6a21fd3dde02847e1",
+      "sourceText": "デーモン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1298",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61dff",
+        "pointerAddressHex": "0x64aeb",
+        "region": "bank06_master_strings",
+        "tableIndex": 1298
+      },
+      "origin": "vanilla",
+      "sourceHash": "0809f29660f93d7b32df409aa24a35037dd28d7afa919ebb09867322b4267d49",
+      "sourceText": "ヴェネフィック"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1299",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e07",
+        "pointerAddressHex": "0x64aed",
+        "region": "bank06_master_strings",
+        "tableIndex": 1299
+      },
+      "origin": "vanilla",
+      "sourceHash": "5da8b3c3338c57d9ad0ec2cfc093924becb9b7efc64a96e94f0660f98820a482",
+      "sourceText": "シーアルジスト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1300",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e0f",
+        "pointerAddressHex": "0x64aef",
+        "region": "bank06_master_strings",
+        "tableIndex": 1300
+      },
+      "origin": "vanilla",
+      "sourceHash": "ad6e266d9f739f3100645367d170f4c5b5ee1c1969076ec242b857f13cdfeb44",
+      "sourceText": "ニンジャ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1301",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e14",
+        "pointerAddressHex": "0x64af1",
+        "region": "bank06_master_strings",
+        "tableIndex": 1301
+      },
+      "origin": "vanilla",
+      "sourceHash": "ec949a96dbd706bd650a2456f7392934031b70cac9033af2014f11ae56a22fc4",
+      "sourceText": "サモナー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1302",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e19",
+        "pointerAddressHex": "0x64af3",
+        "region": "bank06_master_strings",
+        "tableIndex": 1302
+      },
+      "origin": "vanilla",
+      "sourceHash": "21e7f2b1b54a6a74add27933b797781194f3bdbe448246f7b7d9e42c1a30db1e",
+      "sourceText": "ナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1303",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e1d",
+        "pointerAddressHex": "0x64af5",
+        "region": "bank06_master_strings",
+        "tableIndex": 1303
+      },
+      "origin": "vanilla",
+      "sourceHash": "ee013bb46bb744ca0e21484b64aa2433f83e869011528c4bbacae40c60d10c01",
+      "sourceText": "ソーサーラー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1304",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e24",
+        "pointerAddressHex": "0x64af7",
+        "region": "bank06_master_strings",
+        "tableIndex": 1304
+      },
+      "origin": "vanilla",
+      "sourceHash": "56727f2d1d5e5263bd0ca876a0f8d14ef4e4c2c1118bde709571fcfb3796c4ae",
+      "sourceText": "ソーサーラー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1305",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e2b",
+        "pointerAddressHex": "0x64af9",
+        "region": "bank06_master_strings",
+        "tableIndex": 1305
+      },
+      "origin": "vanilla",
+      "sourceHash": "6d1d989b62a4c18c466d7e275546b5c9ae9b5ed6f1c3be02e73564414de15994",
+      "sourceText": "サモナー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1306",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e30",
+        "pointerAddressHex": "0x64afb",
+        "region": "bank06_master_strings",
+        "tableIndex": 1306
+      },
+      "origin": "vanilla",
+      "sourceHash": "cf26a93e71236ecc84c75e13e49ad86f7742a56c8d8f22b58d30ce8c0d44a855",
+      "sourceText": "デスナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1307",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e36",
+        "pointerAddressHex": "0x64afd",
+        "region": "bank06_master_strings",
+        "tableIndex": 1307
+      },
+      "origin": "vanilla",
+      "sourceHash": "75d7f75ddf27b8005d38c78ab53c0f61ef74e0f350041d07effb3df11919e23d",
+      "sourceText": "デスナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1308",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e3c",
+        "pointerAddressHex": "0x64aff",
+        "region": "bank06_master_strings",
+        "tableIndex": 1308
+      },
+      "origin": "vanilla",
+      "sourceHash": "74fc23edd772558cacb67f85db4d8cef64563d4d2fad8908a476865a83e72d3d",
+      "sourceText": "デスナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1309",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e42",
+        "pointerAddressHex": "0x64b01",
+        "region": "bank06_master_strings",
+        "tableIndex": 1309
+      },
+      "origin": "vanilla",
+      "sourceHash": "4c22f1908dc70bdd70471287781ad10c99c1ce4cba370f2b8292d42cb5721449",
+      "sourceText": "リッチ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1310",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e46",
+        "pointerAddressHex": "0x64b03",
+        "region": "bank06_master_strings",
+        "tableIndex": 1310
+      },
+      "origin": "vanilla",
+      "sourceHash": "362212798fab9c5c59891c5e992b92d76b006ff20e3f356d78703000c2c24af3",
+      "sourceText": "ウォリアー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1311",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e4c",
+        "pointerAddressHex": "0x64b05",
+        "region": "bank06_master_strings",
+        "tableIndex": 1311
+      },
+      "origin": "vanilla",
+      "sourceHash": "a0563edef74715243ac9c693ce7d5fd3338d27a7e22e8fc35e9a7ef95d1f8140",
+      "sourceText": "ビーストマスター"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1312",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e55",
+        "pointerAddressHex": "0x64b07",
+        "region": "bank06_master_strings",
+        "tableIndex": 1312
+      },
+      "origin": "vanilla",
+      "sourceHash": "423f403423a568d462596f0c7ee89c27088be42fd69547b0e1991ebcad8c2e8b",
+      "sourceText": "ガーディアン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1313",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e5c",
+        "pointerAddressHex": "0x64b09",
+        "region": "bank06_master_strings",
+        "tableIndex": 1313
+      },
+      "origin": "vanilla",
+      "sourceHash": "b6bae24e76f142d0b34854b834a6f3a5e90e461dc53fd3be9e8c9a8e6b763630",
+      "sourceText": "ガーディアン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1314",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e63",
+        "pointerAddressHex": "0x64b0b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1314
+      },
+      "origin": "vanilla",
+      "sourceHash": "2fa2047d2f5675cdb7e85d0dd6af3f34cb18ea111092a733782354e256c5ae03",
+      "sourceText": "ガーディアン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1315",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e6a",
+        "pointerAddressHex": "0x64b0d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1315
+      },
+      "origin": "vanilla",
+      "sourceHash": "5df04b243c5a94d772508724b6f703dd67ff5214f4afd92129257724d5381b27",
+      "sourceText": "ガーディアン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1316",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e71",
+        "pointerAddressHex": "0x64b0f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1316
+      },
+      "origin": "vanilla",
+      "sourceHash": "80f2c57839d61a0011cc596d6906cee84036d5bcd619e465ff5d1164f2079f10",
+      "sourceText": "ゲイビアル"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1317",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e77",
+        "pointerAddressHex": "0x64b11",
+        "region": "bank06_master_strings",
+        "tableIndex": 1317
+      },
+      "origin": "vanilla",
+      "sourceHash": "8bd47b5d8b37d3b9da0973cf8eab59f310bda9ad4d24731e38635dac01c15753",
+      "sourceText": "レリクスナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1318",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e7f",
+        "pointerAddressHex": "0x64b13",
+        "region": "bank06_master_strings",
+        "tableIndex": 1318
+      },
+      "origin": "vanilla",
+      "sourceHash": "7a5265a4c826421d379af4815e2e930d5e43185a2bd7ed3e3c96f97893c0c750",
+      "sourceText": "ダークストーカー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1319",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e88",
+        "pointerAddressHex": "0x64b15",
+        "region": "bank06_master_strings",
+        "tableIndex": 1319
+      },
+      "origin": "vanilla",
+      "sourceHash": "e2932bd473c70cffabb7ec8b2d714517326768e73f213a88975987b7f3e6f00c",
+      "sourceText": "ダークドラゴン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1320",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e90",
+        "pointerAddressHex": "0x64b17",
+        "region": "bank06_master_strings",
+        "tableIndex": 1320
+      },
+      "origin": "vanilla",
+      "sourceHash": "be16fd2370e0307ddf5b447cbabc7ff5d1a7e90d1b0c2fea9ece490027fd5dbd",
+      "sourceText": "ダークアイ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1321",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e96",
+        "pointerAddressHex": "0x64b19",
+        "region": "bank06_master_strings",
+        "tableIndex": 1321
+      },
+      "origin": "vanilla",
+      "sourceHash": "b4474693bee70b23dea529882ebd254fd2aaf0b3ac1ea9e7db8025bcb96f53c2",
+      "sourceText": "ダークウイング"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1322",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61e9e",
+        "pointerAddressHex": "0x64b1b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1322
+      },
+      "origin": "vanilla",
+      "sourceHash": "17641c14d9c2acec30f674f54342ea1aebe01ae153ce0b76b66b67e0193ce965",
+      "sourceText": "オピニンクス"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1323",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ea5",
+        "pointerAddressHex": "0x64b1d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1323
+      },
+      "origin": "vanilla",
+      "sourceHash": "f5ed38acec52e621083444146b14a7295e7e471ec0e5cf4c8d0d99ef16f037c4",
+      "sourceText": "アイアンゴーレム"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1324",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61eae",
+        "pointerAddressHex": "0x64b1f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1324
+      },
+      "origin": "vanilla",
+      "sourceHash": "ad382a821b1b57be3b105a93ce42feba1cf7248fec8fd64ee967c278027564c3",
+      "sourceText": "レイヴン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1325",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61eb3",
+        "pointerAddressHex": "0x64b21",
+        "region": "bank06_master_strings",
+        "tableIndex": 1325
+      },
+      "origin": "vanilla",
+      "sourceHash": "989855e1dbae47c36f2bf390df6185d68a77acb6e14abc2574c8e0ad1db0e6ec",
+      "sourceText": "デスバハムート"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1326",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ebb",
+        "pointerAddressHex": "0x64b23",
+        "region": "bank06_master_strings",
+        "tableIndex": 1326
+      },
+      "origin": "vanilla",
+      "sourceHash": "b0de52b0f795f1e637e976f6c45bf295f489866ff72c7ff29da93179b254a457",
+      "sourceText": "ルシファークロウ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1327",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ec4",
+        "pointerAddressHex": "0x64b25",
+        "region": "bank06_master_strings",
+        "tableIndex": 1327
+      },
+      "origin": "vanilla",
+      "sourceHash": "afb51d1f1a2c4e16c992d8079ade18cce65c801db012309d3914a39b476c3db6",
+      "sourceText": "フェニックス"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1328",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ecb",
+        "pointerAddressHex": "0x64b27",
+        "region": "bank06_master_strings",
+        "tableIndex": 1328
+      },
+      "origin": "vanilla",
+      "sourceHash": "e4813dbda6bded74841cea62a9c5aa1b2309aa96055c29fc6a9f0645028a1d68",
+      "sourceText": "サラマンダー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1329",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ed2",
+        "pointerAddressHex": "0x64b29",
+        "region": "bank06_master_strings",
+        "tableIndex": 1329
+      },
+      "origin": "vanilla",
+      "sourceHash": "5262c19d95fe7b780034a46e55aa6108e71a326fb76940b7d00e4e9bfc828060",
+      "sourceText": "ファイアドレイク"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1330",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61edb",
+        "pointerAddressHex": "0x64b2b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1330
+      },
+      "origin": "vanilla",
+      "sourceHash": "b815a6bae70bed8c463b54d01833c732e480dcb81e59961093b9a8f0033129e9",
+      "sourceText": "フレアブラス"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1331",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ee2",
+        "pointerAddressHex": "0x64b2d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1331
+      },
+      "origin": "vanilla",
+      "sourceHash": "16ad5bc719a7bc3e34a572da5366357c7d83a60214b13567f0c3f2d84ecd7ec1",
+      "sourceText": "フィボルグ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1332",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ee8",
+        "pointerAddressHex": "0x64b2f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1332
+      },
+      "origin": "vanilla",
+      "sourceHash": "410d7671bb870686b7368c05e844e67f3dc6a2b0fd45c23ee9ed02b293a5c0d1",
+      "sourceText": "クラーケン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1333",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61eee",
+        "pointerAddressHex": "0x64b31",
+        "region": "bank06_master_strings",
+        "tableIndex": 1333
+      },
+      "origin": "vanilla",
+      "sourceHash": "f1433a51e8365b151d0a16295124e1c6d41664101dc655eb6f33038ed96c3918",
+      "sourceText": "クラーケン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1334",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ef4",
+        "pointerAddressHex": "0x64b33",
+        "region": "bank06_master_strings",
+        "tableIndex": 1334
+      },
+      "origin": "vanilla",
+      "sourceHash": "ffec6e246a7627059ae5dd6af75ef8f4307a7fdb59162271f894bd709b5f3f6d",
+      "sourceText": "ガーゴイル"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1335",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61efa",
+        "pointerAddressHex": "0x64b35",
+        "region": "bank06_master_strings",
+        "tableIndex": 1335
+      },
+      "origin": "vanilla",
+      "sourceHash": "efd352bff5450fb85a6887982cce7e65bc54a97df9a68387f8193533f64e8ec8",
+      "sourceText": "ルフ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1336",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61efd",
+        "pointerAddressHex": "0x64b37",
+        "region": "bank06_master_strings",
+        "tableIndex": 1336
+      },
+      "origin": "vanilla",
+      "sourceHash": "7f2e9950397d051ec2ba887894533cf4fe217579ef93ad5c4f82c99c322bd64a",
+      "sourceText": "バジリスク"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1337",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f03",
+        "pointerAddressHex": "0x64b39",
+        "region": "bank06_master_strings",
+        "tableIndex": 1337
+      },
+      "origin": "vanilla",
+      "sourceHash": "098c4bc6012d35bad545f78dfbcf0303c2ef985705f21d9a1fd44d5385ae09c5",
+      "sourceText": "スキュラ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1338",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f08",
+        "pointerAddressHex": "0x64b3b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1338
+      },
+      "origin": "vanilla",
+      "sourceHash": "11f9fdcb755b294a18c7294ce31d81676ffdd2e68cf80bce84d747485306a2d5",
+      "sourceText": "ヒポグリフ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1339",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f0e",
+        "pointerAddressHex": "0x64b3d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1339
+      },
+      "origin": "vanilla",
+      "sourceHash": "70fa5353b0bf2c2411608e1243f76824c6f85ae17176c676dc12b43612776292",
+      "sourceText": "ドラゴンゾンビ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1340",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f16",
+        "pointerAddressHex": "0x64b3f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1340
+      },
+      "origin": "vanilla",
+      "sourceHash": "bf8bfe3bbcbe1e4a7984493d5692f7c8e13bc21be0abd8d2c4f35e96ec55f863",
+      "sourceText": "デスヒドラ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1341",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f1c",
+        "pointerAddressHex": "0x64b41",
+        "region": "bank06_master_strings",
+        "tableIndex": 1341
+      },
+      "origin": "vanilla",
+      "sourceHash": "19c343cc44fed52c3a5f1c8c02c50a4de0a8d13a2182d30aa66987d1fc28a172",
+      "sourceText": "デスジャイアント"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1342",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f25",
+        "pointerAddressHex": "0x64b43",
+        "region": "bank06_master_strings",
+        "tableIndex": 1342
+      },
+      "origin": "vanilla",
+      "sourceHash": "2610d0c174c5b20311adf67a25a2d8ea9ffbe60060ac5755a82141c8d3a43b3d",
+      "sourceText": "ゾンビ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1343",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f29",
+        "pointerAddressHex": "0x64b45",
+        "region": "bank06_master_strings",
+        "tableIndex": 1343
+      },
+      "origin": "vanilla",
+      "sourceHash": "07257a3846c2fc327a657902f94880e89f7f8eb0096a267821d623107787a668",
+      "sourceText": "ゾンビ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1344",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f2d",
+        "pointerAddressHex": "0x64b47",
+        "region": "bank06_master_strings",
+        "tableIndex": 1344
+      },
+      "origin": "vanilla",
+      "sourceHash": "e91f189d6f62585d8f285d6f588cd283ba753d4444521033b814cee6005c9c61",
+      "sourceText": "ゾンビ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1345",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f31",
+        "pointerAddressHex": "0x64b49",
+        "region": "bank06_master_strings",
+        "tableIndex": 1345
+      },
+      "origin": "vanilla",
+      "sourceHash": "53eab1bccb2ed7417a3fc75b84c9dd5844572d68b55c44467ce32fead6da342f",
+      "sourceText": "ゾンビ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1346",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f35",
+        "pointerAddressHex": "0x64b4b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1346
+      },
+      "origin": "vanilla",
+      "sourceHash": "0fe70645d54fa12e5cbb699d1ad03f80f755a29f1ebf11df56c5fe25566e0fe5",
+      "sourceText": "ゾンビ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1347",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f39",
+        "pointerAddressHex": "0x64b4d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1347
+      },
+      "origin": "vanilla",
+      "sourceHash": "63f6f1862bf7c5458a0291118595cc8191fc23e29dc927c472044a703c89e03b",
+      "sourceText": "ゾンビ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1348",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f3d",
+        "pointerAddressHex": "0x64b4f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1348
+      },
+      "origin": "vanilla",
+      "sourceHash": "e0aa480bfda9d28e7e3c332199f68da9848f7384f8f94e4d6688d15029e2ed5b",
+      "sourceText": "バーサーカー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1349",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f44",
+        "pointerAddressHex": "0x64b51",
+        "region": "bank06_master_strings",
+        "tableIndex": 1349
+      },
+      "origin": "vanilla",
+      "sourceHash": "45223c5b5be638c23471a746657631c97593dcb767cfcf34280df862d20dec5a",
+      "sourceText": "ナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1350",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f48",
+        "pointerAddressHex": "0x64b53",
+        "region": "bank06_master_strings",
+        "tableIndex": 1350
+      },
+      "origin": "vanilla",
+      "sourceHash": "d7bf4987cf1617ce589ca5ae6d8859d7016df2b212363fd824d9414260aba63d",
+      "sourceText": "ウィザード"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1351",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f4e",
+        "pointerAddressHex": "0x64b55",
+        "region": "bank06_master_strings",
+        "tableIndex": 1351
+      },
+      "origin": "vanilla",
+      "sourceHash": "b2cd05b842fb2b07ddee9b17733fe131315af8e1ccde0cff4761bc85a3adeae9",
+      "sourceText": "ウィッチ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1352",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f53",
+        "pointerAddressHex": "0x64b57",
+        "region": "bank06_master_strings",
+        "tableIndex": 1352
+      },
+      "origin": "vanilla",
+      "sourceHash": "4a9f6d1d00855c8d94ca77ff65ac1decb571569e35bc83eabdfd02fb41d6a13c",
+      "sourceText": "アーチャー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1353",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f59",
+        "pointerAddressHex": "0x64b59",
+        "region": "bank06_master_strings",
+        "tableIndex": 1353
+      },
+      "origin": "vanilla",
+      "sourceHash": "78b954df0dd5e02fc9cf8255f40a17180350704926153338ad8b14cf0dad4ad2",
+      "sourceText": "ナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1354",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f5d",
+        "pointerAddressHex": "0x64b5b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1354
+      },
+      "origin": "vanilla",
+      "sourceHash": "96f0e73d86877517b167984526b78f5940dcb91258329ee03dc8d6dcfe99b7a4",
+      "sourceText": "クレリック"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1355",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f63",
+        "pointerAddressHex": "0x64b5d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1355
+      },
+      "origin": "vanilla",
+      "sourceHash": "e011d10dd74653f0ed1f22d24b2c0dd5210ad66ecd719dfbae03585b52930704",
+      "sourceText": "バーサーカー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1356",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f6a",
+        "pointerAddressHex": "0x64b5f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1356
+      },
+      "origin": "vanilla",
+      "sourceHash": "84148af4a9acb5d9216b6e94c90fc63c9a81fa7aecbddb21d94314cd21b1c1cd",
+      "sourceText": "ナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1357",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f6e",
+        "pointerAddressHex": "0x64b61",
+        "region": "bank06_master_strings",
+        "tableIndex": 1357
+      },
+      "origin": "vanilla",
+      "sourceHash": "5f17f5026420db97aec6e9b676eb6b7adda9310f33ddbb520cd20aa02a4f5b16",
+      "sourceText": "ナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1358",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f72",
+        "pointerAddressHex": "0x64b63",
+        "region": "bank06_master_strings",
+        "tableIndex": 1358
+      },
+      "origin": "vanilla",
+      "sourceHash": "0ffc9ae37ea8118ca227e9b7e75483a0e280f7e4f486f549735192fff79e05bf",
+      "sourceText": "ビーストテイマー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1359",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f7b",
+        "pointerAddressHex": "0x64b65",
+        "region": "bank06_master_strings",
+        "tableIndex": 1359
+      },
+      "origin": "vanilla",
+      "sourceHash": "cc39d291e4c3751268d616fa1acca73802112a8a8d95b02ff92609c7549c34dd",
+      "sourceText": "グリフォン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1360",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f81",
+        "pointerAddressHex": "0x64b67",
+        "region": "bank06_master_strings",
+        "tableIndex": 1360
+      },
+      "origin": "vanilla",
+      "sourceHash": "8b0eabaf9c1186b7e40f69811e64e1a525c27a9d8eea80bd62913e41f695e1db",
+      "sourceText": "グリフォン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1361",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f87",
+        "pointerAddressHex": "0x64b69",
+        "region": "bank06_master_strings",
+        "tableIndex": 1361
+      },
+      "origin": "vanilla",
+      "sourceHash": "24be71d916f49497c4839339d283ae2b743a1c7190d00777447d761495e22fac",
+      "sourceText": "ニンジャ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1362",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f8c",
+        "pointerAddressHex": "0x64b6b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1362
+      },
+      "origin": "vanilla",
+      "sourceHash": "6d9355afe5ab9b66cd04ab3eef44f916d29070e136a293aca12643bee81b9138",
+      "sourceText": "ナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1363",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f90",
+        "pointerAddressHex": "0x64b6d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1363
+      },
+      "origin": "vanilla",
+      "sourceHash": "cef578787b3a712cf9a7d8883a1c2fdb6138d104f185454eae9663e740eb54aa",
+      "sourceText": "バーサーカー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1364",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f97",
+        "pointerAddressHex": "0x64b6f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1364
+      },
+      "origin": "vanilla",
+      "sourceHash": "dbce5e1cb99046e293df25e2dd431f14d11127be78d75330a00cb98df535f3bf",
+      "sourceText": "ヴァルキリー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1365",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61f9e",
+        "pointerAddressHex": "0x64b71",
+        "region": "bank06_master_strings",
+        "tableIndex": 1365
+      },
+      "origin": "vanilla",
+      "sourceHash": "539d31579d07f7422c7265ec1bc29128ec0555e07c8c4013fc995d027ae9eed5",
+      "sourceText": "ウィザード"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1366",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61fa4",
+        "pointerAddressHex": "0x64b73",
+        "region": "bank06_master_strings",
+        "tableIndex": 1366
+      },
+      "origin": "vanilla",
+      "sourceHash": "e62be3e23276932313d9a3bd62f96c52848e1b068976b4c13e4086848c3dda33",
+      "sourceText": "ウィザード"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1367",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61faa",
+        "pointerAddressHex": "0x64b75",
+        "region": "bank06_master_strings",
+        "tableIndex": 1367
+      },
+      "origin": "vanilla",
+      "sourceHash": "7e768a38bcec9bcbb29b3eba48f428620762027051b525367521ce4621d98d3a",
+      "sourceText": "アーチャー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1368",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61fb0",
+        "pointerAddressHex": "0x64b77",
+        "region": "bank06_master_strings",
+        "tableIndex": 1368
+      },
+      "origin": "vanilla",
+      "sourceHash": "e56e7d74ad52c64318b1cb8f9a38035f5ae9c1eadbc642089f544d69a4ebf7bd",
+      "sourceText": "ニンジャ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1369",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61fb5",
+        "pointerAddressHex": "0x64b79",
+        "region": "bank06_master_strings",
+        "tableIndex": 1369
+      },
+      "origin": "vanilla",
+      "sourceHash": "0b5863ee529eec585db80bbe0ea28f73a5e4e0d4bdfab914ca957e5149b3dc09",
+      "sourceText": "テラーナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1370",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61fbc",
+        "pointerAddressHex": "0x64b7b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1370
+      },
+      "origin": "vanilla",
+      "sourceHash": "cf16258135a435c323d3213ecf4b99d2a6d8ef0620e028c28ae4c829052388ac",
+      "sourceText": "クレリック"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1371",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61fc2",
+        "pointerAddressHex": "0x64b7d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1371
+      },
+      "origin": "vanilla",
+      "sourceHash": "f5e3896c7fe7ab76b8d9b660bf030179134269515ccb780036b5ae1828565310",
+      "sourceText": "コカトリス"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1372",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61fc8",
+        "pointerAddressHex": "0x64b7f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1372
+      },
+      "origin": "vanilla",
+      "sourceHash": "73377b10ca8eae4a143d42bd7ede55fdcedacb3a1c93625305f401719598c3ee",
+      "sourceText": "コカトリス"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1373",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61fce",
+        "pointerAddressHex": "0x64b81",
+        "region": "bank06_master_strings",
+        "tableIndex": 1373
+      },
+      "origin": "vanilla",
+      "sourceHash": "22b95e1c8a778b7fead11754bf7b297c025a6c5fce36264e8169f563b28c5050",
+      "sourceText": "ウィザード"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1374",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61fd4",
+        "pointerAddressHex": "0x64b83",
+        "region": "bank06_master_strings",
+        "tableIndex": 1374
+      },
+      "origin": "vanilla",
+      "sourceHash": "5be9061d96dfbcb3b96de51d7bbcac4418f3141949ea02019ce467d6fe3c7709",
+      "sourceText": "ヴァルキリー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1375",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61fdb",
+        "pointerAddressHex": "0x64b85",
+        "region": "bank06_master_strings",
+        "tableIndex": 1375
+      },
+      "origin": "vanilla",
+      "sourceHash": "3bbc80ef87ab7d6b31f67421c5a9b61d8bdfb8eefb6aa5cccc5acc1277391de6",
+      "sourceText": "ナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1376",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61fdf",
+        "pointerAddressHex": "0x64b87",
+        "region": "bank06_master_strings",
+        "tableIndex": 1376
+      },
+      "origin": "vanilla",
+      "sourceHash": "215e185452227942019d5bf24a9f3109ef3cd42a7a831aa0f90e4d804af495b5",
+      "sourceText": "ウィザード"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1377",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61fe5",
+        "pointerAddressHex": "0x64b89",
+        "region": "bank06_master_strings",
+        "tableIndex": 1377
+      },
+      "origin": "vanilla",
+      "sourceHash": "159e1de2ee7b4f27cdb8bf5c88472f049e7637177590ae6abbbf2d53e4732578",
+      "sourceText": "ホークマン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1378",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61feb",
+        "pointerAddressHex": "0x64b8b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1378
+      },
+      "origin": "vanilla",
+      "sourceHash": "59c86ca154d3aa937b4732b3d28a9ebce9e88f2ff85401b2cc5a3551286b1ce3",
+      "sourceText": "セイレーン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1379",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ff1",
+        "pointerAddressHex": "0x64b8d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1379
+      },
+      "origin": "vanilla",
+      "sourceHash": "0f9fa621e082c02b8587a17cd329cd44c5fdaa4a54b40435de99b8bf70292d9d",
+      "sourceText": "ウィッチ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1380",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ff6",
+        "pointerAddressHex": "0x64b8f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1380
+      },
+      "origin": "vanilla",
+      "sourceHash": "d38df1754932cb6576df8a28586c8d04a362f4872c26d7c7b75f599d974f3c7f",
+      "sourceText": "ソードマスター"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1381",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x61ffe",
+        "pointerAddressHex": "0x64b91",
+        "region": "bank06_master_strings",
+        "tableIndex": 1381
+      },
+      "origin": "vanilla",
+      "sourceHash": "9f0e7961a7ef00900ad9db59d7253c3577bb94b9a1cc01e7b30770c237609ab0",
+      "sourceText": "ナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1382",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62002",
+        "pointerAddressHex": "0x64b93",
+        "region": "bank06_master_strings",
+        "tableIndex": 1382
+      },
+      "origin": "vanilla",
+      "sourceHash": "d10898922617f21540ecfc68e22cd411454d6331929f4aeddb065162e3b6f965",
+      "sourceText": "バーサーカー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1383",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62009",
+        "pointerAddressHex": "0x64b95",
+        "region": "bank06_master_strings",
+        "tableIndex": 1383
+      },
+      "origin": "vanilla",
+      "sourceHash": "f50b1edaf0ce945de84310858ba38f817e5cfe6d00303e87c2e963042dd2e3fb",
+      "sourceText": "ナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1384",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6200d",
+        "pointerAddressHex": "0x64b97",
+        "region": "bank06_master_strings",
+        "tableIndex": 1384
+      },
+      "origin": "vanilla",
+      "sourceHash": "1608fc55625927e9f921da65432d8b95728c9466a8f35acb40773852c2a594df",
+      "sourceText": "テラーナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1385",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62014",
+        "pointerAddressHex": "0x64b99",
+        "region": "bank06_master_strings",
+        "tableIndex": 1385
+      },
+      "origin": "vanilla",
+      "sourceHash": "ac3a9debc605b112d026833725bb67c3a53b7936586fac0b0a1faa498f9692b5",
+      "sourceText": "ナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1386",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62018",
+        "pointerAddressHex": "0x64b9b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1386
+      },
+      "origin": "mod_modified",
+      "sourceHash": "a040fb5e69e62c501536fe35fa70ea06389a5998a661490e514374364f84a3d2",
+      "sourceText": "ネクロマンサー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1387",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62020",
+        "pointerAddressHex": "0x64b9d",
+        "region": "bank06_master_strings",
+        "tableIndex": 1387
+      },
+      "origin": "vanilla",
+      "sourceHash": "38a040be850a1030eadd0a89ab7b5d5c008cc7101c29cebeb47e15cb9d0e31b8",
+      "sourceText": "プリースト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1388",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62026",
+        "pointerAddressHex": "0x64b9f",
+        "region": "bank06_master_strings",
+        "tableIndex": 1388
+      },
+      "origin": "vanilla",
+      "sourceHash": "087b53b94601fc7e582faf12410155c96c4a30586594f3dae653fab8fb09c1ea",
+      "sourceText": "ウィザード"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1389",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6202c",
+        "pointerAddressHex": "0x64ba1",
+        "region": "bank06_master_strings",
+        "tableIndex": 1389
+      },
+      "origin": "vanilla",
+      "sourceHash": "91477b311ae36147541cb9f96fe9bf3b3f665fc42a90f16f95ee13c1ccb625c2",
+      "sourceText": "ホークマン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1390",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62032",
+        "pointerAddressHex": "0x64ba3",
+        "region": "bank06_master_strings",
+        "tableIndex": 1390
+      },
+      "origin": "vanilla",
+      "sourceHash": "165745266685ef60be032f4eb3b07662f079d4fbde30636ea42117d9ad440699",
+      "sourceText": "ニンジャ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1391",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62037",
+        "pointerAddressHex": "0x64ba5",
+        "region": "bank06_master_strings",
+        "tableIndex": 1391
+      },
+      "origin": "vanilla",
+      "sourceHash": "6b0ed516f167c8506b9460d5fcd9001e8868e02c8b18fc63d914a723fccbfbff",
+      "sourceText": "テラーナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1392",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6203e",
+        "pointerAddressHex": "0x64ba7",
+        "region": "bank06_master_strings",
+        "tableIndex": 1392
+      },
+      "origin": "vanilla",
+      "sourceHash": "c6d4c584486808a2bfa44ffe79e26ac795057a639da8552e5a9c0c605c205748",
+      "sourceText": "ウィザード"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1393",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62044",
+        "pointerAddressHex": "0x64ba9",
+        "region": "bank06_master_strings",
+        "tableIndex": 1393
+      },
+      "origin": "vanilla",
+      "sourceHash": "5c656f90794395754cbc866ebcae55db2916a054f1d9bc2d10786d1cc53a64d3",
+      "sourceText": "ウォーロック"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1394",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6204b",
+        "pointerAddressHex": "0x64bab",
+        "region": "bank06_master_strings",
+        "tableIndex": 1394
+      },
+      "origin": "vanilla",
+      "sourceHash": "18890af3717bbd57436df87e183ead870e2986dbed565456d53081714b515ebb",
+      "sourceText": "ドラグーン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1395",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62051",
+        "pointerAddressHex": "0x64bad",
+        "region": "bank06_master_strings",
+        "tableIndex": 1395
+      },
+      "origin": "vanilla",
+      "sourceHash": "26d5f12211ddfca982e6893c08a28b331a65bb42ab503d80f7e7781ea7a19a73",
+      "sourceText": "ガンナー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1396",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62056",
+        "pointerAddressHex": "0x64baf",
+        "region": "bank06_master_strings",
+        "tableIndex": 1396
+      },
+      "origin": "vanilla",
+      "sourceHash": "d401ecd3e62805313c0f9c457fae11bffee802dbe9035116cf3062db81fc9265",
+      "sourceText": "ビーストテイマー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1397",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6205f",
+        "pointerAddressHex": "0x64bb1",
+        "region": "bank06_master_strings",
+        "tableIndex": 1397
+      },
+      "origin": "vanilla",
+      "sourceHash": "4ae7d0fe058d8a3894f9395af544cf61c9f73a2648b4e139988badd3e16536c6",
+      "sourceText": "ソードマスター"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1398",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62067",
+        "pointerAddressHex": "0x64bb3",
+        "region": "bank06_master_strings",
+        "tableIndex": 1398
+      },
+      "origin": "vanilla",
+      "sourceHash": "dfd7fc1f66b5381716e7f66c992160b1cad49ba60b3540813900658481d60e7f",
+      "sourceText": "ドラゴンテイマー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1399",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62070",
+        "pointerAddressHex": "0x64bb5",
+        "region": "bank06_master_strings",
+        "tableIndex": 1399
+      },
+      "origin": "vanilla",
+      "sourceHash": "22882d00137ed1af3c0afde75063dd080d28c5b8e6cc335019a67ea62eaf2906",
+      "sourceText": "テラーナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1400",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62077",
+        "pointerAddressHex": "0x64bb7",
+        "region": "bank06_master_strings",
+        "tableIndex": 1400
+      },
+      "origin": "vanilla",
+      "sourceHash": "c916204b855470fd6b403b1281ad931e6c39a5f67870fb2dd6d96f2289993173",
+      "sourceText": "ナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1401",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6207b",
+        "pointerAddressHex": "0x64bb9",
+        "region": "bank06_master_strings",
+        "tableIndex": 1401
+      },
+      "origin": "vanilla",
+      "sourceHash": "d498bbf870ea3ee5ede18380c366a23084ee53bd553a0c320ad100030692bf2f",
+      "sourceText": "ナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1402",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6207f",
+        "pointerAddressHex": "0x64bbb",
+        "region": "bank06_master_strings",
+        "tableIndex": 1402
+      },
+      "origin": "vanilla",
+      "sourceHash": "7c2b9991f384f85b94df2c069a3c2816a1721ac1bc78609298ae33771c7cd81f",
+      "sourceText": "エクソシスト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1403",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62086",
+        "pointerAddressHex": "0x64bbd",
+        "region": "bank06_master_strings",
+        "tableIndex": 1403
+      },
+      "origin": "vanilla",
+      "sourceHash": "03a2eea89002ec5fc447843dcbfa4e672b1cf5a60e59e5b4203e7c63da8f6656",
+      "sourceText": "ガンナー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1404",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6208b",
+        "pointerAddressHex": "0x64bbf",
+        "region": "bank06_master_strings",
+        "tableIndex": 1404
+      },
+      "origin": "vanilla",
+      "sourceHash": "a1795743e164510ab1a9dd17912959ad1027a79a758171a09c63c05d9b2435cb",
+      "sourceText": "バーサーカー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1405",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62092",
+        "pointerAddressHex": "0x64bc1",
+        "region": "bank06_master_strings",
+        "tableIndex": 1405
+      },
+      "origin": "vanilla",
+      "sourceHash": "672f39836456995357037fc6374960d70a36ebae0a95ba0b2d6008667fa6323b",
+      "sourceText": "ソードマスター"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1406",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6209a",
+        "pointerAddressHex": "0x64bc3",
+        "region": "bank06_master_strings",
+        "tableIndex": 1406
+      },
+      "origin": "vanilla",
+      "sourceHash": "0b5a046e02af633ac7ac6d36e92add886935814f1c5519b711617aa39a2e5207",
+      "sourceText": "バーサーカー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1407",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x620a1",
+        "pointerAddressHex": "0x64bc5",
+        "region": "bank06_master_strings",
+        "tableIndex": 1407
+      },
+      "origin": "vanilla",
+      "sourceHash": "2a6f55c35bab9fedf21d513f2cc84dec3fbd19fe7c5e4eed11f5077dbab8ebd0",
+      "sourceText": "リッチ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1408",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x620a5",
+        "pointerAddressHex": "0x64bc7",
+        "region": "bank06_master_strings",
+        "tableIndex": 1408
+      },
+      "origin": "vanilla",
+      "sourceHash": "e3c01f6e090b30040f1c0144861398dbc8856b3148906cd9300f09213d3baf25",
+      "sourceText": "ゴーゴン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1409",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x620aa",
+        "pointerAddressHex": "0x64bc9",
+        "region": "bank06_master_strings",
+        "tableIndex": 1409
+      },
+      "origin": "vanilla",
+      "sourceHash": "a471da93b8d127df96f1a980366fecfb2abd213c9657b4c4b6550bb5dfd56e20",
+      "sourceText": "リッチ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1410",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x620ae",
+        "pointerAddressHex": "0x64bcb",
+        "region": "bank06_master_strings",
+        "tableIndex": 1410
+      },
+      "origin": "mod_modified",
+      "sourceHash": "bc91be06912bda6753fa7046806ae4bbe9120695542df735e84843e2648be23b",
+      "sourceText": "パラディン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1411",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x620b4",
+        "pointerAddressHex": "0x64bcd",
+        "region": "bank06_master_strings",
+        "tableIndex": 1411
+      },
+      "origin": "mod_modified",
+      "sourceHash": "5e115e46899c4e603ece39005272799b5b6e7904be1b30633ede2bb88a336f9f",
+      "sourceText": "ブラックナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1412",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x620bc",
+        "pointerAddressHex": "0x64bcf",
+        "region": "bank06_master_strings",
+        "tableIndex": 1412
+      },
+      "origin": "mod_modified",
+      "sourceHash": "b6382aab809fbef2a38f4f80f2d59069d8cd55509ecb4a53dfe76e8e6f52d86b",
+      "sourceText": "ヘルナイト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1413",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x620c2",
+        "pointerAddressHex": "0x64bd1",
+        "region": "bank06_master_strings",
+        "tableIndex": 1413
+      },
+      "origin": "mod_modified",
+      "sourceHash": "e67549b8251be39bcd4f532c6c06eaf638a9084d0059427426d1ff7ad2ce8076",
+      "sourceText": "カタフラクト"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1414",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x620c9",
+        "pointerAddressHex": "0x64bd3",
+        "region": "bank06_master_strings",
+        "tableIndex": 1414
+      },
+      "origin": "mod_modified",
+      "sourceHash": "d1c86d691a50bbe26fb338135be7ce31835885167f1f380c847731820f09bc5c",
+      "sourceText": "フェンサー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1415",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x620cf",
+        "pointerAddressHex": "0x64bd5",
+        "region": "bank06_master_strings",
+        "tableIndex": 1415
+      },
+      "origin": "mod_modified",
+      "sourceHash": "aa71c40b4730d5eff59eb40dd9aef6b7f2ec32eb1dd9bfd1100a32a61529b857",
+      "sourceText": "サムライマスター"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1416",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x620d8",
+        "pointerAddressHex": "0x64bd7",
+        "region": "bank06_master_strings",
+        "tableIndex": 1416
+      },
+      "origin": "mod_modified",
+      "sourceHash": "790ecece68497c3fc8fa015531dc392e548be825a0e9d7b915c71d2f9359c51b",
+      "sourceText": "ソリッドブレード"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1417",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x620e1",
+        "pointerAddressHex": "0x64bd9",
+        "region": "bank06_master_strings",
+        "tableIndex": 1417
+      },
+      "origin": "mod_modified",
+      "sourceHash": "8ab7863ca10149d91545c509bab50699ff04c63843df954d6e4654149bd8c01a",
+      "sourceText": "ニンジャマスター"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1418",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x620ea",
+        "pointerAddressHex": "0x64bdb",
+        "region": "bank06_master_strings",
+        "tableIndex": 1418
+      },
+      "origin": "mod_modified",
+      "sourceHash": "9aa50121d40c578504f30977824bee802553b299a097c33b2716d8b800a8c5b4",
+      "sourceText": "シャドウ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1419",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x620ef",
+        "pointerAddressHex": "0x64bdd",
+        "region": "bank06_master_strings",
+        "tableIndex": 1419
+      },
+      "origin": "mod_modified",
+      "sourceHash": "b4a7763bca1514926247b192e3076db643adeca3d2e15b319eaa823b16b5606e",
+      "sourceText": "ビーストマスター"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1420",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x620f8",
+        "pointerAddressHex": "0x64bdf",
+        "region": "bank06_master_strings",
+        "tableIndex": 1420
+      },
+      "origin": "mod_modified",
+      "sourceHash": "73bd05424e1d4b98023e104d28c16160cc8a4c89c150d414fea2062c0a565653",
+      "sourceText": "ゴエティック"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1421",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x620ff",
+        "pointerAddressHex": "0x64be1",
+        "region": "bank06_master_strings",
+        "tableIndex": 1421
+      },
+      "origin": "mod_modified",
+      "sourceHash": "cd59301c226162f62af00331f7828648ed6ee2076be901563afb210c3c2b1674",
+      "sourceText": "ウォーロック"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1422",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62106",
+        "pointerAddressHex": "0x64be3",
+        "region": "bank06_master_strings",
+        "tableIndex": 1422
+      },
+      "origin": "mod_modified",
+      "sourceHash": "e7ae5fbcb9a5f65382d8ab4e1744829220a1d531cb009d2f6c40bdd177da2df0",
+      "sourceText": "カーディナル"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1423",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6210d",
+        "pointerAddressHex": "0x64be5",
+        "region": "bank06_master_strings",
+        "tableIndex": 1423
+      },
+      "origin": "vanilla",
+      "sourceHash": "b8271dab2b111561b188941dbe1a442f240ea2dd4df280caaf6613e49c65eacf",
+      "sourceText": "ロンウェー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1424",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62113",
+        "pointerAddressHex": "0x64be7",
+        "region": "bank06_master_strings",
+        "tableIndex": 1424
+      },
+      "origin": "vanilla",
+      "sourceHash": "47166a3be8c00f8a4331eaf2aceaf3412195874d14539e6bfbfbb38481dffc38",
+      "sourceText": "バルバトス"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1425",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62119",
+        "pointerAddressHex": "0x64be9",
+        "region": "bank06_master_strings",
+        "tableIndex": 1425
+      },
+      "origin": "vanilla",
+      "sourceHash": "433d47a55a8b82fe8227491f14d4f553be556e862bf8cd5ee61b4b4f28f668bd",
+      "sourceText": "プランシー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1426",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6211f",
+        "pointerAddressHex": "0x64beb",
+        "region": "bank06_master_strings",
+        "tableIndex": 1426
+      },
+      "origin": "vanilla",
+      "sourceHash": "3db741b4e47799d8bf186b5c0008d45b00275e271b8751de06d25aee1df9fe69",
+      "sourceText": "ベルナータ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1427",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62125",
+        "pointerAddressHex": "0x64bed",
+        "region": "bank06_master_strings",
+        "tableIndex": 1427
+      },
+      "origin": "vanilla",
+      "sourceHash": "bdf1c57d2278600ebacb4b99bf8623a58edfe5ada6281c294b3caa3933a0bbf8",
+      "sourceText": "マナフロア"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1428",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6212b",
+        "pointerAddressHex": "0x64bef",
+        "region": "bank06_master_strings",
+        "tableIndex": 1428
+      },
+      "origin": "vanilla",
+      "sourceHash": "6d36dfbdc76bc1b625a43d3222abf2ac5cc6319d536a032c0db64e8cd2f7d1b4",
+      "sourceText": "モルーバ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1429",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62130",
+        "pointerAddressHex": "0x64bf1",
+        "region": "bank06_master_strings",
+        "tableIndex": 1429
+      },
+      "origin": "vanilla",
+      "sourceHash": "eba2c519ad59a8ab8fe6461ee3d9485b06a4dc2d9714ad2328a149c490b75e9e",
+      "sourceText": "ハボリム"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1430",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62135",
+        "pointerAddressHex": "0x64bf3",
+        "region": "bank06_master_strings",
+        "tableIndex": 1430
+      },
+      "origin": "vanilla",
+      "sourceHash": "324ff4855a1d15c0fae21d042685041a5597c7715c400d9dc7824390b357990d",
+      "sourceText": "ヴォグラス"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1431",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6213b",
+        "pointerAddressHex": "0x64bf5",
+        "region": "bank06_master_strings",
+        "tableIndex": 1431
+      },
+      "origin": "vanilla",
+      "sourceHash": "18daa1193927e4cab03f0c5a404e9f13f18dc42a8ba2470e3408cf9891e296ed",
+      "sourceText": "トリスタン"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1432",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62141",
+        "pointerAddressHex": "0x64bf7",
+        "region": "bank06_master_strings",
+        "tableIndex": 1432
+      },
+      "origin": "vanilla",
+      "sourceHash": "87fa382fef58f53205a2826cf7a4bc4e4b0f756d02c8314c25b9a267955408e1",
+      "sourceText": "じじい"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1433",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62145",
+        "pointerAddressHex": "0x64bf9",
+        "region": "bank06_master_strings",
+        "tableIndex": 1433
+      },
+      "origin": "vanilla",
+      "sourceHash": "d7d4f25cc233b7c6db05f3d76176f3932ca1b4003cb74fbffeb110e290840876",
+      "sourceText": "ばばあ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1434",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62149",
+        "pointerAddressHex": "0x64bfb",
+        "region": "bank06_master_strings",
+        "tableIndex": 1434
+      },
+      "origin": "vanilla",
+      "sourceHash": "9d11bef0fadf5821bbebc15a5174b856501fc8066e9953e9c5743b0f675d1462",
+      "sourceText": "おじさん"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1435",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6214e",
+        "pointerAddressHex": "0x64bfd",
+        "region": "bank06_master_strings",
+        "tableIndex": 1435
+      },
+      "origin": "vanilla",
+      "sourceHash": "ee7dd0c3832818c12f4ca50fe512e40ad0ea4f2cc02a1b76b222e30e71ca6814",
+      "sourceText": "おばさん"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1436",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62153",
+        "pointerAddressHex": "0x64bff",
+        "region": "bank06_master_strings",
+        "tableIndex": 1436
+      },
+      "origin": "vanilla",
+      "sourceHash": "7db201ca583ce62b77eb7d852de6657344f47f25e56c492f25b9d5602a002cfc",
+      "sourceText": "おとこ"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1437",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62157",
+        "pointerAddressHex": "0x64c01",
+        "region": "bank06_master_strings",
+        "tableIndex": 1437
+      },
+      "origin": "vanilla",
+      "sourceHash": "d9ecb86e8d291047cbddafac3778ff0718760f0d429b16372a72bb8aa4c52ef4",
+      "sourceText": "おんな"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1438",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6215b",
+        "pointerAddressHex": "0x64c03",
+        "region": "bank06_master_strings",
+        "tableIndex": 1438
+      },
+      "origin": "vanilla",
+      "sourceHash": "1a39c6ad5ccce14d2ac2683cd4e83049ddd19449535fd609929a48ff59db7305",
+      "sourceText": "なし"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1439",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6215e",
+        "pointerAddressHex": "0x64c05",
+        "region": "bank06_master_strings",
+        "tableIndex": 1439
+      },
+      "origin": "vanilla",
+      "sourceHash": "7310ddabda3d6ecb7d3bb4e55604ad5fe301ef5716051454d90cfa5264aaa762",
+      "sourceText": "ロデリック"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1440",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62164",
+        "pointerAddressHex": "0x64c07",
+        "region": "bank06_master_strings",
+        "tableIndex": 1440
+      },
+      "origin": "vanilla",
+      "sourceHash": "12522d1aa5c29f398cb919b58235e89b812437155d3ad2a649ed530da774e691",
+      "sourceText": "ドルガルア"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1441",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x6216a",
+        "pointerAddressHex": "0x64c09",
+        "region": "bank06_master_strings",
+        "tableIndex": 1441
+      },
+      "origin": "vanilla",
+      "sourceHash": "0e151ccc08d2a79c71af6882a182c64fd4105726346700c19b9f6084a7db7fc4",
+      "sourceText": "プランシー"
+    },
+    {
+      "category": "classes",
+      "id": "classes.bank06.1442",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x62170",
+        "pointerAddressHex": "0x64c0b",
+        "region": "bank06_master_strings",
+        "tableIndex": 1442
+      },
+      "origin": "vanilla",
+      "sourceHash": "bdd2e2ee02067b145149d1ebc01b3b40bd589563c715ad0fd3251e669edcf5ef",
+      "sourceText": "ランスロット"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00cf",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x306240",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 207
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "5482965856def028e6c00caab2d9b43296e10f83cfec6bffbd503953975b8653",
+      "sourceText": "パラディン"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00d0",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x306251",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 208
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "dd937defaf9e8fca513c53c1b111c8ec90c79284c9b794611b95f49abd546416",
+      "sourceText": "ブラックナイト"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00d1",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x306262",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 209
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "a6a84f0b0f6c02e4db5c092bd0b665a6196ecd18e3ab79bd70fe70f69f93529c",
+      "sourceText": "ヘルナイト"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00d2",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x306273",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 210
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "8d036c5c459babc50c16822de00c8bb422c1eaf7fafb6f720ebe8d7a94906a43",
+      "sourceText": "カタフラクト"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00d3",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x306284",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 211
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "2188048f7e167cdabac467ad41ce870f2978665aa071c1a536c7c74fafb26b84",
+      "sourceText": "フェンサー"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00d4",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x306295",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 212
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "0ba17edd857e22afaecc10f524a83b965d2db032921c26a5d57c8cfb521508f5",
+      "sourceText": "サムライマスター"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00d5",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3062a6",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 213
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "5e8a8af81b80e91e78e9d82b7b5be6175a2d6f20849b64714c8603f92dda07b4",
+      "sourceText": "ソリッドブレード"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00d6",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3062b7",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 214
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "7c2bb47da424813490db5a9a00290d6ad3185971bde1277d1d2ca4836b97d6c9",
+      "sourceText": "ニンジャマスター"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00d7",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3062c8",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 215
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "a30b897c5b7f52d6b0d998dc9457ae38f64568c92f696dcea85016132d2274a6",
+      "sourceText": "シャドウ"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00d8",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3062d9",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 216
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "39519ace5e5a92f8c8105e19002a8305805b7059dd6446b466a4b8a114151e34",
+      "sourceText": "ビーストマスター"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00d9",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3062ea",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 217
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "cfecc23f20df9d0342f5789dcce1034bf37d0a37f33e9895983c976cf6e1a183",
+      "sourceText": "ゴエティック"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00da",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3062fb",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 218
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "0c793b601955823f80c29233cdc4686d68ce7aa865f8e080235d689547e29f6b",
+      "sourceText": "ウォーロック"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00db",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x30630c",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 219
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "e128ae5deebbf49fb1ccd3d1ec30cc79c9865f138f3e9b87f431c47c59409212",
+      "sourceText": "カーディナル"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00dc",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x30631d",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 220
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "903108bbcfdff597339541560080a53c9645961b0742dd36e5792864bccac455",
+      "sourceText": "シルフ"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00dd",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x30632e",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 221
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "0ca119b04147f2ef887cd57aedcd53bc5ce55ede3130c03980eeae4067c22c76",
+      "sourceText": "バルタン"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00de",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x30633f",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 222
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "73aecc72958817478b5e0b52f63321281c0a84b366a836b7c011bf18eff33ecd",
+      "sourceText": "レイヴン"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00df",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x306350",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 223
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "780f49e2f59c9ead2061e963667a600f1f3fbf5476394ef848b7b39e06b3095a",
+      "sourceText": "ヴァンパイア"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00e0",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x306361",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 224
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "4b5a1a9da4171deb34b9217541793307395a031d47839241528867aacba405af",
+      "sourceText": "デビル"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00e1",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x306372",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 225
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "850ca631ef55008f88249a8c1a080c843855c768441030a39cc29baef5633e03",
+      "sourceText": "デーモン"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00e2",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x306383",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 226
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "6fc9962381b4d7ea01723b5d22308a35f8b9db1950e737e2a962f79cc1041f74",
+      "sourceText": "リザードキング"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00e3",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x306394",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 227
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "1402d656047d59eabc23b9870dc8fc71adf307cda3fe4d26b6776fbeee02bf5f",
+      "sourceText": "ワイバーン"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00e4",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3063a5",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 228
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "5e4d54a3c8d47751130bd7ab75beacf81334abed1d01d7db107fde48b2cad1fe",
+      "sourceText": "イフリート"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00e5",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3063b6",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 229
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "2a13d115218f6b4437b960ab21efbdece40cd29f0236d09e8a3a41defa3d2406",
+      "sourceText": "ボーンドラゴン"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00e6",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3063c7",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 230
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "a7a39b47941695b243a3169726a70fb67634f161465ea109b28dbf4965a522fb",
+      "sourceText": "ケツアルコアトル"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00e7",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3063d8",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 231
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "4c3401a55385473117c5f853261a236e05022a1d365236a3ae8fcfdf33f07761",
+      "sourceText": "フレアブラス"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00e8",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3063e9",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 232
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "400c967d84bbeeb3253a81d3db2cd89edff519cc30c19f96fa4e9205597823f0",
+      "sourceText": "ザッハーク"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00e9",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3063fa",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 233
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "773ac823017827b59a080e382364a27d6fec20218a6264840d092f9969f5b52e",
+      "sourceText": "リヴァイアサン"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00ea",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x30640b",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 234
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "314e615e4ca5599e7c0201dd5813794bb05cb3b76ff6bf67ec4d4b01409f8936",
+      "sourceText": "ギガンテス"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00eb",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x30641c",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 235
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "18cb79badf425857f645a0e238eb310fef34129ea697f5718a5b4711eb91e269",
+      "sourceText": "タイタン"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00ec",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x30642d",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 236
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "04034f5f8991cbcb3494523119487bca0ab7493bc8aea94be3dba16b483785aa",
+      "sourceText": "スフィンクス"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00ed",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x30643e",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 237
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "2399557d2c469cf2a23902665f87ac32a5250bfc03e236485a28118b7fa1f0ff",
+      "sourceText": "バルダーゴーレム"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00f1",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x306482",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 241
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "5dd82ac2aa25db06583e84bbbab6919a8a0dfa39eded0f106e35a6a83e3ff99d",
+      "sourceText": "ホーリーナイト"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00f2",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x306493",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 242
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "d9e3afc76b8372fc8a3fc40188db67d149ab937217c4f898114f38e57812219f",
+      "sourceText": "フレイア"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00f3",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3064a4",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 243
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "b0b28fecd71f3248282fd4742c79306fce849508ec404129bcd0c6bbef3149f2",
+      "sourceText": "バトルクイーン"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00f4",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3064b5",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 244
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "4a36f2256a2380bf64798a710e812e721bf61f6e2370558762d982a78f723b09",
+      "sourceText": "ルーンナイト"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00f5",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3064c6",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 245
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "1d27fdc2d2e4a45359661953a98a43f87e70e3a4d321be5eb4727f73139ef7e3",
+      "sourceText": "ディアナ"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00f6",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3064d7",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 246
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "b807cd3629bce3a9f685d1604adacf0c64bc6d628d2cb75ad991043ae7c2f034",
+      "sourceText": "スナイパー"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00f7",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3064e8",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 247
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "06a068dd3391afef4d09b61ad747084b04b3d927039002ec3535dbc80d4d4016",
+      "sourceText": "ドラゴンマスター"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00f8",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3064f9",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 248
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "26e2778ea027af3393f0271559d2d72532008c095f69bb499a5b9760c6946767",
+      "sourceText": "シャーマン"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00f9",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x30650a",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 249
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "23cd7045f6d10793ca257d57073c7e60c47def7d2622fb2c67d7f313f52c84dc",
+      "sourceText": "ネクロマンサー"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00fa",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x30651b",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 250
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "ce77219e9db58d46433b5d1fc8078756a21e192b756de05ba66e027c761cdcb5",
+      "sourceText": "ホーリー"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00fb",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x30652c",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 251
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "8dfa96c5b99928a8b7a84e727a1361494583ce42dd302984feed0a0ba0595e5c",
+      "sourceText": "ハガル"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00fc",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x30653d",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 252
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "1e1e4d20fe16b12c778fb4b9deff48b7996973dddf78a4ac3269d99fb5fd2504",
+      "sourceText": "エニグマハンター"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00fd",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x30654e",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 253
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "37b2b70b93bb156590a970888c391be309dc057884ecd5423bf5777f62af5c69",
+      "sourceText": "ビショップ"
+    },
+    {
+      "category": "classes",
+      "constraints": {
+        "maxBytes": 16
+      },
+      "id": "classes.cv2.00fe",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x30655f",
+        "region": "cv2_extended_class_names",
+        "tableIndex": 254
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "91762c661a985ae0494d7c8a886f670dd6a207b6236a49204e107e7e5aa81165",
+      "sourceText": "プリンセス"
+    }
+  ],
+  "extractedAt": "2026-12-22T12:36:15.560Z",
+  "schemaVersion": 1
+}

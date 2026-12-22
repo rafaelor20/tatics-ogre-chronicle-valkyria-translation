@@ -1,0 +1,4597 @@
+{
+  "category": "menus",
+  "entries": [
+    {
+      "entryId": "menus.a3.0000",
+      "locale": "en",
+      "sourceHashAtTranslation": "28a10e1094b5e7db9b08cdcd5bebb0ab504218ffd5d4bc1682419d98340ee0b4",
+      "status": "translated",
+      "translatedText": "[10] Yes\n[11] No[12][15]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0001",
+      "locale": "en",
+      "sourceHashAtTranslation": "eb1c4491f88ec348bfefa9fd0fe72430bb099d1b96635d62d8470d45d4203bbf",
+      "status": "translated",
+      "translatedText": "01[13][15]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0002",
+      "locale": "en",
+      "sourceHashAtTranslation": "ca72adda811e7c3f0dd4a186d5784f2cab6d3692ac6b24e17786b95b7bbd08aa",
+      "status": "translated",
+      "translatedText": "  Blue Team\n     1P   2P   COM\n  Red Team\n     1P   2P   COM",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0003",
+      "locale": "en",
+      "sourceHashAtTranslation": "392793b5e9159ce32d10f0cdbaf1548e8421af67465a9b4125b6518c11d60370",
+      "status": "translated",
+      "translatedText": "[10] Attack\n[11] Cancel[12][15]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0004",
+      "locale": "en",
+      "sourceHashAtTranslation": "fe887b8527d774405b7e005a1d6a0a94578f0a2834aac1222fa08b92376ef8cf",
+      "status": "translated",
+      "translatedText": "[10] Cast\n[11] Cancel[12][15]",
+      "updatedAt": "2026-12-22T11:32:10.933813Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0005",
+      "locale": "en",
+      "sourceHashAtTranslation": "4c7883fd36683e8354207ab72e35f96812368fe3277e3ed177d71a6841c6261c",
+      "status": "translated",
+      "translatedText": "[10] Execute\n[11] Cancel[12][15]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0006",
+      "locale": "en",
+      "sourceHashAtTranslation": "e8e7f4328dcdef1e2b72bf5d7d538af7efaf5abe09fa89a5113c7c2660414e41",
+      "status": "translated",
+      "translatedText": "[10] Use\n[11] Cancel[12][15]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0007",
+      "locale": "en",
+      "sourceHashAtTranslation": "f6ac6822ece6b374452f98d6f213c0a282ead0b1a8cc9d21d8e964b9cc582e90",
+      "status": "translated",
+      "translatedText": "[10] Persuade\n[11] Cancel[12][15]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0008",
+      "locale": "en",
+      "sourceHashAtTranslation": "4247b4f64341da941f3667bea0548b55357485bcd7afc5ad5215036d938f11ef",
+      "status": "translated",
+      "translatedText": "Strk…[1A:02][13][15]",
+      "updatedAt": "2026-12-22T11:32:10.933813Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0009",
+      "locale": "en",
+      "sourceHashAtTranslation": "9ce5f22747d3b21d4237193a1ecceb605821c318c20b63f4b549c63c61549454",
+      "status": "translated",
+      "translatedText": "[1A:02][13][15]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0010",
+      "locale": "en",
+      "sourceHashAtTranslation": "9751bf9ef70b0aa2bcd8ef71d5a8bffb602fa653633008ffe1f773afa312ff69",
+      "status": "translated",
+      "translatedText": "[1D:10]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0011",
+      "locale": "en",
+      "sourceHashAtTranslation": "c01904f83037158e6f78a7e5857c4135dcae0e89f753e6b3716a78fd39db0de0",
+      "status": "translated",
+      "translatedText": ":[1A:10]:[1A:10]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0012",
+      "locale": "en",
+      "sourceHashAtTranslation": "c9c16c52ee0d29bad4420a8dbcc21b6775d13b9c7f99cd4629f84129155d888b",
+      "status": "translated",
+      "translatedText": "Fallen [1D:10]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0022",
+      "locale": "en",
+      "sourceHashAtTranslation": "6cea8e02f6299c8a363d2fbeb9357feb61b4807166511b69d1515835c9cbabfc",
+      "status": "translated",
+      "translatedText": "[10] Back\n[11] Study[12][15]",
+      "updatedAt": "2026-12-22T11:32:10.933813Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0023",
+      "locale": "en",
+      "sourceHashAtTranslation": "6637168724d8c3d5ed32cca1d5c4095679a03c892c3367da47d74221cda4d9cd",
+      "status": "translated",
+      "translatedText": "[1A:02][13][15]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0024",
+      "locale": "en",
+      "sourceHashAtTranslation": "7f772a001b1f8622d7776df52b3ab3d97d2d4ea0e7b6b93a5907e99060bb3438",
+      "status": "translated",
+      "translatedText": " [1A:02][13][15]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0028",
+      "locale": "en",
+      "sourceHashAtTranslation": "a12cfc0275cf93a1cd247de053c2577e5fc7b1c331e91a7d6d9a31c7e58d6fea",
+      "status": "translated",
+      "translatedText": "[18:09]\nLv.[1A:02] [18:0A]\n[18:08]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0029",
+      "locale": "en",
+      "sourceHashAtTranslation": "35f60f858f5d7ba1e5e79741d4c5ca307defc5186519540891de509f86d4d7b8",
+      "status": "translated",
+      "translatedText": "No data.",
+      "updatedAt": "2026-12-22T11:32:10.933813Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0030",
+      "locale": "en",
+      "sourceHashAtTranslation": "197fb142e69e7ca902d66723b9c8641852e2b28960aef9dcfe75f5bb7016f39e",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0031",
+      "locale": "en",
+      "sourceHashAtTranslation": "7e7a763669f34377a8641014716b95322e1702d1dce847235deeb6bc4feea433",
+      "status": "translated",
+      "translatedText": "[18:08][18:08]Lv.[1D:10]\n[18:08][18:08][18:08], Day [1D:10]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0032",
+      "locale": "en",
+      "sourceHashAtTranslation": "d7976d009861adf9672ba40dc30cb3d16409822e468a45030cfee3e2b1b6eb87",
+      "status": "translated",
+      "translatedText": "Current: [18:08]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0040",
+      "locale": "en",
+      "sourceHashAtTranslation": "6f9edacb92dc9ceb86eaa2bcb600643361a9e13effc8f701a58d834e473da1fa",
+      "status": "translated",
+      "translatedText": "[10] Support\n[11] Cancel[12][15]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0041",
+      "locale": "en",
+      "sourceHashAtTranslation": "5a47eb23e8f0a66436edaa2285502b5d432a6cc9f23aeb2efb7f40f004aba7f6",
+      "status": "translated",
+      "translatedText": "[10] Dismiss\n[11] Cancel[12][15]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0042",
+      "locale": "en",
+      "sourceHashAtTranslation": "d7ae0df0d2c526110d43a275cc1494f1228ab612c3f508ed4fe99143908ff0bf",
+      "status": "translated",
+      "translatedText": "[10] Sell\n[11] Cancel[12][15]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0043",
+      "locale": "en",
+      "sourceHashAtTranslation": "4ce5364bb7793a654f4fa6f79778de031677c3208eecc35f00de1aa365f39525",
+      "status": "translated",
+      "translatedText": "[10] Recruit\n[11] Cancel[12][15]",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0044",
+      "locale": "en",
+      "sourceHashAtTranslation": "90744f4b32e74f2dfb93f403974e372cce234556e0ef821b1141777bc077eb3f",
+      "status": "translated",
+      "translatedText": "[10] Tutorial\n[10] New Game[12][15]",
+      "updatedAt": "2026-12-22T11:32:10.933813Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0045",
+      "locale": "en",
+      "sourceHashAtTranslation": "bc6e86a4009692c1a56cbebbc6d1f20670b9ffb8894e8ea891698903b78e3792",
+      "status": "translated",
+      "translatedText": "Current:    ",
+      "updatedAt": "2026-12-22T11:32:10.933813Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.a3.0172",
+      "locale": "en",
+      "sourceHashAtTranslation": "932828ba76d24317e68a4d931130d46149aa45ca03cde05c935b235d272a2d2f",
+      "status": "translated",
+      "translatedText": "Music Mode\nA: PLAY   B: STOP",
+      "updatedAt": "2026-12-22T01:52:25.588223Z",
+      "updatedBy": "translator"
+    },
+    {
+      "entryId": "menus.bank06.1613",
+      "locale": "en",
+      "sourceHashAtTranslation": "3965626a52836e2fc9b4dc4c10860ce38896c7ee6bee2041b150dffad31c641a",
+      "status": "translated",
+      "translatedText": "Slow",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1614",
+      "locale": "en",
+      "sourceHashAtTranslation": "d0166484ba890de5dd1caf3dbff5551d725af4a7e977594c91b01ab86bf0c51e",
+      "status": "translated",
+      "translatedText": "Swift",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1615",
+      "locale": "en",
+      "sourceHashAtTranslation": "f1974565bb568f115f4acb8c9a304650ccb93ad18b10cc37f2116d4e5af6375d",
+      "status": "translated",
+      "translatedText": "Fly",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1616",
+      "locale": "en",
+      "sourceHashAtTranslation": "32a1924756aea82349e8dcf29415e6c3b721d1297bcd2e50a0b81be8dcdb4a8a",
+      "status": "translated",
+      "translatedText": "Warp",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1617",
+      "locale": "en",
+      "sourceHashAtTranslation": "a855d1e1470b1fb45a886a521fc5e59507324d92bce164cd9561282a89c4538e",
+      "status": "translated",
+      "translatedText": "Slow+Wade",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1618",
+      "locale": "en",
+      "sourceHashAtTranslation": "52613cb8d87564f59b6787a7b95423d57623be25a948859aba53c0d2b8d81100",
+      "status": "translated",
+      "translatedText": "Swift+Wade",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1619",
+      "locale": "en",
+      "sourceHashAtTranslation": "6ba437aed5637543942d137c0af93fec12e24c94daa3e30c10a8efb8674b0200",
+      "status": "translated",
+      "translatedText": "Fly+Wade",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1620",
+      "locale": "en",
+      "sourceHashAtTranslation": "77c2e1fef0251babe1b7e07f20a45171c54929b930e970068f23b57b048fd920",
+      "status": "translated",
+      "translatedText": "Warp+Wade",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1621",
+      "locale": "en",
+      "sourceHashAtTranslation": "fa131f1aec46b5e62d16f86802c9fa96e5802927f48d45bf844b9471e420b5b2",
+      "status": "translated",
+      "translatedText": "Slow+Swim",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1622",
+      "locale": "en",
+      "sourceHashAtTranslation": "d356fcd983afa0b53b33acf8f66badf7ef0652c7ec50f4bea009f13b63588fc4",
+      "status": "translated",
+      "translatedText": "Swift+Swim",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1623",
+      "locale": "en",
+      "sourceHashAtTranslation": "ca74fbe2d32daf79da32e30a29536a3c1f3f1b18ef2b6ccbd9005e615095299d",
+      "status": "translated",
+      "translatedText": "Fly+Swim",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1624",
+      "locale": "en",
+      "sourceHashAtTranslation": "3ce1f5c1956f188feaa1826aa9f5c9fa18c7053aefed1342e5a7afc1f8b3adb1",
+      "status": "translated",
+      "translatedText": "Warp+Swim",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1625",
+      "locale": "en",
+      "sourceHashAtTranslation": "d76869c4af2b3fbaaae49f437479feea2cad348cc182fe527880a8aabce3d21f",
+      "status": "translated",
+      "translatedText": "Float",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1626",
+      "locale": "en",
+      "sourceHashAtTranslation": "1109e6b3f3d39d83e2b9cc2861b74753c7f6fac6d4fc1cc937e8c63da22050ad",
+      "status": "translated",
+      "translatedText": "Float",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1627",
+      "locale": "en",
+      "sourceHashAtTranslation": "81c62681b20ccfa2a35ae43000954a32811a3f675c8ef307d9a26850cbac239a",
+      "status": "translated",
+      "translatedText": "Fly+Float",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1628",
+      "locale": "en",
+      "sourceHashAtTranslation": "ffad4b2da2616ec7368b4402afa97e34b994073aa93f2c5e7c422f13998c49ee",
+      "status": "translated",
+      "translatedText": "Warp+Float",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1629",
+      "locale": "en",
+      "sourceHashAtTranslation": "97ba246d2c0959e4e3d332819c890efb77b89f637782eb97c39b77bd05b89d5d",
+      "status": "translated",
+      "translatedText": "Slow+Lava",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1630",
+      "locale": "en",
+      "sourceHashAtTranslation": "14bb9eb5752e484d07fba38ff76341b1b88c3c8d9961966857c9f220487dc7df",
+      "status": "translated",
+      "translatedText": "Swift+Lava",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1631",
+      "locale": "en",
+      "sourceHashAtTranslation": "a80558ebe66a265346695e84dabd17832fbec6b29d400b6531b24501300eac04",
+      "status": "translated",
+      "translatedText": "Fly+Lava",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1632",
+      "locale": "en",
+      "sourceHashAtTranslation": "cd9959a04c46f502e52ee039df95416256004efa14804a4ea9bb7ea3759bce6c",
+      "status": "translated",
+      "translatedText": "Warp+Lava",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1633",
+      "locale": "en",
+      "sourceHashAtTranslation": "cad87e8187ddb65e566dfd62181d859e288f109364583b855f874a9922fc826f",
+      "status": "translated",
+      "translatedText": "Swift+Wade",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1634",
+      "locale": "en",
+      "sourceHashAtTranslation": "ecfcf57b8d5db3d0ced3baf44a872166540d26a8c104e3efef87db4871e8cf1e",
+      "status": "translated",
+      "translatedText": "(Obstacle)",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1635",
+      "locale": "en",
+      "sourceHashAtTranslation": "029c2426dd0ed43d8158a2461f9451916c28048d8540b9a7fb15356154ca901a",
+      "status": "translated",
+      "translatedText": "Dirt",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1636",
+      "locale": "en",
+      "sourceHashAtTranslation": "35bf2fcddbebf25d2960cccc1cfecf0ee4c26222af49408dd02eee5712d0b7f9",
+      "status": "translated",
+      "translatedText": "Sand",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1637",
+      "locale": "en",
+      "sourceHashAtTranslation": "dad45dcc393f2ddc6852a0e65710ea4bcfe07e70c12526d54e6ea599af2db539",
+      "status": "translated",
+      "translatedText": "Volcanic Ash",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1638",
+      "locale": "en",
+      "sourceHashAtTranslation": "e0917d8a4d940d35672516e36ba1f5e5c4dbb68978d36f82928ed0692981e474",
+      "status": "translated",
+      "translatedText": "Grass",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1639",
+      "locale": "en",
+      "sourceHashAtTranslation": "5e98ab90a2a0db2d19297c384bcc928845063068847aeba9ffe66103d5131229",
+      "status": "translated",
+      "translatedText": "Brush",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1640",
+      "locale": "en",
+      "sourceHashAtTranslation": "a665a150c1cea2947a8f92a1ee815afae251f8af40c76da4fe86992999189f47",
+      "status": "translated",
+      "translatedText": "Snowfield",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1641",
+      "locale": "en",
+      "sourceHashAtTranslation": "b31b0e987f0bc35f7cfda2503c184c6c8e67e3472e19fe4a0b5184d42d19a6c6",
+      "status": "translated",
+      "translatedText": "Rocky Ground",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1642",
+      "locale": "en",
+      "sourceHashAtTranslation": "c34aeeddc26f218c9349c7e49c09feebec0a56ccf3e6ee837f28f4d0c87cd569",
+      "status": "translated",
+      "translatedText": "Gravel",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1643",
+      "locale": "en",
+      "sourceHashAtTranslation": "e6ed0f011cfeda32d99561b5604050623670310051e319e512c95419986e0f38",
+      "status": "translated",
+      "translatedText": "Wasteland",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1644",
+      "locale": "en",
+      "sourceHashAtTranslation": "a6701e33be52961dc3102040e68d1c99715faf46e27255fa440fe5e610c69f9f",
+      "status": "translated",
+      "translatedText": "Marsh",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1645",
+      "locale": "en",
+      "sourceHashAtTranslation": "e1d81872b4dfc149d492fa9f0ec22bdfcccd971c04cb0c7fd6e3d483418c5f9a",
+      "status": "translated",
+      "translatedText": "Poison Mold",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1646",
+      "locale": "en",
+      "sourceHashAtTranslation": "14be78290e5950cbf0543ab7c8d06345017dd972fb72e0bdb39a8384ce3365d7",
+      "status": "translated",
+      "translatedText": "Lava Rock",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1647",
+      "locale": "en",
+      "sourceHashAtTranslation": "83a6ae3fcd1bccff859db287558a734bbf9c136ba24493b9b139839007826218",
+      "status": "translated",
+      "translatedText": "Tar",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1648",
+      "locale": "en",
+      "sourceHashAtTranslation": "f1658663be5978c1eeee16e154b7331d0553657cf67bc10b178bc729d7d9a2a9",
+      "status": "translated",
+      "translatedText": "Icefield",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1649",
+      "locale": "en",
+      "sourceHashAtTranslation": "fd8d8029a45c41d9c22e81b97a5d38be26007190d41d901e5ac41595e18840ae",
+      "status": "translated",
+      "translatedText": "Waterway",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1650",
+      "locale": "en",
+      "sourceHashAtTranslation": "39017ee3183c5361cec4100c4edc0919ce0e376c589fbdb355ec874c83518a1c",
+      "status": "translated",
+      "translatedText": "River",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1651",
+      "locale": "en",
+      "sourceHashAtTranslation": "7075c82956ae90654a8a5ea54720e3e12c506eee3bd4d2937cb0e12ee3f6a06d",
+      "status": "translated",
+      "translatedText": "Lake",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1652",
+      "locale": "en",
+      "sourceHashAtTranslation": "ab26179a0283782115664a64bc0500a26a7a9839ce4306be33a5e2cbd9fe3fcc",
+      "status": "translated",
+      "translatedText": "Sea",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1653",
+      "locale": "en",
+      "sourceHashAtTranslation": "fde29bfc97403337eeb7d11767ff59e81b53cbb3d1a806a9017f9e1557459987",
+      "status": "translated",
+      "translatedText": "Lava",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1654",
+      "locale": "en",
+      "sourceHashAtTranslation": "a9a26f4ea044b6fa448ad375f3f673f0f20e41a56bf91833e73dd61a749e8320",
+      "status": "translated",
+      "translatedText": "Road",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1655",
+      "locale": "en",
+      "sourceHashAtTranslation": "e5ca04c76b1fba967c1b2cd2ebe71236147fe6ef62082c197b25b5be5cd7c380",
+      "status": "translated",
+      "translatedText": "Stone Floor",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1656",
+      "locale": "en",
+      "sourceHashAtTranslation": "2a490a6aeefa31d28a831d4d669428aaac954f600371d873a3b595f86a8ce28c",
+      "status": "translated",
+      "translatedText": "Roof",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1657",
+      "locale": "en",
+      "sourceHashAtTranslation": "d1c10c0fa8a7b0ee99ee861b36c7058a11468cc9ac0aa390eaeb411d7b493cc4",
+      "status": "translated",
+      "translatedText": "Stone Wall",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1658",
+      "locale": "en",
+      "sourceHashAtTranslation": "23dbf9307c253573e8d0eda4ed324512053e0f9cd9d8ad6b466db3ea77273936",
+      "status": "translated",
+      "translatedText": "Sky",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1659",
+      "locale": "en",
+      "sourceHashAtTranslation": "b758ddcc79ff79cd25eecaef7ceb9dad144ad483d32f3d487dab763fce2f7e95",
+      "status": "translated",
+      "translatedText": "Pit",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1660",
+      "locale": "en",
+      "sourceHashAtTranslation": "3c1b111b3cf987aab5e91a9cfe33913209b0ee5fbff848942890360cb3783df6",
+      "status": "translated",
+      "translatedText": "Inner Wall",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1661",
+      "locale": "en",
+      "sourceHashAtTranslation": "0ddef0fb30e79106ae3c5f9bb91db2d4f5f8c4b71f6146c6d6f8b9328322e2b3",
+      "status": "translated",
+      "translatedText": "Outer Castle",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1662",
+      "locale": "en",
+      "sourceHashAtTranslation": "6bc48a836407510a19fdee57480d43dbfee84df8a7637aa9a2263c5ff06df142",
+      "status": "translated",
+      "translatedText": "Wood Floor",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1663",
+      "locale": "en",
+      "sourceHashAtTranslation": "d9333bc4f143b032b94b63d854f7bbfc7f866cf67cdcdf7bd91ba1a563ca6ea6",
+      "status": "translated",
+      "translatedText": "Magic Circle",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1664",
+      "locale": "en",
+      "sourceHashAtTranslation": "6f9fe7d76f76d76abb7125a1dcb55536ae5fcdef9a3939d0f40982563efcbbd1",
+      "status": "translated",
+      "translatedText": "Birne Tree",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1665",
+      "locale": "en",
+      "sourceHashAtTranslation": "562c8599bf171aa8a530610c4c4e8e39689b2739ecb9b4bc16290f8d489addad",
+      "status": "translated",
+      "translatedText": "Cypress",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1666",
+      "locale": "en",
+      "sourceHashAtTranslation": "7690ac4b765110c14c432209a49c98d6fe4ffe537a9496367eacc8680f2cd7de",
+      "status": "translated",
+      "translatedText": "Beech Tree",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1667",
+      "locale": "en",
+      "sourceHashAtTranslation": "92d2f905dd52e8570663734c8095d42fb5895c846582ed15be400f820555f1c4",
+      "status": "translated",
+      "translatedText": "Ash Tree",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1668",
+      "locale": "en",
+      "sourceHashAtTranslation": "0653530a996b50dfea41ced5cb1abb13ab57d2f67b294f920938798dcfb78c6f",
+      "status": "translated",
+      "translatedText": "Coconut Palm",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1669",
+      "locale": "en",
+      "sourceHashAtTranslation": "26b16d087d959f5daa97a50355d0aafdce8678b700aeebf4d27ec151aace1afe",
+      "status": "translated",
+      "translatedText": "Anana Tree",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1670",
+      "locale": "en",
+      "sourceHashAtTranslation": "04bdd95d37b4aed413879bfafac70e46f92662e679b009e03c32ddf9a8fd92fe",
+      "status": "translated",
+      "translatedText": "Chestnut Tree",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1671",
+      "locale": "en",
+      "sourceHashAtTranslation": "d2137b48c7009061fb8f1e936abaf52dd490ebd33b2114b76cca11f36f7c5635",
+      "status": "translated",
+      "translatedText": "Baobab Tree",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1672",
+      "locale": "en",
+      "sourceHashAtTranslation": "e54f456c30f7c86994e1126d3fa067a2f107de10335a2ca0b63108a9e11e7d50",
+      "status": "translated",
+      "translatedText": "Daara Grass",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1673",
+      "locale": "en",
+      "sourceHashAtTranslation": "1c6fd6699242aca4342570ce2aa7d0f37c5b515bd63488146691b4ef07849ea3",
+      "status": "translated",
+      "translatedText": "Udiga Grass",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1674",
+      "locale": "en",
+      "sourceHashAtTranslation": "1687794aa1b6d61cf47506fe5ce0435f6040e4b68d23c1a1528896bb9b9192cd",
+      "status": "translated",
+      "translatedText": "Blighted Grass",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1675",
+      "locale": "en",
+      "sourceHashAtTranslation": "37095f3c42165dfef87d42727957254c3125648a822260183797cb796d1ae4db",
+      "status": "translated",
+      "translatedText": "Mire Grass",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1676",
+      "locale": "en",
+      "sourceHashAtTranslation": "58e5beaa7d4c1130a42d3e59df47bf97a5f86e03b351ef3078a47dc679d3fc02",
+      "status": "translated",
+      "translatedText": "Briar Grass",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1677",
+      "locale": "en",
+      "sourceHashAtTranslation": "4bf57b480765b5b14f0aa52ff23476b488a92bc678425c510feedcfe0ecec65b",
+      "status": "translated",
+      "translatedText": "Wine Barrel",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1678",
+      "locale": "en",
+      "sourceHashAtTranslation": "7fd8f26691a9edf65d8b4d600dfd051540cb158d5621b6b68f328162ef42b8bf",
+      "status": "translated",
+      "translatedText": "Water Barrel",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1679",
+      "locale": "en",
+      "sourceHashAtTranslation": "2bb39d42428d703b3f321b6bcda55e01caddef65d56656b7544be901e665e0bd",
+      "status": "translated",
+      "translatedText": "Liquor Barrel",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1680",
+      "locale": "en",
+      "sourceHashAtTranslation": "d0d57c5092f256211839121b52d684ae1c1ad5e05bd41ced9c563173cc5b4f88",
+      "status": "translated",
+      "translatedText": "Cargo Crate",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1681",
+      "locale": "en",
+      "sourceHashAtTranslation": "8a0b4fc8c042ee757b2b792f4761fdd3b78c0f77a3af07805335c64feec5e706",
+      "status": "translated",
+      "translatedText": "Shipping Crate",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1682",
+      "locale": "en",
+      "sourceHashAtTranslation": "c11bdded34c8fb835412f3318bd2120b9400a74d89e17706071465fa465447c2",
+      "status": "translated",
+      "translatedText": "Storage Box",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1683",
+      "locale": "en",
+      "sourceHashAtTranslation": "fb4b099bf0f85deb6cb35d0c04a3ee8608c1ba71f6fb758f8712dcb524aad747",
+      "status": "translated",
+      "translatedText": "Clothing Chest",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1684",
+      "locale": "en",
+      "sourceHashAtTranslation": "f20b5cf38e8381c8c02db57342542afa741ceaf5334854c5fc8441327414882b",
+      "status": "translated",
+      "translatedText": "Supply Crate",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1685",
+      "locale": "en",
+      "sourceHashAtTranslation": "8aee4638aaa0f45d378fd8c7e528c6065d00c11ba8b80ee0a5985599c3a35196",
+      "status": "translated",
+      "translatedText": "Locked Crate",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1686",
+      "locale": "en",
+      "sourceHashAtTranslation": "22dcee43ec38e6c5ead7a2f586319952034078f5aa3a8005e65de8a624635135",
+      "status": "translated",
+      "translatedText": "Limestone",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1687",
+      "locale": "en",
+      "sourceHashAtTranslation": "fba8a023b2eaec2048854823d9efddd075710994dd3177247ba23b100f073a8f",
+      "status": "translated",
+      "translatedText": "Sandstone",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1688",
+      "locale": "en",
+      "sourceHashAtTranslation": "e042150d9cde9394fc45f518b3ef4f5f328cf793b02334cffd8ac6711678fc61",
+      "status": "translated",
+      "translatedText": "Augite",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1689",
+      "locale": "en",
+      "sourceHashAtTranslation": "ac3dcf272d01982bd6d9659edbaa709d4314c2ba9307e88c11e5161fa67dd0ff",
+      "status": "translated",
+      "translatedText": "Granite",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1690",
+      "locale": "en",
+      "sourceHashAtTranslation": "762d2f4da8dd102a3ab83158ed70d0ca72ded7f52122185781cceef8802fa552",
+      "status": "translated",
+      "translatedText": "Basalt",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1691",
+      "locale": "en",
+      "sourceHashAtTranslation": "24bdc295ff77d74a4bd3a5047b4e97e5c4f8de466f532a13fc6f7f5b428dff24",
+      "status": "translated",
+      "translatedText": "Jine Tree",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1692",
+      "locale": "en",
+      "sourceHashAtTranslation": "a1fd01f886f668c22f7c1a69a627158b6e10f180e7f9bcbdffc088296bcce76f",
+      "status": "translated",
+      "translatedText": "Yew Tree",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1693",
+      "locale": "en",
+      "sourceHashAtTranslation": "f8744bd2862919d2be853eaa7fd860103b1b9558f2bfff396db109a5b173b5d1",
+      "status": "translated",
+      "translatedText": "Serpentine",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1694",
+      "locale": "en",
+      "sourceHashAtTranslation": "37b554872e012e04bba0b49c398d5f56adb87226a9328b3cec777d6f384abf4c",
+      "status": "translated",
+      "translatedText": "Conglomerate",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1695",
+      "locale": "en",
+      "sourceHashAtTranslation": "7ff50bde5c536874a7ab8ce87485ca2e961bb1b52e23c4fb57166ed6cd46fb09",
+      "status": "translated",
+      "translatedText": "Lux Grass",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1696",
+      "locale": "en",
+      "sourceHashAtTranslation": "7c47f3c5419a9ad459d7e9c6e06a44dd6cc71a17e22feea5d8963867a8b8b609",
+      "status": "translated",
+      "translatedText": "Doran Grass",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1697",
+      "locale": "en",
+      "sourceHashAtTranslation": "2d040885e5337f739708d4637c9e84e2a290f67facec103dd4143755fac6c751",
+      "status": "translated",
+      "translatedText": "Watch Lamp",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1698",
+      "locale": "en",
+      "sourceHashAtTranslation": "3b243999f0e8cca652d0a117abb274f33a9bff57e901e966f4b1f97a52cbae7a",
+      "status": "translated",
+      "translatedText": "Indoor Lamp",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1699",
+      "locale": "en",
+      "sourceHashAtTranslation": "0e414cb09a29638b2f340676c6fdd66abf65f9f46d69c6ec475ca6ff5fdc651e",
+      "status": "translated",
+      "translatedText": "Watch Lamp",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1700",
+      "locale": "en",
+      "sourceHashAtTranslation": "f3ef787f4dd8924eae553ce19c6ee8a48a0fca24f4dd6708a9b942d2a4c4a749",
+      "status": "translated",
+      "translatedText": "Indoor Lamp",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1701",
+      "locale": "en",
+      "sourceHashAtTranslation": "60ea8d95c9f6c7f47661c3e3c421ea4f117628c80cd55e5f9f297014c84aaf2a",
+      "status": "translated",
+      "translatedText": "Iron Armor",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1702",
+      "locale": "en",
+      "sourceHashAtTranslation": "1e04ac10c290ab9e4cf060aa03d15b84e5c55b6b1a77de905e1dbfb91b70d8cb",
+      "status": "translated",
+      "translatedText": "Bronze Armor",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1703",
+      "locale": "en",
+      "sourceHashAtTranslation": "21e2ace3ec6ddbfb23475d2aa1b8047a234479c7dcf0f581c3619985db090762",
+      "status": "translated",
+      "translatedText": "Light Armor",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1704",
+      "locale": "en",
+      "sourceHashAtTranslation": "f6adff3b7784a54391415b68a3d029d6c417f64e8c764e6b6495537a9f42c0c9",
+      "status": "translated",
+      "translatedText": "Heavy Armor",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1705",
+      "locale": "en",
+      "sourceHashAtTranslation": "e45d0e2fa26ab924185778c0e07e5447dca1b157ae9df9eef563d3b993c200f1",
+      "status": "translated",
+      "translatedText": "Silver Armor",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1706",
+      "locale": "en",
+      "sourceHashAtTranslation": "2bc889f40966b2b9755c2b00c62502f0aa3254a65ab19118d0eb697d0c2ee186",
+      "status": "translated",
+      "translatedText": "Goddess Statue",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1707",
+      "locale": "en",
+      "sourceHashAtTranslation": "c4a5cd2901f5d5e8f4b8e5e8a33b4aa5c8fc699f22f61eb92db1a7f3dda3a060",
+      "status": "translated",
+      "translatedText": "Rotten Tree",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1708",
+      "locale": "en",
+      "sourceHashAtTranslation": "ac0b1a117c67191e52e6b31606e73d0c611c6c1e4677b1718ad6addbf3383c9f",
+      "status": "translated",
+      "translatedText": "Dead Tree",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1709",
+      "locale": "en",
+      "sourceHashAtTranslation": "e4dcb50b29e2cdaaaeeab66f15f67fbc347489811d187babb7242e71dbd3fea1",
+      "status": "translated",
+      "translatedText": "Burnt Tree",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1710",
+      "locale": "en",
+      "sourceHashAtTranslation": "cd3452f515a213986e27d9580d67b883915a1182e3c238788b006e03f411b24f",
+      "status": "translated",
+      "translatedText": "Smoke Plume",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1711",
+      "locale": "en",
+      "sourceHashAtTranslation": "65833a204243bc9b920a088d8146ac5dbf0721a91fc617149c0344e600eff1a1",
+      "status": "translated",
+      "translatedText": "Citrine",
+      "updatedAt": "2026-12-22T00:12:51.978Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.1712",
+      "locale": "en",
+      "sourceHashAtTranslation": "394f31c4b207b590217d6053f4429cf78dec564b7499e74d4efea959695aeae5",
+      "status": "translated",
+      "translatedText": "Red Crystal",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1713",
+      "locale": "en",
+      "sourceHashAtTranslation": "b67292a3da38e93b0451238ccf687e169d82069fd39f6cc3a7ffa0fa3a875793",
+      "status": "translated",
+      "translatedText": "Green Crystal",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1714",
+      "locale": "en",
+      "sourceHashAtTranslation": "50726e3791144232efd3ed19a9698c2124c89f91b7300d0ea9b38404624fa439",
+      "status": "translated",
+      "translatedText": "Blue Crystal",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1715",
+      "locale": "en",
+      "sourceHashAtTranslation": "f403a26be7a02a6d661c2e0f0af8806fb3bb780598fa3a9bf3539ced0d114a3d",
+      "status": "translated",
+      "translatedText": "White Crystal",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1716",
+      "locale": "en",
+      "sourceHashAtTranslation": "7b1821916502d558dd3466794d83fb563306e3436913dd9d1d0e75669b4e6aae",
+      "status": "translated",
+      "translatedText": "Knight Statue",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1717",
+      "locale": "en",
+      "sourceHashAtTranslation": "3c91e687c4051f4b497d5b156e3a6b9fcc50c23f7eb00b43ee2be0ad717dbdee",
+      "status": "translated",
+      "translatedText": "Warrior Statue",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1718",
+      "locale": "en",
+      "sourceHashAtTranslation": "4dc7942f8e87bdb8ecead588c48f80ae3f7cf5a758ce0f5e843514f95077dc3f",
+      "status": "translated",
+      "translatedText": "Cleric Statue",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1719",
+      "locale": "en",
+      "sourceHashAtTranslation": "1c8e0648e6c5a4a8b7f98105bd24adc347fef23d80be328ce0b5849291fdaa9e",
+      "status": "translated",
+      "translatedText": "Berserker Statue",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1720",
+      "locale": "en",
+      "sourceHashAtTranslation": "a29d601ae9b91dce34067a4e95a671b336c97cf1aca26e683f173df3ed957773",
+      "status": "translated",
+      "translatedText": "Warrior Statue",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1721",
+      "locale": "en",
+      "sourceHashAtTranslation": "98cdb7b6d9e65a163e26b82d71eb5f26848c4e0180e5a54b21bb7f05399e514d",
+      "status": "translated",
+      "translatedText": "Elder Statue",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1722",
+      "locale": "en",
+      "sourceHashAtTranslation": "2bc388311275b1ca3c8ca8b39b8505c27b1dc892d469624ca54255ed239610ec",
+      "status": "translated",
+      "translatedText": "Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1723",
+      "locale": "en",
+      "sourceHashAtTranslation": "5a1aa0374e87c01103f964ef7d7ec6d39d89cb59f24ef000e638affe6fe05e7d",
+      "status": "translated",
+      "translatedText": "Warrior",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1724",
+      "locale": "en",
+      "sourceHashAtTranslation": "776deb915b56e775b97591e3ad47c38cf121bc209ca67adffe48322f8869d36b",
+      "status": "translated",
+      "translatedText": "Cleric",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1725",
+      "locale": "en",
+      "sourceHashAtTranslation": "e8e2b43d3039075adf2b2170f0499badc7905817b68f648c2d2591c518a1b1f8",
+      "status": "translated",
+      "translatedText": "Thief",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1726",
+      "locale": "en",
+      "sourceHashAtTranslation": "e80f64264b06ce58394e3d7cedb0a55434cae702f088c40133f04968b7dd7ec5",
+      "status": "translated",
+      "translatedText": "Warrior",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1727",
+      "locale": "en",
+      "sourceHashAtTranslation": "e92f9fe146a703905d0f87e27ee566b3fb1be3d106187c6c1c9d355ec3d8bc62",
+      "status": "translated",
+      "translatedText": "Wizard",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1728",
+      "locale": "en",
+      "sourceHashAtTranslation": "ad329e55de67cb9f6b3f3fe4b7bfe008e15dceb82ba39e7b825d85e560690aa2",
+      "status": "translated",
+      "translatedText": "Rubble",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1729",
+      "locale": "en",
+      "sourceHashAtTranslation": "d5edf443f47ae137023081feda1e45d9e6fcb9fc674c63f51d7be0498c704dc8",
+      "status": "translated",
+      "translatedText": "Stone Pillar",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1730",
+      "locale": "en",
+      "sourceHashAtTranslation": "ddf43326c6893a7e2f52c27542ceafb594404bca5b5979f5c1271376a533e7fa",
+      "status": "translated",
+      "translatedText": "Jar",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1731",
+      "locale": "en",
+      "sourceHashAtTranslation": "aaa0bf948ff802aed9124adc0dad77be49097d41a9b085ad7b24dd83bf12517c",
+      "status": "translated",
+      "translatedText": "Roof",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1732",
+      "locale": "en",
+      "sourceHashAtTranslation": "acd11fd515e003d931b0920d55bbc2024eddd2ef6c8455eb52ca90e0d3d0de90",
+      "status": "translated",
+      "translatedText": "Stone Wall",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1733",
+      "locale": "en",
+      "sourceHashAtTranslation": "826b41218eec53092c1bdc06d30b7fc36fcfc4da3d3b432d7abe9473dc572099",
+      "status": "translated",
+      "translatedText": "Dragon Gate",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1734",
+      "locale": "en",
+      "sourceHashAtTranslation": "9fa1f390c3610958c61023c1811e2781e524ae7948c4f91b6962bb2f107f990e",
+      "status": "translated",
+      "translatedText": "Battle Command",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1735",
+      "locale": "en",
+      "sourceHashAtTranslation": "cada9818587f8dac4755dd10544017a31dd33116a8c9483db1d312abfd353a01",
+      "status": "translated",
+      "translatedText": "Move",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1736",
+      "locale": "en",
+      "sourceHashAtTranslation": "212a8f4e584921498c56331026954f7ecc7235c457662d32e49d04932fbec453",
+      "status": "translated",
+      "translatedText": "Action",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1737",
+      "locale": "en",
+      "sourceHashAtTranslation": "856f702517e75bc57ee107e7a55b9111ff6d051c56517e22fec93f8d0c199e7d",
+      "status": "translated",
+      "translatedText": "Wait",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1738",
+      "locale": "en",
+      "sourceHashAtTranslation": "e18eefceccb26958cd4369ed80cc35f27974cb3ff4ed30e2e2cf66aeb0009cff",
+      "status": "translated",
+      "translatedText": "System",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1739",
+      "locale": "en",
+      "sourceHashAtTranslation": "8e05f64769ed96936081c4e0b5be00339d8ae56edaf65248f263bc736f959455",
+      "status": "translated",
+      "translatedText": "Melee",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1740",
+      "locale": "en",
+      "sourceHashAtTranslation": "941c60c6b32b2d78c8c16ef51f4d6e28d7e2399fffaed41071aa3483a1447353",
+      "status": "translated",
+      "translatedText": "Ranged",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1741",
+      "locale": "en",
+      "sourceHashAtTranslation": "e95e257abfd25339c0d1bfd618cc7874813ebc1cf50ebce5dac910adcfd01e45",
+      "status": "translated",
+      "translatedText": "Magic",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1742",
+      "locale": "en",
+      "sourceHashAtTranslation": "777536ece8d5ff78250e7f7d3eadeb01d041e6853024fc85fc027ee507b55e7a",
+      "status": "translated",
+      "translatedText": "Special",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1743",
+      "locale": "en",
+      "sourceHashAtTranslation": "0ab6e38ae0d47a5a49315e2e13c21c55bba0f124ec0e7e0ace66384cfa409c2b",
+      "status": "translated",
+      "translatedText": "Item",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1744",
+      "locale": "en",
+      "sourceHashAtTranslation": "b119fb2527951cda84eead7f3f656b6bd09a55e751baecc1c5fc48b2ea94511e",
+      "status": "translated",
+      "translatedText": "Persuade",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1745",
+      "locale": "en",
+      "sourceHashAtTranslation": "a8d6739c1eb3bc6e6e611b1c17c3ec4fef7e786a5ebc1bfdcb7784dc78824638",
+      "status": "translated",
+      "translatedText": "Unit List",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1746",
+      "locale": "en",
+      "sourceHashAtTranslation": "9f58ffade81755cf9142281bbedc71527a81633d367c35b647b03ee4ddd4d285",
+      "status": "translated",
+      "translatedText": "Suspend",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1747",
+      "locale": "en",
+      "sourceHashAtTranslation": "82ddbbdaba3c3b309427dc33607b5790d2f8e1a4225da9bdb3629cbdb9bea16a",
+      "status": "translated",
+      "translatedText": "Options",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1748",
+      "locale": "en",
+      "sourceHashAtTranslation": "49d832b551ac7f54c0c6ddbfaf0e9430c977dca3fbf3dfaa26d061f9f91b41a2",
+      "status": "translated",
+      "translatedText": "Quit",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1749",
+      "locale": "en",
+      "sourceHashAtTranslation": "8d4283bb12637c372f54751b6a594565aac36dd89cce16d5e8375647104b1daf",
+      "status": "translated",
+      "translatedText": "Controls",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1750",
+      "locale": "en",
+      "sourceHashAtTranslation": "fa881f124817214acd39a76bdd7e1abb9ba0ab4d0fea316643318498a49ce3cd",
+      "status": "translated",
+      "translatedText": "Shop",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1751",
+      "locale": "en",
+      "sourceHashAtTranslation": "135bd05aaefcc606aa8871f33c5f379fc8d45a95a442c0694c4ff86082587fea",
+      "status": "translated",
+      "translatedText": "Training",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1752",
+      "locale": "en",
+      "sourceHashAtTranslation": "51c7960db403230f0ef77230add4b607f94ab7a6061e7f4fb865e281ff59ac0b",
+      "status": "translated",
+      "translatedText": "Party",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1753",
+      "locale": "en",
+      "sourceHashAtTranslation": "02f9e0c94b250a620c50e3f9e49f465adefdea8cbfc7cd0c71ae37a993c6b48d",
+      "status": "translated",
+      "translatedText": "Warren Report",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1754",
+      "locale": "en",
+      "sourceHashAtTranslation": "30605ade68b1d1e8d702fb6e8ea251b6fe76cbd18235ef45403f4171cbf3e5db",
+      "status": "translated",
+      "translatedText": "Data",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1755",
+      "locale": "en",
+      "sourceHashAtTranslation": "913949b93722476d284783113b46b60f640e549f9b7389e1795188c51a3ea425",
+      "status": "translated",
+      "translatedText": "Tutorial",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1756",
+      "locale": "en",
+      "sourceHashAtTranslation": "bf9bc6dbd112fffd94bcfdd2fe09afd4903f44bdcedfdc41f51e206c9a27a4f3",
+      "status": "translated",
+      "translatedText": "Save",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1757",
+      "locale": "en",
+      "sourceHashAtTranslation": "62e1580bd1de6fd71c0348f824d425da03d841284c30401afb5c0d4dd581568f",
+      "status": "translated",
+      "translatedText": "Load",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1758",
+      "locale": "en",
+      "sourceHashAtTranslation": "0ca8759172330e07da3b832d1088c6d029d8aec0ceac015e6fbc7e4d4d1462c4",
+      "status": "translated",
+      "translatedText": "End Training",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1759",
+      "locale": "en",
+      "sourceHashAtTranslation": "9c9132dfc7296b9466eebfe24bea57f3984a2419e2b4eaf663fc8d0fa841529d",
+      "status": "translated",
+      "translatedText": "Manual",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1760",
+      "locale": "en",
+      "sourceHashAtTranslation": "cc776d830a9164380929c894b9fc005a08b263cca1bbef9f564dd6ef70eb1aeb",
+      "status": "translated",
+      "translatedText": "Fierce Attacker",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1761",
+      "locale": "en",
+      "sourceHashAtTranslation": "1a1a313fbefdac5ff755085b08ed565ad04f130907177f2d7d42d00b2cc1d9e4",
+      "status": "translated",
+      "translatedText": "Support Allies",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1762",
+      "locale": "en",
+      "sourceHashAtTranslation": "34ec9c98c1ad8aa13289c6dc0bb9e7b0a2c7ca8274614216b8cc4fd3d9b4eea5",
+      "status": "translated",
+      "translatedText": "Heal Allies",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1763",
+      "locale": "en",
+      "sourceHashAtTranslation": "37e8b70daf2e267b00104979b7cdc2ef5aa53d1573f899db418df97dd15df147",
+      "status": "translated",
+      "translatedText": "Guard Own Life",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1764",
+      "locale": "en",
+      "sourceHashAtTranslation": "00da25115fe91fd8c0ad0fa1e827b95822a5e5fa7383cf9a2c27c565b7c16731",
+      "status": "translated",
+      "translatedText": "Seek Treasure",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1765",
+      "locale": "en",
+      "sourceHashAtTranslation": "a4d3c239dc231446920bd308ec7caa13af23d1d4eaba4bd3de6cc3682d88704c",
+      "status": "translated",
+      "translatedText": "≫ Reset",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1766",
+      "locale": "en",
+      "sourceHashAtTranslation": "02a0938acefca76c93f2b02230eec072db91f7a5f34f2b9265f641f557c1b707",
+      "status": "translated",
+      "translatedText": "≫ Confirm",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1767",
+      "locale": "en",
+      "sourceHashAtTranslation": "b59f7cdec3a59b2bbc88cec1493a40ad4351a98326c61d7cfb25f74868f1a398",
+      "status": "translated",
+      "translatedText": "Treasure",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1768",
+      "locale": "en",
+      "sourceHashAtTranslation": "f044284c7324abe99a44960425815e3e2a2de0116b9f68927afe380c8700acf9",
+      "status": "translated",
+      "translatedText": "Card of Life",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1769",
+      "locale": "en",
+      "sourceHashAtTranslation": "e1c515435fd5b19aedd580f1be1b3af0b093d4e1a56511e659a44da8872ea69c",
+      "status": "translated",
+      "translatedText": "Card of Magic",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1770",
+      "locale": "en",
+      "sourceHashAtTranslation": "a8a06ebd3c37566d2877c1a697d66550ada1123249b6acbd7a54bcf2012e216b",
+      "status": "translated",
+      "translatedText": "Card of Power",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1771",
+      "locale": "en",
+      "sourceHashAtTranslation": "5f728dc250e241d87fb6059e25f9c5a9354001c7ac342485800a38c492da0ea6",
+      "status": "translated",
+      "translatedText": "Card of Wisdom",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1772",
+      "locale": "en",
+      "sourceHashAtTranslation": "e642813d2b9915f25a4260e3c0237f7a8417dcdc54d2bc269a1209edd24446a1",
+      "status": "translated",
+      "translatedText": "Card of Agility",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1773",
+      "locale": "en",
+      "sourceHashAtTranslation": "c0cf254b43845f4d14241e5a6aa877c4e892bfb64db94d189e99eaed7d683b25",
+      "status": "translated",
+      "translatedText": "Card of Skill",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1774",
+      "locale": "en",
+      "sourceHashAtTranslation": "c904a7508a6f03a5ff13b4ab4a41f36b1478102d05d2d7fdc23cad392f121f3d",
+      "status": "translated",
+      "translatedText": "Card of Vitality",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1775",
+      "locale": "en",
+      "sourceHashAtTranslation": "fb7038a4c8cb6bc83016a02a8ae24af08678eb1bbdeafd729b6d0fd73c7a4ab8",
+      "status": "translated",
+      "translatedText": "Card of Mind",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1776",
+      "locale": "en",
+      "sourceHashAtTranslation": "539ef39ee0afcd57bcf236e72645f0006e449ecdc5a157d00445c98a4a1c9761",
+      "status": "translated",
+      "translatedText": "Card of Luck",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1777",
+      "locale": "en",
+      "sourceHashAtTranslation": "736f8f34a091905d4b905b4708f6ff240d655c82a519ab76f68ab60f806d67ac",
+      "status": "translated",
+      "translatedText": "Spoils   =",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1778",
+      "locale": "en",
+      "sourceHashAtTranslation": "d4bd9350bfcbecfda90b52061820160b02293cc6bc6135c042f2a04b11521de8",
+      "status": "translated",
+      "translatedText": "HP/MAX",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1779",
+      "locale": "en",
+      "sourceHashAtTranslation": "ad20fee4f1a38b261435ee9f69e09e2c9f47ade281d073542e0e5f892b58c51a",
+      "status": "translated",
+      "translatedText": "MP/MAX",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1780",
+      "locale": "en",
+      "sourceHashAtTranslation": "d4fa2b52b83c8d16cccee9414c16e69afee60357c3abd42556273b204fba6327",
+      "status": "translated",
+      "translatedText": "STR",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1781",
+      "locale": "en",
+      "sourceHashAtTranslation": "b615ec8fccd2851e2d3239be7dc6e0994ddb23407d1232ff92829aed787d2deb",
+      "status": "translated",
+      "translatedText": "INT",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1782",
+      "locale": "en",
+      "sourceHashAtTranslation": "374a74966c35805f9875d87be579f7596af3059890b7a848bbdd10d5b64b366d",
+      "status": "translated",
+      "translatedText": "AGI",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1783",
+      "locale": "en",
+      "sourceHashAtTranslation": "2e4e6139c7602bf71d1ffb09242201076d1297e2382072bbe04444ae81637cbe",
+      "status": "translated",
+      "translatedText": "DEX",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1784",
+      "locale": "en",
+      "sourceHashAtTranslation": "dcfdb1fbc9304cbdc5e46d5c2779a68571836786a1d7835a8e6531bbf1251405",
+      "status": "translated",
+      "translatedText": "VIT",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1785",
+      "locale": "en",
+      "sourceHashAtTranslation": "fce8c711df2919d9e864ad942eeb2639e85992abe02a0167e4bf7d22d55b2d75",
+      "status": "translated",
+      "translatedText": "MEN",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1786",
+      "locale": "en",
+      "sourceHashAtTranslation": "660508012631569a718de6751fbe797c7e6be702083815c3afbf27d4ef909965",
+      "status": "translated",
+      "translatedText": "LUK",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1787",
+      "locale": "en",
+      "sourceHashAtTranslation": "a70bb2dd775f78c7e6d5216e1f5ccab4bf9d052f79a61076986b68651c7af49f",
+      "status": "translated",
+      "translatedText": "UP",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1788",
+      "locale": "en",
+      "sourceHashAtTranslation": "d1d7506147c59529ba4754c7b42041fd26c56288ee280f6fff525fd782e8d0cf",
+      "status": "translated",
+      "translatedText": "DOWN",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1789",
+      "locale": "en",
+      "sourceHashAtTranslation": "9dd5d7a56fd9f7ad02bd5680a304f918400e952a3ea60ba9614ae995c3d06924",
+      "status": "translated",
+      "translatedText": "Yes",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1790",
+      "locale": "en",
+      "sourceHashAtTranslation": "14ab1de6f2f1ed6bb7dc5e922d5a5e4d9dd422a68472910faf184aa15d267cf2",
+      "status": "translated",
+      "translatedText": "No",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1791",
+      "locale": "en",
+      "sourceHashAtTranslation": "acabb19ea74fe372f96ffad59171e9b59c6d56c612ab0bacc334f9aa802667d4",
+      "status": "translated",
+      "translatedText": "Item Info",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1792",
+      "locale": "en",
+      "sourceHashAtTranslation": "eb1df09d92cc5264b83a862bb4806c65d06d542b63d56631a256912ef720c4e7",
+      "status": "translated",
+      "translatedText": "Treasure Info",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1793",
+      "locale": "en",
+      "sourceHashAtTranslation": "fa573563a07712bcaa6347551e191af130ff2d5711b4b4f4a1f3ff316a676505",
+      "status": "translated",
+      "translatedText": "Spellbook Info",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1794",
+      "locale": "en",
+      "sourceHashAtTranslation": "c5fac0dc4d9bcee20f9d23883b4cdbc7d24b1d5412c1ca1468b95ca9bdb3dad0",
+      "status": "translated",
+      "translatedText": "Resume Suspend Data",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1795",
+      "locale": "en",
+      "sourceHashAtTranslation": "bbd8ed577448f10a9adaa39d05100b573179a192fefbd8484945acb78cd603cc",
+      "status": "translated",
+      "translatedText": "Continue Stage Data",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1796",
+      "locale": "en",
+      "sourceHashAtTranslation": "64d4b0b98f2cd9a9fb66e5d3d96aada50578654d33b33d26dba07a2dac1a1931",
+      "status": "translated",
+      "translatedText": "Save",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1797",
+      "locale": "en",
+      "sourceHashAtTranslation": "30bb2d647c721130835623260ebf1cc2435cfe3896e1a29e39e8fb5ad2c7ad76",
+      "status": "translated",
+      "translatedText": "Load",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1798",
+      "locale": "en",
+      "sourceHashAtTranslation": "f66d1255cf6f60ef27260bdbc9c2f409af7685da0a167bea044df9224cf9c205",
+      "status": "translated",
+      "translatedText": "Copy to Turbo File",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1799",
+      "locale": "en",
+      "sourceHashAtTranslation": "0f875315db561ab84a9f431c983ad4de93798787ba48fe895cb79f3602accb44",
+      "status": "translated",
+      "translatedText": "Copy to Cartridge",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1800",
+      "locale": "en",
+      "sourceHashAtTranslation": "75ba63d96356492d1487bba09f14072e73ff0f46ce65c1ead5c6e9415422b3ec",
+      "status": "translated",
+      "translatedText": "　　　　　　　　　　　　　　　　　　　　",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1801",
+      "locale": "en",
+      "sourceHashAtTranslation": "d7e7399eeb68a832195e79f414b0ca1c7452cd0a3614394792f4df9477134430",
+      "status": "translated",
+      "translatedText": "Delete Data",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1802",
+      "locale": "en",
+      "sourceHashAtTranslation": "bbfb0a581037d8bf1dfffa35333fc8cfc86a6560870d403630c46855344b7e29",
+      "status": "translated",
+      "translatedText": "Wide",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1803",
+      "locale": "en",
+      "sourceHashAtTranslation": "ec3c351fbd3c523dc52b9991a2f3636454de0580ee016fda645c589688bcaded",
+      "status": "translated",
+      "translatedText": "Stereo",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1804",
+      "locale": "en",
+      "sourceHashAtTranslation": "99668b88d0296707c9989f1320ab357e9c0b81c27f259438569faab64dbd3bf0",
+      "status": "translated",
+      "translatedText": "Mono",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1805",
+      "locale": "en",
+      "sourceHashAtTranslation": "d07e61f332125dff1147ee8c2510f49800edc82086a186ecf073209bd0086e52",
+      "status": "translated",
+      "translatedText": "New Data",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1806",
+      "locale": "en",
+      "sourceHashAtTranslation": "5714a3a2e1916336cbf251e2351c459a18db1d06d5415f441be94d78b067e78f",
+      "status": "translated",
+      "translatedText": "≫ [18:00]",
+      "updatedAt": "2026-12-22T00:12:51.988Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.1807",
+      "locale": "en",
+      "sourceHashAtTranslation": "264159648f588bc15d69a9a23e5dd089083eba3310871d88fc492869bf399691",
+      "status": "translated",
+      "translatedText": "≫　[18:08]　[1C]",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1808",
+      "locale": "en",
+      "sourceHashAtTranslation": "acc785246c877d790820db486b58baf12ecfe8043290384acfb0807309724bb0",
+      "status": "translated",
+      "translatedText": "≫　[18:08]　[1D]鍛[18:00]",
+      "updatedAt": "2026-12-22T00:12:51.999Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.1809",
+      "locale": "en",
+      "sourceHashAtTranslation": "3a1b1562a8394b890d0b64a264f078167335add4cde4ced0cb85e4c334cd307b",
+      "status": "translated",
+      "translatedText": "≫　[18:08]≫　[18:00]",
+      "updatedAt": "2026-12-22T00:12:52.009Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.1810",
+      "locale": "en",
+      "sourceHashAtTranslation": "da66b43b2a10f9a913938b1c035f4ff5d2386387264a6cdbd5d1586c32ee5d91",
+      "status": "translated",
+      "translatedText": "≫　[18:07]",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1811",
+      "locale": "en",
+      "sourceHashAtTranslation": "71c9ad1958fc19f961354e64f61b0bb9fe6d26479c66635a84e4f5eecb858dc1",
+      "status": "translated",
+      "translatedText": "≫　[18:05]",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1812",
+      "locale": "en",
+      "sourceHashAtTranslation": "5705d90e7befb32b26df662930fde4d5e666d27e76a3b8813911d182a5a7b02b",
+      "status": "translated",
+      "translatedText": "≫　[18:06]",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1813",
+      "locale": "en",
+      "sourceHashAtTranslation": "3469e1c9d32c59999ce845cb32c21b0b164e5119726c6da2fda559e197477418",
+      "status": "translated",
+      "translatedText": "≫　[18:07]",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1814",
+      "locale": "en",
+      "sourceHashAtTranslation": "b3f6006bcf092279302a05941126e63223432b18d8fae04b14e5e3c36aa78256",
+      "status": "translated",
+      "translatedText": "≫　[18:06]",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1815",
+      "locale": "en",
+      "sourceHashAtTranslation": "f4aaed94de5edbd0e8710110724c435072e5014568d0105cc78fe0b88d795d06",
+      "status": "translated",
+      "translatedText": "≫　[18:08]",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1816",
+      "locale": "en",
+      "sourceHashAtTranslation": "f9df3bfdffec81b977c0a9990be80debe5c2ed5888f021d7ba4d5f0fcaba483f",
+      "status": "translated",
+      "translatedText": "≫　[18:08]　[1D][02]",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1817",
+      "locale": "en",
+      "sourceHashAtTranslation": "988c36b3eefa57683e2646ca2718daa80035ce3d78b0d80400159f1e16e14d31",
+      "status": "translated",
+      "translatedText": "≫　　[18:08]",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1818",
+      "locale": "en",
+      "sourceHashAtTranslation": "0532ce31c023181d30b655b86461875ad68e49761843da2c17af31ecfc15e5a9",
+      "status": "translated",
+      "translatedText": "≫　[ICON:FLAG][18:08]",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1819",
+      "locale": "en",
+      "sourceHashAtTranslation": "c285075d6ed547a4168544784948996bae638495d3c842c3b86675aef50bd355",
+      "status": "translated",
+      "translatedText": "≫　[18:10]　[1D][05]",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1820",
+      "locale": "en",
+      "sourceHashAtTranslation": "0bf1ce0929375d7ed7cceade26b7ac12bf836f488d7ff3aee380dc842f74469d",
+      "status": "translated",
+      "translatedText": "≫　[18:01][1D]払[VAR:PROTAGONIST]　[18:06]",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1821",
+      "locale": "en",
+      "sourceHashAtTranslation": "a53dba2785e7f9886ff34005511c951caf596fe2370b6f7ad1db637b94595627",
+      "status": "translated",
+      "translatedText": "≫　[18:10]",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1822",
+      "locale": "en",
+      "sourceHashAtTranslation": "7828fa312c01ca8d7e129317d2559ad37e34b9a3dab85e50fb870c0350d5ed7b",
+      "status": "translated",
+      "translatedText": "Number",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1823",
+      "locale": "en",
+      "sourceHashAtTranslation": "0a6347ac15637acfff8c5ff315c3f5e27ee9ddc233818a5405140fed4403fd6c",
+      "status": "translated",
+      "translatedText": "Level",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1824",
+      "locale": "en",
+      "sourceHashAtTranslation": "2baa7273e9e78ed484e351b6a8e2a155a489af19898168d0853a7f89d53691c5",
+      "status": "translated",
+      "translatedText": "Class",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1825",
+      "locale": "en",
+      "sourceHashAtTranslation": "4d123440c6d3f44b995b198eeb9162d9b8abc0951eea7ceb1f8dcac8bfab39f2",
+      "status": "translated",
+      "translatedText": "Element",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1826",
+      "locale": "en",
+      "sourceHashAtTranslation": "85e1c441810c44ee1bb63d12276da6af7116be29007f57a2dda57c09a7656ea5",
+      "status": "translated",
+      "translatedText": "Max HP",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1827",
+      "locale": "en",
+      "sourceHashAtTranslation": "131af4e09ba36aa572878c6578a09a510e47496d2a864a1591869f453df75447",
+      "status": "translated",
+      "translatedText": "Max MP",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1828",
+      "locale": "en",
+      "sourceHashAtTranslation": "dce21b2eb8dc275f183546fa08d1134a5eb6610db8c11b35e9f0591b058218a3",
+      "status": "translated",
+      "translatedText": "Max WT",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1829",
+      "locale": "en",
+      "sourceHashAtTranslation": "f26b8629e254281bc01bf34d43e741098ac0c061cfe5a5c0e6098601ddbdd883",
+      "status": "translated",
+      "translatedText": "HP",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1830",
+      "locale": "en",
+      "sourceHashAtTranslation": "1e6551fc22749fd924ea2e5af02469cf677c9b03c7ffc73aa7c281dbd86936b0",
+      "status": "translated",
+      "translatedText": "MP",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1831",
+      "locale": "en",
+      "sourceHashAtTranslation": "365ee35904ae7d1bb5d2b0ce2c99233d293e53b7f0505e7ff3da2edffe8aa6ec",
+      "status": "translated",
+      "translatedText": "AT",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1832",
+      "locale": "en",
+      "sourceHashAtTranslation": "68abcbd081a466e05602cb097452a238b43dcc05f499fbf59ebf9df12213a44b",
+      "status": "translated",
+      "translatedText": "Type",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1833",
+      "locale": "en",
+      "sourceHashAtTranslation": "6c23245a0b0e305b6b875547e8c8eeb3ba42bf8570729c6e36f86e72b081614f",
+      "status": "translated",
+      "translatedText": "Element",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1834",
+      "locale": "en",
+      "sourceHashAtTranslation": "d41f6a7f9af30d1a281849e19605ef1be57db8b2908d26b83f19720caff62e33",
+      "status": "translated",
+      "translatedText": "Weight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1835",
+      "locale": "en",
+      "sourceHashAtTranslation": "fac6669e159518ab9a6653fe25a331d6d92b096523a6f8f96378ce9f422da778",
+      "status": "translated",
+      "translatedText": "Power",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1836",
+      "locale": "en",
+      "sourceHashAtTranslation": "84445f61b6b095221de365ef468dbe499f28d389c89382a1c0e78ac33d814402",
+      "status": "translated",
+      "translatedText": "Price",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1837",
+      "locale": "en",
+      "sourceHashAtTranslation": "e80235e998014aa1f8acb330e235b46bc0045dcbaab6f8b3a6491e2b5ba25930",
+      "status": "translated",
+      "translatedText": "Total",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1838",
+      "locale": "en",
+      "sourceHashAtTranslation": "bcaa13644e5296fb07972ff39d858554c1e5e28a11f105cc1b006c7b7848c36d",
+      "status": "translated",
+      "translatedText": "Head",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1839",
+      "locale": "en",
+      "sourceHashAtTranslation": "1bc4388c9c138858580368a17ca60bd990e4292300f68b6b1d5dcd3b44ae6cd0",
+      "status": "translated",
+      "translatedText": "Hand",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1840",
+      "locale": "en",
+      "sourceHashAtTranslation": "d8cea830b33dd49751ca16c2da5c99e5493b29af84f22492a3d3e217051efd2a",
+      "status": "translated",
+      "translatedText": "Body",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1841",
+      "locale": "en",
+      "sourceHashAtTranslation": "18ee31057637e28d446fb9950e058c4462f052e678b2346e69d0dba1e7ea25e4",
+      "status": "translated",
+      "translatedText": "Feet",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1842",
+      "locale": "en",
+      "sourceHashAtTranslation": "77480539ed11fbe671091056263acfb442994222fe0baea2e9c132e1dd165daa",
+      "status": "translated",
+      "translatedText": "Bag",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1843",
+      "locale": "en",
+      "sourceHashAtTranslation": "ac1313215aef40fbdbc74c8af145226ea3656780bfe826d82ce4051ba4d870ff",
+      "status": "translated",
+      "translatedText": "Discard",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1844",
+      "locale": "en",
+      "sourceHashAtTranslation": "fb2adbeeb9103302eb7672899654f76287532a39aa30ed453abeef13df7be58b",
+      "status": "translated",
+      "translatedText": "Remove All",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1845",
+      "locale": "en",
+      "sourceHashAtTranslation": "27a4015a7a162570efaa40351f9c7201897d18856faa480eb96d9906f5686b1b",
+      "status": "translated",
+      "translatedText": "[18:00]",
+      "updatedAt": "2026-12-22T00:12:52.018Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.1846",
+      "locale": "en",
+      "sourceHashAtTranslation": "4ff994680d05793b278e4c39a81f12b8e0d8050bb5580f07b5dc018fc4f3c4ac",
+      "status": "translated",
+      "translatedText": "Element",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1847",
+      "locale": "en",
+      "sourceHashAtTranslation": "92b441cf136d57785ce4c2a4232895427cd63c063c394c79b6ea431c8637dbd0",
+      "status": "translated",
+      "translatedText": "Weight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1848",
+      "locale": "en",
+      "sourceHashAtTranslation": "5bfb908b8dfb1c639452c4e666f85aebebbbd817c2f15e60da1abef09d2da48a",
+      "status": "translated",
+      "translatedText": "Range",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1849",
+      "locale": "en",
+      "sourceHashAtTranslation": "dd45f1312b962135d2357856b4b708a2ea82af7082fa93c760dd642a523a1f13",
+      "status": "translated",
+      "translatedText": "STR",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1850",
+      "locale": "en",
+      "sourceHashAtTranslation": "39969a46d48a126bc7762a6f62f4acb8aaf827421de3ad30fa6d8dec2db84955",
+      "status": "translated",
+      "translatedText": "INT",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1851",
+      "locale": "en",
+      "sourceHashAtTranslation": "e0d2e459befed8155b779c0edb00c527d5a3426cd63a4ff8dec9c25aaff5bd13",
+      "status": "translated",
+      "translatedText": "AGI",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1852",
+      "locale": "en",
+      "sourceHashAtTranslation": "b8d871921ca38ba1c4de713f580f14d0f9746d5ed3466c0e4d1a4e58ce660512",
+      "status": "translated",
+      "translatedText": "VIT",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1853",
+      "locale": "en",
+      "sourceHashAtTranslation": "45f558dcbe15c0e9e6cce663cd44cc80a32fe85c2310eaeee3a216b1208cb1f8",
+      "status": "translated",
+      "translatedText": "MEN",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1854",
+      "locale": "en",
+      "sourceHashAtTranslation": "c2b97b6199e1fb495b69e6d26dee50308dc493bf80fb243d6d078235ad840998",
+      "status": "translated",
+      "translatedText": "DEX",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1855",
+      "locale": "en",
+      "sourceHashAtTranslation": "3ede9bde182dfdeb7af0029d8da6bb7274a8fa5e244ee16a657c6ff6630c1193",
+      "status": "translated",
+      "translatedText": "LUK",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1856",
+      "locale": "en",
+      "sourceHashAtTranslation": "f7536d5567cf7a16ae3561fa8a6e0d8257a6d5684111cc9447e468089fdbd61b",
+      "status": "translated",
+      "translatedText": "Phys RES",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1857",
+      "locale": "en",
+      "sourceHashAtTranslation": "5c0ea0f55a8f5496056e2c114d6b4c5c3a446e03edb98738ea788a9fd4670088",
+      "status": "translated",
+      "translatedText": "Wind RES",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1858",
+      "locale": "en",
+      "sourceHashAtTranslation": "f6d079812f5d269ad0aca3c1b23e7109f13d2f615fc7812ff1c923043fa3f8b6",
+      "status": "translated",
+      "translatedText": "Fire RES",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1859",
+      "locale": "en",
+      "sourceHashAtTranslation": "fd197891f06a7a38f973af7b9a1f5046f6506abf6a6d82976e7802ee302353c7",
+      "status": "translated",
+      "translatedText": "Earth RES",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1860",
+      "locale": "en",
+      "sourceHashAtTranslation": "b4b94c8210e3f899164ae17f3d6a89986ac8f2a0493c18dc77559771b5208160",
+      "status": "translated",
+      "translatedText": "Water RES",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1861",
+      "locale": "en",
+      "sourceHashAtTranslation": "c6e12224a133d8e7b6d55148f749d396c8a4063de2ff0bcdbff9af3c7e14e7dc",
+      "status": "translated",
+      "translatedText": "Holy RES",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1862",
+      "locale": "en",
+      "sourceHashAtTranslation": "194101bdba92bb1cb59c80e5e0309a0b5f3f8bd99f22093c33a1b8472ef4f262",
+      "status": "translated",
+      "translatedText": "Dark RES",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1863",
+      "locale": "en",
+      "sourceHashAtTranslation": "805c7eb863721172c79d95fd1687bccf863d07df1b5f6ce74b412955b913144d",
+      "status": "translated",
+      "translatedText": "(Cannot Equip)",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1864",
+      "locale": "en",
+      "sourceHashAtTranslation": "7a48032eadc201c5126f2380d0fa4358a40bb9d7f15e7df5531b291e76989609",
+      "status": "translated",
+      "translatedText": "(Max 1 Equipped)",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1865",
+      "locale": "en",
+      "sourceHashAtTranslation": "47cf3642790a74a4a8c42dcb2b0d886a031dfcab1e257e7e8c64c603ede8bf09",
+      "status": "translated",
+      "translatedText": "(Max 2 Equipped)",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1866",
+      "locale": "en",
+      "sourceHashAtTranslation": "e1b49200e59c40fff415f59dcd8ee86638074234eaccee8c4457d5f538b41187",
+      "status": "translated",
+      "translatedText": "(Max 3 Equipped)",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1867",
+      "locale": "en",
+      "sourceHashAtTranslation": "5fbab9a3cdebd2e9ea6f8cdc3741295dec225b9b95f4b0efb417efbcc92f9a21",
+      "status": "translated",
+      "translatedText": "-------------",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1868",
+      "locale": "en",
+      "sourceHashAtTranslation": "07652db90257097a3159b83f98a95d441b6abb82a4de0a8b7a5d5feaf2ec0527",
+      "status": "translated",
+      "translatedText": "Buy",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1869",
+      "locale": "en",
+      "sourceHashAtTranslation": "1ba1c281366ca29cb97d80ee3a3e7f241b19a9e232cfc5c73a25d86e577ab04e",
+      "status": "translated",
+      "translatedText": "Sell",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1870",
+      "locale": "en",
+      "sourceHashAtTranslation": "897d68185fcb9105b433a95a58b6288033b2d36f9555db7463cb4561e860c628",
+      "status": "translated",
+      "translatedText": "Hire",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1871",
+      "locale": "en",
+      "sourceHashAtTranslation": "336dd1265dd22eef22ec52f49161739d4638f15ed0fb97a8b8dd6cca7894e112",
+      "status": "translated",
+      "translatedText": "Auction",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1872",
+      "locale": "en",
+      "sourceHashAtTranslation": "e6137c200f671fad7fa54a965407311bad81fb948a5d23bf26dc2a9fdde1ac45",
+      "status": "translated",
+      "translatedText": "Return to Map",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1873",
+      "locale": "en",
+      "sourceHashAtTranslation": "e624e3422dc3f46db0c22825fd23a33b698189bf54d9f291ba3d16b96641af3f",
+      "status": "translated",
+      "translatedText": "Items",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1874",
+      "locale": "en",
+      "sourceHashAtTranslation": "5b2d4e95426310c8c2b0edf76badd842b84f3b79b816967be309e7e00b18581b",
+      "status": "translated",
+      "translatedText": "Spellbooks",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1875",
+      "locale": "en",
+      "sourceHashAtTranslation": "2a1ebc2a0b765b8a1fb2ce3b6d2d007696c4c03a6b1571cd82c641b691a64c86",
+      "status": "translated",
+      "translatedText": "Hiragana",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1876",
+      "locale": "en",
+      "sourceHashAtTranslation": "ccecf1f1ce115712c0e3cad976f29a3a79d63f6ff79f32db5d01a9514d67d4ef",
+      "status": "translated",
+      "translatedText": "Katakana",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1877",
+      "locale": "en",
+      "sourceHashAtTranslation": "d61cc668b64d124898dbe1f76857455e66a760e913c7e2bc902e3ca3e49bf4cd",
+      "status": "translated",
+      "translatedText": "ABC/Sym",
+      "updatedAt": "2026-12-22T12:09:28.877813Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1878",
+      "locale": "en",
+      "sourceHashAtTranslation": "7f74f2b38adb8a36381bad1566474577892e3905de6ea132c653e421628f1668",
+      "status": "translated",
+      "translatedText": "Kanji",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1879",
+      "locale": "en",
+      "sourceHashAtTranslation": "7e0984ee0b471175a443a75fd16b7ac1f25683eae6dfa8504d07497f12b0024e",
+      "status": "translated",
+      "translatedText": "Done",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1880",
+      "locale": "en",
+      "sourceHashAtTranslation": "cc6477a591e825af4db9a69baebc5d2258f378030c5a788d7551aa0d1a0c350c",
+      "status": "translated",
+      "translatedText": "On Reading",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1881",
+      "locale": "en",
+      "sourceHashAtTranslation": "b5d765c8f42475941e23f499e116f8983022cea40875421bcd58535df5b5c742",
+      "status": "translated",
+      "translatedText": "Kun Reading",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1882",
+      "locale": "en",
+      "sourceHashAtTranslation": "b91a7c4e5094ef338488cf9ff5921f171b1d97395b6e89bc045c092e1c35d633",
+      "status": "translated",
+      "translatedText": "Stroke Count",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1883",
+      "locale": "en",
+      "sourceHashAtTranslation": "c836ae65402c5f1df5b41a84fd5538ca7c4ef8a32146120ad374d5d1ea8d1dbc",
+      "status": "translated",
+      "translatedText": "Wind God・Hahnela",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1884",
+      "locale": "en",
+      "sourceHashAtTranslation": "46749f631ffbc5ae087cc3ec91102df07aa4aaeeaec1587b4a68cc4b22a1b479",
+      "status": "translated",
+      "translatedText": "Fire God・Zoshonel",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1885",
+      "locale": "en",
+      "sourceHashAtTranslation": "14275be14ceec69bb4b8b6de920e741b01b32505f10db0db98637c2dc7823cd9",
+      "status": "translated",
+      "translatedText": "Earth God・Bertha",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1886",
+      "locale": "en",
+      "sourceHashAtTranslation": "7876b9614c05876b991200ce1c6f24da6b4d96ca69cbc68f8e447dd8088777db",
+      "status": "translated",
+      "translatedText": "Water God・Grueza",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1887",
+      "locale": "en",
+      "sourceHashAtTranslation": "49eb6d6ebaf5064b68b821ae3878f295ddc8f34606affb7f719c4753225a6616",
+      "status": "translated",
+      "translatedText": "≫　　　　[18:00]",
+      "updatedAt": "2026-12-22T00:12:52.028Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.1888",
+      "locale": "en",
+      "sourceHashAtTranslation": "ebf8617372969e8e340ff4bff061f65b5ec5c303edb2af5aac78b8b30052358b",
+      "status": "translated",
+      "translatedText": "Dragon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1889",
+      "locale": "en",
+      "sourceHashAtTranslation": "9879bfd529b352b4b9e7d0cb8c18aa929298111686729c489f2506217f8a17c9",
+      "status": "translated",
+      "translatedText": "Recruit",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1890",
+      "locale": "en",
+      "sourceHashAtTranslation": "2c356a7b1fad869f13c6f20636fc089f318652db32e46a63c8920adc9c1ca992",
+      "status": "translated",
+      "translatedText": "Denam",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1891",
+      "locale": "en",
+      "sourceHashAtTranslation": "66151c4924102e42d8d03dd57b748a208f1f94245bebc674b4b9aab892b8fed3",
+      "status": "translated",
+      "translatedText": "　[1A]半／[1A]半拳　",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1892",
+      "locale": "en",
+      "sourceHashAtTranslation": "4be72fc1bc96fb4aa5d7a4f41fa8cff1044d04da3fe3f96332863b7008bf9009",
+      "status": "translated",
+      "translatedText": " M ",
+      "updatedAt": "2026-12-22T12:10:17.395468Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1893",
+      "locale": "en",
+      "sourceHashAtTranslation": "e654269138ba507772c80e2f05b0849c2b7537677731f9cc84a621f1a436fc62",
+      "status": "translated",
+      "translatedText": "d",
+      "updatedAt": "2026-12-22T12:09:28.877813Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1894",
+      "locale": "en",
+      "sourceHashAtTranslation": "8cd8d25160757cb63c6651f2a2fad8a873c9f131a5172700bc3abc33dd482bae",
+      "status": "translated",
+      "translatedText": "Order",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1895",
+      "locale": "en",
+      "sourceHashAtTranslation": "4818bb74732414a769197ed5769110bfa6bcbb855d1aebc906c526143dad5141",
+      "status": "translated",
+      "translatedText": "Dominion",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1896",
+      "locale": "en",
+      "sourceHashAtTranslation": "decb37f06ef8a1937d35f96cd62a8cfa1e9b0078cb321d54b13e90b827c084b5",
+      "status": "translated",
+      "translatedText": "Peace",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1897",
+      "locale": "en",
+      "sourceHashAtTranslation": "1540df9a80f63c0fc42531f1e0869712719657ab77e60299711501df38b21106",
+      "status": "translated",
+      "translatedText": "Glory",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1898",
+      "locale": "en",
+      "sourceHashAtTranslation": "093c62cbec9c5d5487b7d5996ef8788b24ff1d2d6810e2c39d047ff00458be69",
+      "status": "translated",
+      "translatedText": "Honor",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1899",
+      "locale": "en",
+      "sourceHashAtTranslation": "41ff3baf659643bdf7cc631015f599905428ce86879602e91748a3cb0dc2056b",
+      "status": "translated",
+      "translatedText": "Love",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1900",
+      "locale": "en",
+      "sourceHashAtTranslation": "1cddbd5b4523c66a0f5e6b4749e8372befe5af207cf89c1d6b89170929fc8a93",
+      "status": "translated",
+      "translatedText": "Hatred",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1901",
+      "locale": "en",
+      "sourceHashAtTranslation": "7dde01887beb75cd724bd107e4cb03ed2548240ff1f799add59c0414b5bca112",
+      "status": "translated",
+      "translatedText": "Victory",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1902",
+      "locale": "en",
+      "sourceHashAtTranslation": "c251afba7d38f863787f1b99c4a27199d0ce2cd119e7eb67d77f0046b48f4a84",
+      "status": "translated",
+      "translatedText": "Sacrifice",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1903",
+      "locale": "en",
+      "sourceHashAtTranslation": "c1f64387b4c65d667ceec0a859f2a6d3e45dec9b970d42aca48c89e522b1ae13",
+      "status": "translated",
+      "translatedText": "Prosperity",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1904",
+      "locale": "en",
+      "sourceHashAtTranslation": "10bd6629c62c9096bd766afa52e088e82e81a768ce7c8097a2b9a652a4f32d1b",
+      "status": "translated",
+      "translatedText": "Ideals",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1905",
+      "locale": "en",
+      "sourceHashAtTranslation": "708b5f1e0226e7b27fc65bea1c7ebe17fd71ad1f61e7100fcffc8c0f9a5fe24c",
+      "status": "translated",
+      "translatedText": "Hope",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1906",
+      "locale": "en",
+      "sourceHashAtTranslation": "a4fcff6dc609f3f62e23fa5f359cd950e2910103380d8b9b977d5ffeae14a385",
+      "status": "translated",
+      "translatedText": "Vengeance",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1907",
+      "locale": "en",
+      "sourceHashAtTranslation": "a2b64e54edc69ca5a7d0ddfb7e5158c9174e83d3797717f735441ee4d818f078",
+      "status": "translated",
+      "translatedText": "Sort Units",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1908",
+      "locale": "en",
+      "sourceHashAtTranslation": "ace8ccb520276172b6504d1cd3f8d9753d6247bd39ea37db112be5d763471227",
+      "status": "translated",
+      "translatedText": "Search",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1909",
+      "locale": "en",
+      "sourceHashAtTranslation": "c14142d3112dbb2f0a6dc24443e67f8c31b63278d06b78d36f02e5ef46d669bb",
+      "status": "translated",
+      "translatedText": "Zoom In/Out",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1910",
+      "locale": "en",
+      "sourceHashAtTranslation": "bde15515488a9947a345f6025fdd68486a6539d6f81b88c38ffe51f32f0d78d5",
+      "status": "translated",
+      "translatedText": "Class Change",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1911",
+      "locale": "en",
+      "sourceHashAtTranslation": "552b77b20445d5df0057861cb394dec71721eaa1322e5b08aca85c4b8a61c828",
+      "status": "translated",
+      "translatedText": "Dismiss",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1912",
+      "locale": "en",
+      "sourceHashAtTranslation": "4661a03f89ffe140c546a11182b1ac7183a25a846944b46ef436815136e32c84",
+      "status": "translated",
+      "translatedText": "S Status",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1913",
+      "locale": "en",
+      "sourceHashAtTranslation": "e1313f1bec91bf1da465d4f7c21e0b7e908a6a278ea743051b509f85c69364f9",
+      "status": "translated",
+      "translatedText": "L Status",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1914",
+      "locale": "en",
+      "sourceHashAtTranslation": "1da5e88c5ac66434accfa9724d0edb39cccf4cc89846747324d3e969225552c6",
+      "status": "translated",
+      "translatedText": "Items",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1915",
+      "locale": "en",
+      "sourceHashAtTranslation": "c7b4cc2a422aa22b725146a3cbe487241e90d9a49bdfeb707acc2fb0b53aa5c0",
+      "status": "translated",
+      "translatedText": "Magic",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1916",
+      "locale": "en",
+      "sourceHashAtTranslation": "a44b2a750d1f6e5a115c1847bcf0d48326f745e57cb15869fee3c8e17423f26e",
+      "status": "translated",
+      "translatedText": "Cannot Change",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1917",
+      "locale": "en",
+      "sourceHashAtTranslation": "d78a2070a3dc14091abf15018ecd97d59be4f6aeb42d6c1a421fdd4a26421067",
+      "status": "translated",
+      "translatedText": "Study",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1918",
+      "locale": "en",
+      "sourceHashAtTranslation": "202e3e15ab3289bbbc890c67246de77128ed8b9c67e1925deb9595751a59e373",
+      "status": "translated",
+      "translatedText": "Back to Menu",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1919",
+      "locale": "en",
+      "sourceHashAtTranslation": "3e22d6b5411dc95b9e3c038a85d5660d5192226d6fe8147900b90fee485d4b50",
+      "status": "translated",
+      "translatedText": "End Lesson",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1920",
+      "locale": "en",
+      "sourceHashAtTranslation": "a7df44109f0bc2264143e3608179794326d2b0358adfbb7715e3c6fc686362db",
+      "status": "translated",
+      "translatedText": "RANK",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1921",
+      "locale": "en",
+      "sourceHashAtTranslation": "8030ba5749e2b7292748878f47b80ceb178d4186e61fb020f71cc79a1ecf45f1",
+      "status": "translated",
+      "translatedText": "Knight Ravness",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1922",
+      "locale": "en",
+      "sourceHashAtTranslation": "9e47b8b45ed7e098abb8922f12a1f48c52efb5a4e8a3224790449cd671bebe32",
+      "status": "translated",
+      "translatedText": "Necromancer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1923",
+      "locale": "en",
+      "sourceHashAtTranslation": "b83476206da3b741404483c4295fd8e4fddc878c35dd5d798bb83b551eeb9f1b",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1924",
+      "locale": "en",
+      "sourceHashAtTranslation": "613c6289196440d8b9c57a42ee018f6583930c842c597983a599f10f0b3d130c",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1925",
+      "locale": "en",
+      "sourceHashAtTranslation": "af61d949214eca28c1c3462dd00bad7e067a7fd36227a13e083957fb887a8ea9",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1926",
+      "locale": "en",
+      "sourceHashAtTranslation": "7e746d90f998086ae519b5afc33223ae51b40f0b23c881fa0910ade77d44bfaa",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1927",
+      "locale": "en",
+      "sourceHashAtTranslation": "a6d51e6f61f0d8fbbff163def5c2b91dda1a3c38267dc2d583bc1354f6701cec",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1928",
+      "locale": "en",
+      "sourceHashAtTranslation": "030a1d86d32ad6dcc167fd7d2ca3ad72c140243f97d8ab50be0b3625c76301d3",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1929",
+      "locale": "en",
+      "sourceHashAtTranslation": "23e0ad73ea0aecbe4f27d228a00e2e580d010ea6b72beb65e0fdb957ce73e511",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1930",
+      "locale": "en",
+      "sourceHashAtTranslation": "7785a09ac03031115911ee5ef1b55c359b5b2ded113e17fd77dec99d55cb8528",
+      "status": "translated",
+      "translatedText": "Status effects are active.",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1931",
+      "locale": "en",
+      "sourceHashAtTranslation": "36b1961e4b3beb8f4bb24a351c08d52d20b7aa3d9005e0c8da2fea95f35cdee1",
+      "status": "translated",
+      "translatedText": "・Incapacitated",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1932",
+      "locale": "en",
+      "sourceHashAtTranslation": "6ca0cd7b35c72d152ebc1c025672807b72085231e3262f1c032faf74e1e9efec",
+      "status": "translated",
+      "translatedText": "・Petrified",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1933",
+      "locale": "en",
+      "sourceHashAtTranslation": "e373dc9f2f5c643cb052e3e657cfe69544ebe13eb952a663136bd616c05addb3",
+      "status": "translated",
+      "translatedText": "・Paralyzed",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1934",
+      "locale": "en",
+      "sourceHashAtTranslation": "023f7843f88da84406244393b17ee825490ad6417506a6b01b495c58c3ca696e",
+      "status": "translated",
+      "translatedText": "・Asleep",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1935",
+      "locale": "en",
+      "sourceHashAtTranslation": "45a111fdbacab20a272ab592afee3363112f30c903c2d55c5ff3c441258e3166",
+      "status": "translated",
+      "translatedText": "・Poisoned",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1936",
+      "locale": "en",
+      "sourceHashAtTranslation": "1898c1fef755c68d2c18e2dcd30ccfea427d3e50ace39468e5d826f820de2a84",
+      "status": "translated",
+      "translatedText": "・Confused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1937",
+      "locale": "en",
+      "sourceHashAtTranslation": "1af587392dfab5e60059ab79b1e9161fc4c031f361814554b4505c39240e73e3",
+      "status": "translated",
+      "translatedText": "・Possessed by dark spirit",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1938",
+      "locale": "en",
+      "sourceHashAtTranslation": "f20335cfab9d3052fd3182523add69f2d2625e04f747d5b19581dd3cade942ed",
+      "status": "translated",
+      "translatedText": "・Slow Move active",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1939",
+      "locale": "en",
+      "sourceHashAtTranslation": "74b7804e0c8899efab9bfb96ca49438fff430f749aaf2c5268d9cdc2986a5f76",
+      "status": "translated",
+      "translatedText": "・Quick Move active",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1940",
+      "locale": "en",
+      "sourceHashAtTranslation": "3715cf9431b22fed99916f265ec7bf2c5522697cad9cc8e97d19a5b2efd4ccb3",
+      "status": "translated",
+      "translatedText": "・Time Stopped",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1941",
+      "locale": "en",
+      "sourceHashAtTranslation": "ea814ca3d820bd37757b21d65c2277c989ceade77efe4b904a03146d3a417a75",
+      "status": "translated",
+      "translatedText": "・Item power boosted",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1942",
+      "locale": "en",
+      "sourceHashAtTranslation": "d3abeaf1378c66d9e8a014b63ef42f107b83492a7bbe12d1636e9047e99edfda",
+      "status": "translated",
+      "translatedText": "・Item power reduced",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1943",
+      "locale": "en",
+      "sourceHashAtTranslation": "0474c8b91b7c4e3d47f461108a22e65da1cec9c88262b8cadc976c04d34c676c",
+      "status": "translated",
+      "translatedText": "Physical",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1944",
+      "locale": "en",
+      "sourceHashAtTranslation": "20ed5a37f9e7af66a2d3b781e6d8818eb1c49ab78d24e1082cb045055cddb383",
+      "status": "translated",
+      "translatedText": "Wind",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1945",
+      "locale": "en",
+      "sourceHashAtTranslation": "b392b59f9fef9fd427a14806bdf95909dbea7af7c884a16ba75f02e60ea888aa",
+      "status": "translated",
+      "translatedText": "Fire",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1946",
+      "locale": "en",
+      "sourceHashAtTranslation": "50ea3f95fe9e34f46638e27fcddfb3d125a9119ee6685b0d5a09a8668433647c",
+      "status": "translated",
+      "translatedText": "Earth",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1947",
+      "locale": "en",
+      "sourceHashAtTranslation": "0e3bfb83b5c014ce185c032f799d1a2bd4c03517b59d12f714eb44e0dc19135a",
+      "status": "translated",
+      "translatedText": "Water",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1948",
+      "locale": "en",
+      "sourceHashAtTranslation": "2725059e6d1ca8027f9063f4c60107c6ceb2e6077eddec019dd3920e02e73bb6",
+      "status": "translated",
+      "translatedText": "Holy",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1949",
+      "locale": "en",
+      "sourceHashAtTranslation": "ce251130f3b7c3f931070f2df832fb6fa25977be5ac79ca4926675b93d3da2a9",
+      "status": "translated",
+      "translatedText": "Dark",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1950",
+      "locale": "en",
+      "sourceHashAtTranslation": "c68bcad56635ad3e9b8c6178b6c14e1a32c036a58bada7209d1d2157901903b4",
+      "status": "translated",
+      "translatedText": "Dragon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1951",
+      "locale": "en",
+      "sourceHashAtTranslation": "c5178396420c69b96a9a6603d6e0d3991e232622f6da119a3cd2f9879c82717f",
+      "status": "translated",
+      "translatedText": "MP Cost",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1952",
+      "locale": "en",
+      "sourceHashAtTranslation": "a5b0dabdccbfe4273a2714ac415428aca969d7bb2b901f477b4e340608d67c69",
+      "status": "translated",
+      "translatedText": "Range",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1953",
+      "locale": "en",
+      "sourceHashAtTranslation": "5888b73823aecf31a89c8bd203e4f37c1d6a75295ac91e0548650c75a980ae67",
+      "status": "translated",
+      "translatedText": "MUSIC_ON",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1954",
+      "locale": "en",
+      "sourceHashAtTranslation": "e993a2b8751495dd2a3bc3ac4c7670bbaf9fab63d1b7d7db5997e9aa0b20e0c6",
+      "status": "translated",
+      "translatedText": "DEL_DATA",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1955",
+      "locale": "en",
+      "sourceHashAtTranslation": "38a8ac33288d0e14ff7f7f07fb7c58f96c830a69443fe90ed24e9c8de4ec2016",
+      "status": "translated",
+      "translatedText": "Palace of the Dead B",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1956",
+      "locale": "en",
+      "sourceHashAtTranslation": "af0ef475c4f2edfc23e5d666e90d117a546ce1f68ac1d85c32a643b50dfd80f6",
+      "status": "translated",
+      "translatedText": "Evaluation",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1957",
+      "locale": "en",
+      "sourceHashAtTranslation": "4977ca17a6a40358c7fe595cd27dcb5a206596c10164b670036b07153a542bca",
+      "status": "translated",
+      "translatedText": "News",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1958",
+      "locale": "en",
+      "sourceHashAtTranslation": "12d6542e9ce2326566c591be56ec2ca5330a40703165ede0848864a89de8913b",
+      "status": "translated",
+      "translatedText": "People",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1959",
+      "locale": "en",
+      "sourceHashAtTranslation": "6d278ff8a2ff134227cfea85496f576828a0e3ed730747d3d7f2032e4cfeb5d9",
+      "status": "translated",
+      "translatedText": "Other",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1960",
+      "locale": "en",
+      "sourceHashAtTranslation": "741a433f4c431e19e4b0edfd7cdfd70b56d1e537c4fbf3a464070feacacc044e",
+      "status": "translated",
+      "translatedText": " M ",
+      "updatedAt": "2026-12-22T12:10:17.395468Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1961",
+      "locale": "en",
+      "sourceHashAtTranslation": "8fb04603d28699a71752d2aab68752e4c65ade1a3d224d7bb058866de1af707a",
+      "status": "translated",
+      "translatedText": "d",
+      "updatedAt": "2026-12-22T12:09:28.877813Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.1962",
+      "locale": "en",
+      "sourceHashAtTranslation": "3a8bf0c238b627ff2177f97e1023e194d6c2ae8f7567a81812aeb3885b598f67",
+      "status": "translated",
+      "translatedText": "Hints",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2378",
+      "locale": "en",
+      "sourceHashAtTranslation": "cbc6b62853fcac4d0a3146151476e57ae6a7fbb122eb08bb610a9b3c2fbb8368",
+      "status": "translated",
+      "translatedText": "≫  1. Cursor Movement",
+      "updatedAt": "2026-12-22T00:12:52.039Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2379",
+      "locale": "en",
+      "sourceHashAtTranslation": "e3fd89235cf781b4f4fcbd4413acb15c231fd5c7505c2330597dd6eca2ee0db3",
+      "status": "translated",
+      "translatedText": "≫  2. Cursor Repeat Speed",
+      "updatedAt": "2026-12-22T00:12:52.047Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2380",
+      "locale": "en",
+      "sourceHashAtTranslation": "01975a125fef6e40c215c97b3426dcbbc6ec244d41bbc96068e48ce6db1e1a39",
+      "status": "translated",
+      "translatedText": "≫  3. Status Display",
+      "updatedAt": "2026-12-22T00:12:52.058Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2381",
+      "locale": "en",
+      "sourceHashAtTranslation": "07402dd7fa3094d9952c4cf3a8f6b4039039ed725b21c74dde7a510a4732343a",
+      "status": "translated",
+      "translatedText": "≫  4. Navigation Messages",
+      "updatedAt": "2026-12-22T00:12:52.067Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2382",
+      "locale": "en",
+      "sourceHashAtTranslation": "71710a95a86999de7a4cafcce786cde1cd34db9cc70e97d5ed7806ee17723fed",
+      "status": "translated",
+      "translatedText": "≫  5. Message Speed",
+      "updatedAt": "2026-12-22T00:12:52.077Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2383",
+      "locale": "en",
+      "sourceHashAtTranslation": "1752dc2d98a2e9e17927ca1dd06bebff409c40a4ec8e0bb785accfe9d54a0b06",
+      "status": "translated",
+      "translatedText": "≫  6. Attack Name Display",
+      "updatedAt": "2026-12-22T00:12:52.088Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2384",
+      "locale": "en",
+      "sourceHashAtTranslation": "05b793882b58b5d0deffdcc5596922ebb95ba1cdb20d8911c5cdd05a30745796",
+      "status": "translated",
+      "translatedText": "≫  7. Effect Messages",
+      "updatedAt": "2026-12-22T00:12:52.097Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2385",
+      "locale": "en",
+      "sourceHashAtTranslation": "82264753c283a44b97563c88fb398e8ab95b8dbd1e92d311ef6856971fefe505",
+      "status": "translated",
+      "translatedText": "≫  8. EXP Gain Messages",
+      "updatedAt": "2026-12-22T00:12:52.109Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2386",
+      "locale": "en",
+      "sourceHashAtTranslation": "0673fcd2766ccbcf59971a61af7f7eb5c4bf6d75c575e2f466e40a5acb9546fc",
+      "status": "translated",
+      "translatedText": "≫  9. Icons and Commands",
+      "updatedAt": "2026-12-22T00:12:52.120Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2387",
+      "locale": "en",
+      "sourceHashAtTranslation": "9cb1531d44a48ac4682edd9cfbb24763dabbf09d33ab9f2b5e68721f4a402a88",
+      "status": "translated",
+      "translatedText": "≫ 10. Sound",
+      "updatedAt": "2026-12-22T00:12:52.130Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2388",
+      "locale": "en",
+      "sourceHashAtTranslation": "0ec0fd0cd0f420fb4882f72ca07137b33370c8497646594c78e959c57b37a9aa",
+      "status": "translated",
+      "translatedText": "≫ 11. L Button Shortcuts",
+      "updatedAt": "2026-12-22T00:12:52.141Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2389",
+      "locale": "en",
+      "sourceHashAtTranslation": "3bc2d160727c54047c320e0bf9bd7616de4dc22431aadc422d10832302b55dcb",
+      "status": "translated",
+      "translatedText": "≫ 12. R Button Shortcuts",
+      "updatedAt": "2026-12-22T00:12:52.152Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2390",
+      "locale": "en",
+      "sourceHashAtTranslation": "c6bb6ca2d00dd3d8c9dc223f6fefa5a288253a0419954b791ed86d9cc745d37a",
+      "status": "translated",
+      "translatedText": "≫ 13. English Shortcuts",
+      "updatedAt": "2026-12-22T00:12:52.160Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2391",
+      "locale": "en",
+      "sourceHashAtTranslation": "83bdbddc4a2578201c97dcfa44812e82f1e56f400c04d0d31992c77b63ecb975",
+      "status": "translated",
+      "translatedText": "≫ 14. Y Button Unit List",
+      "updatedAt": "2026-12-22T00:12:52.169Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2392",
+      "locale": "en",
+      "sourceHashAtTranslation": "47d1a3d79b7a274a26d0f446de6c66cf9da9d87a179cc683404ab28143b6e9fa",
+      "status": "translated",
+      "translatedText": "≫ 15. Reset All Options",
+      "updatedAt": "2026-12-22T00:12:52.178Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2393",
+      "locale": "en",
+      "sourceHashAtTranslation": "f53c51744069a7ba18b6884d3ca1e0b274fb068ea54a3fe59680e21f3e7bbbec",
+      "status": "translated",
+      "translatedText": "≫ 16. BGM (Music)",
+      "updatedAt": "2026-12-22T00:12:52.188Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2394",
+      "locale": "en",
+      "sourceHashAtTranslation": "81dbd7d629a3e4529b026bb29e9e39c7cc0c52f0970fa81f4f354ee99696b88e",
+      "status": "translated",
+      "translatedText": "≫ 17. SE (Sound Effects)",
+      "updatedAt": "2026-12-22T00:12:52.198Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2395",
+      "locale": "en",
+      "sourceHashAtTranslation": "59010adfaf646e0367f989b024db3f77b85d5d7e36878eedd6b1ff300a4586be",
+      "status": "translated",
+      "translatedText": "≫ 18. Ambient Sound",
+      "updatedAt": "2026-12-22T00:12:52.210Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2396",
+      "locale": "en",
+      "sourceHashAtTranslation": "01516656f91525861ea6b5bf4ef8fb150967aa42e86784ea84647ee74f1da80f",
+      "status": "translated",
+      "translatedText": "≫ ON",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2397",
+      "locale": "en",
+      "sourceHashAtTranslation": "8c488103926eb8c2ee4365cefbc836cb57582d75216bf6ffcc6ca2b07c50cafd",
+      "status": "translated",
+      "translatedText": "≫ OFF",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2398",
+      "locale": "en",
+      "sourceHashAtTranslation": "61ab7a842d1647cd1e3e2d9db4e24876649e72a0604865915407dd2d47a81409",
+      "status": "translated",
+      "translatedText": "≫ Type A",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2399",
+      "locale": "en",
+      "sourceHashAtTranslation": "b7ff108331e312de71bc754733a7013c0390a92b4c4d8b4ebafd7a72d1f65060",
+      "status": "translated",
+      "translatedText": "≫ Type B",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2400",
+      "locale": "en",
+      "sourceHashAtTranslation": "9c9b136848f90985467159d19116b6f5ec50e9f373c7735749e0424e599c68d4",
+      "status": "translated",
+      "translatedText": "≫ Type C",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2401",
+      "locale": "en",
+      "sourceHashAtTranslation": "f228fad7e228a026006b9b5115945e8b3e1b2c91e40160a26ef598fb02fdd667",
+      "status": "translated",
+      "translatedText": "≫ Type D",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2402",
+      "locale": "en",
+      "sourceHashAtTranslation": "327e3cc7d5c2e6b67f28c54ebc016eacff4a832cf9839080f1054ebadb9e67c8",
+      "status": "translated",
+      "translatedText": "≫ Fast",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2403",
+      "locale": "en",
+      "sourceHashAtTranslation": "45280ca6ed64b08b236d6d6ef91ec1bb0c088db84362567ce44da36fb4fd80af",
+      "status": "translated",
+      "translatedText": "≫ Normal",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2404",
+      "locale": "en",
+      "sourceHashAtTranslation": "37c2082379bd15e5367172370712e9ddb63ae60874b07d2f5238fc5bdfcc9d07",
+      "status": "translated",
+      "translatedText": "≫ Slow",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2405",
+      "locale": "en",
+      "sourceHashAtTranslation": "c0cdf31324c14f12364b0d58a89660cc027c816f7789ea7afbb1bc898fe59fc6",
+      "status": "translated",
+      "translatedText": "≫ Wide",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2406",
+      "locale": "en",
+      "sourceHashAtTranslation": "6c07e27eb7d0d41e094f00351806d8ffef68f25df9123a1a6e9f485803e367e8",
+      "status": "translated",
+      "translatedText": "≫ Stereo",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2407",
+      "locale": "en",
+      "sourceHashAtTranslation": "96185b42b9896d87e18734e95b0b2a09f107f8874c6f1c7608646e0cdd45988c",
+      "status": "translated",
+      "translatedText": "≫ Mono",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2408",
+      "locale": "en",
+      "sourceHashAtTranslation": "6988361304cd1d4c3c50f8acdb5ea9d2fded6a50b01acf3b02144808b8bcced8",
+      "status": "translated",
+      "translatedText": "≫ Custom",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2409",
+      "locale": "en",
+      "sourceHashAtTranslation": "68e0eff7b03440d9bcb0a505bfbe1b1444c7d4c628ede78dd465f158d4831068",
+      "status": "translated",
+      "translatedText": "≫ Default",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2410",
+      "locale": "en",
+      "sourceHashAtTranslation": "0e489fca34179b43d6f6bebe13b1f2eac1358dc7945fa6684f41fce876c98e0d",
+      "status": "translated",
+      "translatedText": "≫ Japanese",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2411",
+      "locale": "en",
+      "sourceHashAtTranslation": "22d30a556ef88b67e952aaf6ef088a09c108edeff775daad883a93ebaa200268",
+      "status": "translated",
+      "translatedText": "≫ English",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2412",
+      "locale": "en",
+      "sourceHashAtTranslation": "8529d08ff6c14fad183ccd7364ebeae5e6d32c44e39b61c61950587fe4832ca8",
+      "status": "translated",
+      "translatedText": "≫ DEBUG",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2413",
+      "locale": "en",
+      "sourceHashAtTranslation": "36b492d3a64ddf11ef6bf2e658424cfb1ef6649a613ba5c853ab18a79f39b4c7",
+      "status": "translated",
+      "translatedText": " ON  ",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2414",
+      "locale": "en",
+      "sourceHashAtTranslation": "7bfa6992800fde4f2524bfea4df20655b3849d693ae156b2e8ec217bb7b4a4b0",
+      "status": "translated",
+      "translatedText": " OFF ",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2415",
+      "locale": "en",
+      "sourceHashAtTranslation": "024382cc1ede561948cb644cec8f81c6791535abce841ce05471d9ee10137dac",
+      "status": "translated",
+      "translatedText": "Type A",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2416",
+      "locale": "en",
+      "sourceHashAtTranslation": "76e89ba7c32bfc8735769da70323d9eb6166632539b95f301ad16168829af500",
+      "status": "translated",
+      "translatedText": "Type B",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2417",
+      "locale": "en",
+      "sourceHashAtTranslation": "51c327f368a9be2d3cbb6b39130720497a3d855385b41f460f65233bb5545e5d",
+      "status": "translated",
+      "translatedText": "Type C",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2418",
+      "locale": "en",
+      "sourceHashAtTranslation": "7ffe0eb837508d403f1a28f459185a3e851a67feb6df3f3ec8aa42a36fe63195",
+      "status": "translated",
+      "translatedText": "Type D",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2419",
+      "locale": "en",
+      "sourceHashAtTranslation": "7c1cc79a51398bb1fc07a57883e3ea01efb355aee275c780925a0fecbadd7045",
+      "status": "translated",
+      "translatedText": "Fast",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2420",
+      "locale": "en",
+      "sourceHashAtTranslation": "87acda029f9d7b11afbce08691e208733eb809ea5158919f2118adc6ce72a28b",
+      "status": "translated",
+      "translatedText": "Normal",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2421",
+      "locale": "en",
+      "sourceHashAtTranslation": "40c1d2baa06cb3123b4ba6d65d7f2f22f01e68c1e57f2364400d6c1577fda150",
+      "status": "translated",
+      "translatedText": "Slow",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2422",
+      "locale": "en",
+      "sourceHashAtTranslation": "220c1040fa139862b3cd6b5c3e65eed2df6938996926416a696840d290eef404",
+      "status": "translated",
+      "translatedText": "Wide",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2423",
+      "locale": "en",
+      "sourceHashAtTranslation": "953fd4c9270fa3ddedc75f729a4ef578bfe57d2e5f5e3ffcb6a8532b8667e7bb",
+      "status": "translated",
+      "translatedText": "Stereo",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2424",
+      "locale": "en",
+      "sourceHashAtTranslation": "01c7a242c1f24cfb22efd6b3f4b7bd4e2b28c37127f0083d00aa6721a59f64a7",
+      "status": "translated",
+      "translatedText": "Mono",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2425",
+      "locale": "en",
+      "sourceHashAtTranslation": "315042d3ff9a185074b1b803946b5a6364eefea038f7fd365b26d2d9bc7ba680",
+      "status": "translated",
+      "translatedText": "Custom",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2426",
+      "locale": "en",
+      "sourceHashAtTranslation": "04d17a5062d98788cecd638acd3de3d8498158a91bbfadb27f98cfb68f4cb1a5",
+      "status": "translated",
+      "translatedText": "Default",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2427",
+      "locale": "en",
+      "sourceHashAtTranslation": "d3b38c8e345dce9aa3a058f2770ee643e298553f5312b104887d61fdbcb50ec5",
+      "status": "translated",
+      "translatedText": "Japanese",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2428",
+      "locale": "en",
+      "sourceHashAtTranslation": "6955e475f113cd7b2805858e205d5654f1cf6df1adeaaf10c07fbf9c7cfa5d3b",
+      "status": "translated",
+      "translatedText": "English",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2429",
+      "locale": "en",
+      "sourceHashAtTranslation": "4636a9ed1035d93ab9bf5c0edaa2c5ced3f25c89565d537c57b252c6c0fa56ab",
+      "status": "translated",
+      "translatedText": "DEBUG",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2430",
+      "locale": "en",
+      "sourceHashAtTranslation": "7bea64356201d06e831673fc60e66a26fdcaedec8ef466f63967102423d89b0c",
+      "status": "translated",
+      "translatedText": "Overture Deluxe",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2431",
+      "locale": "en",
+      "sourceHashAtTranslation": "a87efa605d40c1b723a10ef8faf6344ef96e549d47528927e78a10eef9b22aed",
+      "status": "translated",
+      "translatedText": "Uncertain Future",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2432",
+      "locale": "en",
+      "sourceHashAtTranslation": "351e234e90760459ba2f5b508fc247b92c0709a1916ee32216c86ad86cceb4bc",
+      "status": "translated",
+      "translatedText": "Fortune Geezer 2",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2433",
+      "locale": "en",
+      "sourceHashAtTranslation": "f3ed1b2f0ff3f39665373aeffbda7898d813d5221f7592cb051767b2dbd98cb0",
+      "status": "translated",
+      "translatedText": "Only Scary at First",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2434",
+      "locale": "en",
+      "sourceHashAtTranslation": "329b514a4ade35784db9b9e92621afa8cfe9b88b099e9902bd2b7be24929214a",
+      "status": "translated",
+      "translatedText": "Big Sister",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2435",
+      "locale": "en",
+      "sourceHashAtTranslation": "b0aebad975e6dd5be2aae783b161eba1569cc9d84b2fc2aa691bbcd4b6674afa",
+      "status": "translated",
+      "translatedText": "Go! Do It! March",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2436",
+      "locale": "en",
+      "sourceHashAtTranslation": "49cd4226e748845b26ddb17283c0997a575cf5d77079a3db538626ee6c55bef5",
+      "status": "translated",
+      "translatedText": "Smirking Geezer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2437",
+      "locale": "en",
+      "sourceHashAtTranslation": "9b9bcf223db055e4a8519550a6e404a822712962c365ceb8311f42bcd7191660",
+      "status": "translated",
+      "translatedText": "Oh Ho Ho",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2438",
+      "locale": "en",
+      "sourceHashAtTranslation": "79bcd2f564d059cd2b255f60fb6242268b062f68a5e368079dfb2b8e480989f6",
+      "status": "translated",
+      "translatedText": "Totally Safe!",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2439",
+      "locale": "en",
+      "sourceHashAtTranslation": "78a34c5739833885ec6646af2ca0ecd5d8803ee3bb4388e1bcf38515619ca214",
+      "status": "translated",
+      "translatedText": "Stop It Already",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2440",
+      "locale": "en",
+      "sourceHashAtTranslation": "c9ceacae0a214d659101973a591345c6366febb394e1b3b5c570e650921cf650",
+      "status": "translated",
+      "translatedText": "Sigh~ Slump",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2441",
+      "locale": "en",
+      "sourceHashAtTranslation": "d699f93427db0e31e8d198d96f889d9b25adbee566f2624833efa9c8162a010c",
+      "status": "translated",
+      "translatedText": "Avilla Henya",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2442",
+      "locale": "en",
+      "sourceHashAtTranslation": "377c8fcaa737317e7675d917ba4539606c3cbef6ac0aa5c09d591aec74a4dd3f",
+      "status": "translated",
+      "translatedText": "Palace Dance",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2443",
+      "locale": "en",
+      "sourceHashAtTranslation": "e9390307d8b02b83dc3b2349fd71c825981fdfa8d2f19e8e0a816c55d853f311",
+      "status": "translated",
+      "translatedText": "Flute Demon King",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2444",
+      "locale": "en",
+      "sourceHashAtTranslation": "3421eb8101b2c84947f9a57cf985b182ce64d2d3569db51c2bbbde7f4a6e95da",
+      "status": "translated",
+      "translatedText": "Various Reasons",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2445",
+      "locale": "en",
+      "sourceHashAtTranslation": "4d19650404bb9b70c855b0582a53d2ae91913929181c6d8843a2271a632ab871",
+      "status": "translated",
+      "translatedText": "Too Scared for the Toilet",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2446",
+      "locale": "en",
+      "sourceHashAtTranslation": "94b9c0565435460e27f15f93774c255f38ea122ea99cf41d5829cb8c1ac34c0d",
+      "status": "translated",
+      "translatedText": "Sure Is Cold",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2447",
+      "locale": "en",
+      "sourceHashAtTranslation": "0b9990bc28c34af133fea953522362aaee6b3f19cb35429988195a98e4a84bc7",
+      "status": "translated",
+      "translatedText": "Drunk Driving",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2448",
+      "locale": "en",
+      "sourceHashAtTranslation": "f0790e790fd2c1ba49e2ee9302401f3e780e1a27aa1ac7836a20e1b4c45857f3",
+      "status": "translated",
+      "translatedText": "Tacole (Silent G)",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2449",
+      "locale": "en",
+      "sourceHashAtTranslation": "987537674442ec248a1f451199cead2cb140a1f45acf5fdb551511775e762ddb",
+      "status": "translated",
+      "translatedText": "Kiso Woodsman Song",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2450",
+      "locale": "en",
+      "sourceHashAtTranslation": "d04894c5781a066b1d9f51ef52ecb3235601c3c14dc1a9f6926df0ff22e4c4fa",
+      "status": "translated",
+      "translatedText": "Aerial Ondo",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2451",
+      "locale": "en",
+      "sourceHashAtTranslation": "563e9d449944c3bcecb0c95220df11864cb04f5580a4d65221261dd107df7d33",
+      "status": "translated",
+      "translatedText": "Brave Front",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2452",
+      "locale": "en",
+      "sourceHashAtTranslation": "9046e25967235cebcac9362912c4234ec264946fd9cd8bfe30472bb5d9fbe756",
+      "status": "translated",
+      "translatedText": "Beyond Max Brightness",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2453",
+      "locale": "en",
+      "sourceHashAtTranslation": "3ca7b615196a39a1f2f00f116600e7c448e5dd62d90eece440159f0494e58ea5",
+      "status": "translated",
+      "translatedText": "Only Scary at First, Boss",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2454",
+      "locale": "en",
+      "sourceHashAtTranslation": "7a26a31b0070b26a7fc1e1c129cd6b7e49da7f275438388ad2ec417319e097a5",
+      "status": "translated",
+      "translatedText": "Broo, Please Do Not Dieee",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2455",
+      "locale": "en",
+      "sourceHashAtTranslation": "7c0e78c987b5348863d876bca98d9a23fdb52e82443c2c475bea6dc1e14372a6",
+      "status": "translated",
+      "translatedText": "Science Special Squad",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2456",
+      "locale": "en",
+      "sourceHashAtTranslation": "a48c6411b40b9d293bab4a983fe497c7c029bbdac188e54521435d5307532bd7",
+      "status": "translated",
+      "translatedText": "Time Limit, 15 Min",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2457",
+      "locale": "en",
+      "sourceHashAtTranslation": "7a77a9582b1ddc3ffd898da6c257bb7bfdbe71720c0d707d987721226d97b43f",
+      "status": "translated",
+      "translatedText": "Fermented Lady (Big Sis)",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2458",
+      "locale": "en",
+      "sourceHashAtTranslation": "8d5436b426ad734722381e2f3a1544dcf9ed90a038d9c730c09d4f3dfa79fcbf",
+      "status": "translated",
+      "translatedText": "Partisan in Action",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2459",
+      "locale": "en",
+      "sourceHashAtTranslation": "b25a8466203c2a126e17a51dd300d071f428cfabbb03adfd902ba31a64642e2d",
+      "status": "translated",
+      "translatedText": "Go Get Them",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2460",
+      "locale": "en",
+      "sourceHashAtTranslation": "c9b8dc8c4c26896619a240746bedb26e7a5110a796899b58bbd8dff339a1adef",
+      "status": "translated",
+      "translatedText": "Night March",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2461",
+      "locale": "en",
+      "sourceHashAtTranslation": "d52aa38850c73383da03d54d2fc8949235f32daead0466bd42fb650aad86d39f",
+      "status": "translated",
+      "translatedText": "Finders Keepers",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2462",
+      "locale": "en",
+      "sourceHashAtTranslation": "281f86550cabbfd54b5f7f34d8a42ea24e3d1e7f81f0434ce9b675a29b9c1af0",
+      "status": "translated",
+      "translatedText": "Do Not Cry!! Be a Man",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2463",
+      "locale": "en",
+      "sourceHashAtTranslation": "dfa81bcb5d235c26218e9f1789c8f7621337d5dc15d1432fafdf1f3011b9f9b3",
+      "status": "translated",
+      "translatedText": "Evil Scheme",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2464",
+      "locale": "en",
+      "sourceHashAtTranslation": "939a733dd1626ec15ababe13b7f3b6278ccc3276ff73a02b98ad5d32f3a0496d",
+      "status": "translated",
+      "translatedText": "Partisan in a Meeting",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2465",
+      "locale": "en",
+      "sourceHashAtTranslation": "c725aaa6e4a844f00c394aef579e10f710898e675c4ab1a52949f345e9d4a270",
+      "status": "translated",
+      "translatedText": "Filarhh",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2466",
+      "locale": "en",
+      "sourceHashAtTranslation": "e1855fdde3042df960ba5f3b0bdad504e4e299f10c7afd027258f63e054adedb",
+      "status": "translated",
+      "translatedText": "Bizarre Murder",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2467",
+      "locale": "en",
+      "sourceHashAtTranslation": "60e4bb978dbe4478077b1cc26e19f8e394be9679aac97f2e678caa4ba29a7639",
+      "status": "translated",
+      "translatedText": "Today Is Friday",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2468",
+      "locale": "en",
+      "sourceHashAtTranslation": "1e45b1e788e760fed76d53c1f2b25dc215cf86fee4f8a2cfc25efd7245ce3134",
+      "status": "translated",
+      "translatedText": "Death Report",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2469",
+      "locale": "en",
+      "sourceHashAtTranslation": "c6ebab141eafdc302848015c2730b7de847c9afdd6c251bb44d8bfa8b1aeedf4",
+      "status": "translated",
+      "translatedText": "Death Witnessed",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2470",
+      "locale": "en",
+      "sourceHashAtTranslation": "3cbcc3e4b82646aa1bcd35b12ed0c90d6818fe28a20434fc8e97b230cf26d7f1",
+      "status": "translated",
+      "translatedText": "Enough Is Enough!",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2471",
+      "locale": "en",
+      "sourceHashAtTranslation": "5f0a01dbd8a02488143996c79c5b88af6bdbeafb5ed4738df65fb75053d5cc59",
+      "status": "translated",
+      "translatedText": "Zoning Out on the Beach",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2472",
+      "locale": "en",
+      "sourceHashAtTranslation": "02de4dfd178118ba7d7ae6708a5e8a21e2be4562ae5aa96f225069fac11ce480",
+      "status": "translated",
+      "translatedText": "Geezer Ascends",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2473",
+      "locale": "en",
+      "sourceHashAtTranslation": "bd84ba0e4e0136cc003d423d341310ffc2184b87e0a1c2f60222d11ed9906d8a",
+      "status": "translated",
+      "translatedText": "Queen of 2-Chome",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2474",
+      "locale": "en",
+      "sourceHashAtTranslation": "8d90f513b18e55987ca33d8c0f22f0f40dd159471b40051c66aee01e870a00ee",
+      "status": "translated",
+      "translatedText": "Bright Weekend",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2475",
+      "locale": "en",
+      "sourceHashAtTranslation": "bdfab700968fc5daf6cdc23d628b0c0af64b22b2858b1f13fc0eb92f9636da0f",
+      "status": "translated",
+      "translatedText": "♪",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2476",
+      "locale": "en",
+      "sourceHashAtTranslation": "c91800e78ecf4ed5e17f1845f469cc20ea8ffbfab0c93ee4277d4eb5f04e95eb",
+      "status": "translated",
+      "translatedText": "REZON",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2477",
+      "locale": "en",
+      "sourceHashAtTranslation": "030ee9c44d92e719f8f7652fdd9e2f71a05a4b9b4be35f27fc7467ced72ce9b3",
+      "status": "translated",
+      "translatedText": "YmoH.S",
+      "updatedAt": "2026-12-22T00:12:52.218Z",
+      "updatedBy": "manual"
+    },
+    {
+      "entryId": "menus.bank06.2478",
+      "locale": "en",
+      "sourceHashAtTranslation": "b2a73bcc20f389bdd42c755f879b76e31ae7e37177f48091df0dd915faffd1b7",
+      "status": "translated",
+      "translatedText": "Do You Really Want to See?",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2479",
+      "locale": "en",
+      "sourceHashAtTranslation": "eb1866af1f75d9b117416a449ff1d1f9a19ad2b23ac36eedf2d49c88e2d77e84",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2480",
+      "locale": "en",
+      "sourceHashAtTranslation": "f3cd9dace0f35b724012202ecc4b0cdfdd2fe8f128e9ba29c0181d382801eece",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2481",
+      "locale": "en",
+      "sourceHashAtTranslation": "00acc714f4ad8f6864ff6714602bb98c85722da614df2c02508edf62374e60b9",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2482",
+      "locale": "en",
+      "sourceHashAtTranslation": "01154755baa9551cec45c28a1e2fb864029e83ee1cc5b6de4740289c39c03095",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2483",
+      "locale": "en",
+      "sourceHashAtTranslation": "228da2b5839c2975f936d60eb72b4892d778f583c750ba2e7372c73f7916c224",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2484",
+      "locale": "en",
+      "sourceHashAtTranslation": "bacaa34d437d4b40ed077ca07b0556c3922984e8fd5c71a2eeccf71e15fc3123",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2485",
+      "locale": "en",
+      "sourceHashAtTranslation": "94e1a7f3da2a8d425d6f2a8826ece74b76d31882865914b08d46476442eaa461",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2486",
+      "locale": "en",
+      "sourceHashAtTranslation": "30d5d1f02dab1f523d3774e5716372743b2f649ccd153b7bab6a9ddea4577348",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2487",
+      "locale": "en",
+      "sourceHashAtTranslation": "d100e8ebf9cc8c4b4a4b682bb79fd4d3b4fd8993704333c2ed43bde40ffe01c4",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2488",
+      "locale": "en",
+      "sourceHashAtTranslation": "5dc71c498587d9bba7390311e4c1a789aef1e1f399e4485d45298d07ef971e42",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2489",
+      "locale": "en",
+      "sourceHashAtTranslation": "29355a712e2bda9980a2e64f5cf077f6ecd214700334601f14aa7beb1031f11b",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2490",
+      "locale": "en",
+      "sourceHashAtTranslation": "ff200705c987f49234dbd036038dd2e75d5cd08c475f7777ce6e2ca0a9defff3",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2491",
+      "locale": "en",
+      "sourceHashAtTranslation": "a007d7798b631c203adee118cae371ef91af519de5ee64d1c77e7e73373403d9",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2492",
+      "locale": "en",
+      "sourceHashAtTranslation": "dc88517840cb58653744b84e4edc82d36422efed013170424d92a02fda5cbd6a",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2493",
+      "locale": "en",
+      "sourceHashAtTranslation": "30a029d82e06f4792166c61fecb4eb55dc198b72665e6d6cd63aff8877d82273",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2494",
+      "locale": "en",
+      "sourceHashAtTranslation": "c90b34f5dab85f407eaa36976f8726cca0ef826de90a1e8fbee8a414be5146f1",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2495",
+      "locale": "en",
+      "sourceHashAtTranslation": "2290d16e10fc2565d6def4da8f527c8ee2076dabaeb9f7508f027bdc1d726592",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2496",
+      "locale": "en",
+      "sourceHashAtTranslation": "1242f92144907159a26b33748a424edf161afdf09d0e795768e504854f7e734f",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2497",
+      "locale": "en",
+      "sourceHashAtTranslation": "0c143a381e4544bf82a44ef724aca37dd58fa9b030a2699c3cbc4338c6994874",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2498",
+      "locale": "en",
+      "sourceHashAtTranslation": "938e000d0746f68c47f8a52f4b37f6532614f82092c75b367b6ab01e0e4a2bf2",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2499",
+      "locale": "en",
+      "sourceHashAtTranslation": "80e8708d8cfde1ff2541eb77149ec0cdc1b83027212a15b3dd9b872fc19fcfbc",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2500",
+      "locale": "en",
+      "sourceHashAtTranslation": "c3463561a478d2f9bed050cbce300772d8ca3409c04a2057bc19d562447be9f0",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2501",
+      "locale": "en",
+      "sourceHashAtTranslation": "9e1a6c45ae791e1eb5f0d4f64805414d8646ba828601cf9833a0f4b5a20144d4",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2502",
+      "locale": "en",
+      "sourceHashAtTranslation": "936f5e37b27733a54af35a8b436450cf56dfa96059ce468fd870af3d91cab1d5",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2503",
+      "locale": "en",
+      "sourceHashAtTranslation": "58528422fc9b173ff6c30a4e76b746897f85faae977ed71f32c0f717195e6c8c",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2504",
+      "locale": "en",
+      "sourceHashAtTranslation": "817c0b361adcfffdab2a387a82957353bb5e9ea40ed2bdf74d787e269e2fc8b8",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2505",
+      "locale": "en",
+      "sourceHashAtTranslation": "c88831b984959d285fc4048d41d7bbc65f5f4e776b969c345d8e1b64b8c5d701",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2506",
+      "locale": "en",
+      "sourceHashAtTranslation": "9572d0afd8838f864310d6fcba633c9190f17d8846d7ee63a048b1f701877013",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2507",
+      "locale": "en",
+      "sourceHashAtTranslation": "fffd9d61628ee00f831bfeccc323ae48a29d9e837a97041ab430c25321bcbc9b",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2508",
+      "locale": "en",
+      "sourceHashAtTranslation": "325c32ccb1c5478e230bb674048cfc42b936d64c729150942fb0c4ea183581db",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "menus.bank06.2509",
+      "locale": "en",
+      "sourceHashAtTranslation": "c56402777e815670e55ffc20a78cf457469a4c9e0e2661391bcda7c1bac08e4e",
+      "status": "translated",
+      "translatedText": "Unused",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    }
+  ],
+  "locale": "en",
+  "schemaVersion": 1
+}

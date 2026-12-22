@@ -84,8 +84,33 @@ describe.skipIf(!hasRealLocalArtifacts)(
       expect(byId.get('classes.cv2.00cf')?.origin).toBe('mod_cv2');
       expect(byId.get('items.cv2.00d9')?.sourceText).toBe('『名誉』のカード');
       expect(byId.get('skills_sp.cv2.0096')?.sourceText).toBe('属性変化');
+      // Compressed Mode 4 menus, prompts & CV2 extended help
+      expect(byId.get('menus.a3.0000')?.sourceText).toBe(
+        '[10]　はい\n[11]　いいえ[12][15]',
+      );
+      expect(byId.get('menus.a3.0044')?.sourceText).toBe(
+        '[10]　プレイする前に\n[10]　ゲームをはじめる[12][15]',
+      );
+      expect(byId.get('messages.a3.0138')?.sourceText).toContain(
+        '名前を入力してください。',
+      );
+      expect(byId.get('help_text.cv2_class.0000')?.origin).toBe('mod_cv2');
+      expect(byId.get('help_text.cv2_class.0000')?.sourceText).toContain(
+        'パラディンは騎士道を極めた者のみが得られる',
+      );
+      // Newly unlocked $A3:8000 [981..5621] story prologue, oracle, and Chapter 1 dialogue
+      expect(extracted.entries.length).toBeGreaterThan(8000);
+      expect(byId.get('events.a3.0981')?.sourceText).toBe(
+        'オベロ海に浮かぶヴァレリア島…。',
+      );
+      expect(byId.get('dialogue.a3.1208')?.sourceText).toContain(
+        'フィラーハの娘。',
+      );
+      expect(byId.get('dialogue.a3.1214')?.sourceText).toBe(
+        '『…汝の誕生日を我等に示せ。',
+      );
 
-      // Insert real translations into real CV2 ROM, recalculate LoROM checksum, verify BPS patch & re-extraction
+      // Insert real translations into real CV2 ROM (Bank $06, CV2 fixed-stride, AND Mode 4 compressed!), recalculate LoROM checksum, verify BPS patch & re-extraction
       const inserter = new ToCv2InsertionAdapter();
       const inserted = inserter.insert({
         cv2RomBytes: cv2Rom,
@@ -95,6 +120,14 @@ describe.skipIf(!hasRealLocalArtifacts)(
             translatedText: 'Soldier',
           },
           { source: byId.get('classes.cv2.00cf')!, translatedText: 'Paladin' },
+          {
+            source: byId.get('menus.a3.0044')!,
+            translatedText: '[10] Before Playing\n[10] Start Game[12][15]',
+          },
+          {
+            source: byId.get('help_text.cv2_class.0000')!,
+            translatedText: 'Paladin: Holy Knight of Valeria.',
+          },
         ],
       });
       const compiled = recalculateSnesLoRomChecksum(inserted.romBytes);
@@ -113,6 +146,12 @@ describe.skipIf(!hasRealLocalArtifacts)(
         'Ｓｏｌｄｉｅｒ',
       );
       expect(reById.get('classes.cv2.00cf')?.sourceText).toBe('Ｐａｌａｄｉｎ');
+      expect(reById.get('menus.a3.0044')?.sourceText).toBe(
+        '[10]　Ｂｅｆｏｒｅ　Ｐｌａｙｉｎｇ\n[10]　Ｓｔａｒｔ　Ｇａｍｅ[12][15]',
+      );
+      expect(reById.get('help_text.cv2_class.0000')?.sourceText).toBe(
+        'Ｐａｌａｄｉｎ：　Ｈｏｌｙ　Ｋｎｉｇｈｔ　ｏｆ　Ｖａｌｅｒｉａ．',
+      );
     });
   },
 );

@@ -1,0 +1,208 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "createdAt": {
+      "format": "date-time",
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$",
+      "type": "string"
+    },
+    "defaultLocale": {
+      "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$",
+      "type": "string"
+    },
+    "externalApps": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "argsTemplate": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "executablePath": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "name": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": ["id", "name", "executablePath", "argsTemplate"],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "locales": {
+      "items": {
+        "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$",
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "name": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schemaVersion": {
+      "const": 1,
+      "type": "number"
+    },
+    "sourceFiles": {
+      "additionalProperties": false,
+      "properties": {
+        "baseRom": {
+          "additionalProperties": false,
+          "properties": {
+            "hasSmcHeader": {
+              "type": "boolean"
+            },
+            "path": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "romVersion": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "sha256": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "sizeBytes": {
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991,
+              "type": "integer"
+            },
+            "verified": {
+              "type": "boolean"
+            },
+            "verifiedAt": {
+              "format": "date-time",
+              "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "path",
+            "sha256",
+            "sizeBytes",
+            "hasSmcHeader",
+            "romVersion",
+            "verified",
+            "verifiedAt"
+          ],
+          "type": "object"
+        },
+        "modDirectoryPath": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "modPatch": {
+          "additionalProperties": false,
+          "properties": {
+            "modVersion": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "path": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "sha256": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "sizeBytes": {
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991,
+              "type": "integer"
+            },
+            "verified": {
+              "type": "boolean"
+            },
+            "verifiedAt": {
+              "format": "date-time",
+              "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "path",
+            "sha256",
+            "sizeBytes",
+            "modVersion",
+            "verified",
+            "verifiedAt"
+          ],
+          "type": "object"
+        }
+      },
+      "type": "object"
+    },
+    "targetGame": {
+      "additionalProperties": false,
+      "properties": {
+        "game": {
+          "const": "Tactics Ogre (SNES v1.2)",
+          "type": "string"
+        },
+        "mod": {
+          "const": "Chronicle Valkyria 1.66 (TO_CV2_v166)",
+          "type": "string"
+        }
+      },
+      "required": ["game", "mod"],
+      "type": "object"
+    },
+    "toolConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "patchFormats": {
+          "items": {
+            "enum": ["bps", "ips"],
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "patchTargetMode": {
+          "enum": ["cv2_patched_rom", "clean_base_rom"],
+          "type": "string"
+        }
+      },
+      "required": ["patchFormats", "patchTargetMode"],
+      "type": "object"
+    },
+    "updatedAt": {
+      "format": "date-time",
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "createdAt",
+    "updatedAt",
+    "targetGame",
+    "sourceFiles",
+    "locales",
+    "defaultLocale",
+    "externalApps",
+    "toolConfig"
+  ],
+  "type": "object"
+}

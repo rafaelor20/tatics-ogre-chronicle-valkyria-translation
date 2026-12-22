@@ -9,6 +9,12 @@
     "docs/**",
     "source/**",
     "builds/**",
+    "extracted/**",
+    "translations/**",
+    "metadata/**",
+    "schemas/**",
+    "patches/**",
+    "project.json",
     "out/**",
     ".vite/**"
   ]

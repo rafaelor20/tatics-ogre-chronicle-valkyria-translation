@@ -22,6 +22,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
+    "test:emu": "python3 scripts/emu_runner.py",
+    "test:emu:compare": "python3 scripts/emu_compare.py",
     "check": "npm run typecheck && npm run lint && npm test"
   },
   "devDependencies": {

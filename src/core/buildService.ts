@@ -22,6 +22,7 @@ import {
   BuildManifestSchema,
   CURRENT_SCHEMA_VERSION,
   ExtractedCategoryFileSchema,
+  TextCategorySchema,
   TranslationCategoryFileSchema,
   type BuildManifest,
   type PatchFormat,
@@ -252,11 +253,14 @@ export async function runProjectBuild(
     }
   }
 
+  const validCategoryFiles = new Set(
+    TextCategorySchema.options.map((cat) => `${cat}.json`),
+  );
   const transFiles = (
     await listJsonFiles(
       resolveSafeProjectPath(resolvedRoot, `translations/${input.locale}`),
     )
-  ).filter((name) => name !== 'locale.json');
+  ).filter((name) => validCategoryFiles.has(name));
 
   const insertionRecords: InsertionRecord[] = [];
   const snapshotLines: string[] = [];

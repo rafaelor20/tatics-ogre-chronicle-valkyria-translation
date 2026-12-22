@@ -1,0 +1,44 @@
+{
+  "createdAt": "2026-12-21T23:29:54.927Z",
+  "defaultLocale": "en",
+  "externalApps": [
+    {
+      "argsTemplate": ["{file}"],
+      "executablePath": "/usr/bin/code",
+      "id": "vs-code",
+      "name": "vs code"
+    }
+  ],
+  "id": "79bc8dd4-a4a0-4354-b01a-8e19e1c09c94",
+  "locales": ["en"],
+  "name": "Tactics Ogre CV2 Localization",
+  "schemaVersion": 1,
+  "sourceFiles": {
+    "baseRom": {
+      "hasSmcHeader": false,
+      "path": "/home/rafael/Documentos/Projetos/tatics-ogre-chronicle-valkyria-translation/source/original-rom/Tactics Ogre - Let Us Cling Together (J) (V1.2).sfc",
+      "romVersion": "J v1.2 (unheadered)",
+      "sha256": "e5f123142d3239da71be8cee1891f92b8074dea8324186562c5ff3144fa76cd3",
+      "sizeBytes": 3145728,
+      "verified": true,
+      "verifiedAt": "2026-12-21T23:30:53.701Z"
+    },
+    "modPatch": {
+      "modVersion": "TO_CV2_v166",
+      "path": "/home/rafael/Documentos/Projetos/tatics-ogre-chronicle-valkyria-translation/source/mod/TO_CV2_v166/TO_CV2_v166.ips",
+      "sha256": "8b44f3dc3597626074f389477721aa0fc6cab3103e48f4ac19c94b0c9c5c0c0d",
+      "sizeBytes": 1500666,
+      "verified": true,
+      "verifiedAt": "2026-12-21T23:31:14.255Z"
+    }
+  },
+  "targetGame": {
+    "game": "Tactics Ogre (SNES v1.2)",
+    "mod": "Chronicle Valkyria 1.66 (TO_CV2_v166)"
+  },
+  "toolConfig": {
+    "patchFormats": ["bps"],
+    "patchTargetMode": "cv2_patched_rom"
+  },
+  "updatedAt": "2026-12-21T23:31:18.186Z"
+}

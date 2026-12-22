@@ -1,0 +1,16 @@
+{
+  "buildId": "20261222-124410-en",
+  "createdAt": "2026-12-22T12:44:10.821Z",
+  "expectedBaseSha256": "2b4194eaafdead4ce992f4838d0af72cb679a884318e999988848171895cbd5b",
+  "expectedOutputSha256": "9bf221f02c211303241fb5883cd1e3efec9bcdf9b2a3d23d626812ce5f33995c",
+  "locale": "en",
+  "patchTargetMode": "cv2_patched_rom",
+  "patches": [
+    {
+      "format": "bps",
+      "path": "patches/tactics-ogre-cv2-en-20261222-124410-en.bps",
+      "sha256": "67410e41d103e2bc419703b393032a0611c80d8425b0fc6ad7d46ab45f9e4e15"
+    }
+  ],
+  "schemaVersion": 1
+}

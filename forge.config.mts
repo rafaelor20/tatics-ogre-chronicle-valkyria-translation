@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import type { ForgeConfig } from '@electron-forge/shared-types';
 import { MakerSquirrel } from '@electron-forge/maker-squirrel';
 import { MakerZIP } from '@electron-forge/maker-zip';
@@ -7,17 +9,38 @@ import { VitePlugin } from '@electron-forge/plugin-vite';
 import { FusesPlugin } from '@electron-forge/plugin-fuses';
 import { FuseV1Options, FuseVersion } from '@electron/fuses';
 
+function hasExecutableOnPath(binary: string): boolean {
+  const pathEnv = process.env.PATH ?? '';
+  for (const dir of pathEnv.split(path.delimiter)) {
+    if (!dir) continue;
+    try {
+      fs.accessSync(path.join(dir, binary), fs.constants.X_OK);
+      return true;
+    } catch {
+      // Not in this PATH entry
+    }
+  }
+  return false;
+}
+
+const makers = [
+  new MakerSquirrel({}),
+  new MakerZIP({}, ['win32', 'linux', 'darwin']),
+  ...(process.platform !== 'linux' || hasExecutableOnPath('rpmbuild')
+    ? [new MakerRpm({})]
+    : []),
+  ...(process.platform !== 'linux' ||
+  (hasExecutableOnPath('dpkg') && hasExecutableOnPath('fakeroot'))
+    ? [new MakerDeb({})]
+    : []),
+];
+
 const config: ForgeConfig = {
   packagerConfig: {
     asar: true,
   },
   rebuildConfig: {},
-  makers: [
-    new MakerSquirrel({}),
-    new MakerZIP({}, ['win32', 'linux', 'darwin']),
-    new MakerRpm({}),
-    new MakerDeb({}),
-  ],
+  makers,
   plugins: [
     new VitePlugin({
       // `build` can specify multiple entry builds, which can be Main process, Preload scripts, Worker process, etc.

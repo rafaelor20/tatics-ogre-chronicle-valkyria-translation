@@ -84,3 +84,33 @@ Inspected directly from `TOCV2_Tool.ini`, `02_ROM&RAMアドレス.txt`, `書き�
    - `src/preload/` — Minimal secure `contextBridge` API (`contextIsolation: true`, `nodeIntegration: false`, `sandbox: true`)
    - `src/renderer/` — React + Vite desktop UI components and workflow views
    - `tests/` — Vitest unit, adapter, filesystem-sync, and React component tests (synthetic fixtures only; zero copyrighted ROMs)
+
+## 4. Verified Mode 4 LZSS Compression, `$A3:8000`, and Safe `< 0xF0` Compact Latin Hook
+
+Verified directly against 65816 machine code in `Tactics Ogre (J) (V1.2).sfc` and `TO_CV2_v166.ips`:
+
+- **Mode 4 Static-Dictionary LZSS Decompressor (`$81:F79F` -> `$81:F860`):**
+  - Static dictionary lives at **`$A1:D400` (`PC 0x10D400`)**: byte 0 = `0x04` (mode 4), byte 1 = `0x03` (`lenBits = 3`), followed by 8,192 bytes of fixed dictionary data at `$A1:D402` (`PC 0x10D402`).
+  - Compressed stream header: 16-bit LE `uncompressedLength`, followed by MSB-first flag bytes:
+    - **Bit `1`**: literal byte copied directly from stream.
+    - **Bit `0`**: 2-byte static dictionary reference `(b0, b1)` -> `length = (b0 >> 5) + 3` (`3..10` bytes), `dictOffset = ((b0 & 0x1F) << 8) | b1` (`0..8191` into `$A1:D402`).
+  - **32 KiB SNES LoROM bank boundary constraint:** `$81:F860` advances source pointer with 16-bit `INX` inside a single data bank (`DBR`), so relocated compressed streams written into `$34A400–$368000` / `$32AA0E–$340000` MUST NEVER cross a 32 KiB bank boundary (`$xx:FFFF -> $(xx+1):8000`).
+- **Master Compressed Text Table (`$A3:8000`, `PC 0x118000`):**
+  - 3-byte little-endian FastROM LoROM pointers `(lo, hi, bank)`.
+  - Indices `0..194`: System menus (including `[0044]` `"Before Playing / Start Game"` 2nd menu), confirmations (`[0000]` Yes/No, battle confirmations), Name Entry (`[0138]..[0140]`), Birthday (`[0153]`), Knight Order (`[0154]`), Save/Load/Copy/Erase/TurboFile (`[0131]..[0184]`), Music Mode (`[0172]`), and opening/ending narration (`[0033]..[0038]`, `[0048]..[0065]`).
+  - Indices `195..921`: Vanilla/CV2-modified item, spell, skill, class, menu, config, and battle command help descriptions.
+  - Indices `922..980`: Shopkeeper and Deneb shop dialogue.
+  - Indices `981..5621`: Story prologue, tutorial dialogue, Warren Report, and main story cutscenes (deferred).
+- **CV2 Extended Compressed Help Tables (same Mode 4 decompressor & `$A1:D400` dictionary):**
+  - `$300C20`: 47 extended class help descriptions (`0..46`).
+  - `$31A0A3`: 36 extended item help descriptions (`0..38`, skipping `00:0000`).
+  - `$39E200`: 99 extended class-change (CC) help descriptions (`0..100`, skipping `00:0000`).
+- **65816 Script Text Interpreter Control Codes (`$81:BCD5`, `$81:F63E`, jump table `$81:F666`):**
+  - `0x00`: string terminator.
+  - `0x01..0x0F`: 2-byte character/kanji/icon prefix.
+  - `0x16`: 1-byte newline (`\n`).
+  - `0x10, 0x11, 0x12, 0x13, 0x15, 0x19`: 1-byte UI/choice/wait control codes.
+  - `0x14, 0x18, 0x1A, 0x1B, 0x1C, 0x1D, 0x1E, 0x1F`: 2-byte control codes (e.g., `18 0D` = protagonist, `18 0E` = knight order, `14 xx` = text speed).
+  - `0xF0..0xFF`: 2-byte recursive Bank `$06` word reference (`index = ((b0 - 0xF0) << 8) | b1`) looked up via `$8C:C0C7`.
+- **Safe `< 0xF0` Single-Byte Compact Latin Hook (`$81:C8BC` -> `$E3:C100`):**
+  - Because `$81:BCD5` and `$81:F654` recursively treat bytes `>= 0xF0` as Bank `$06` word pointers, the single-byte Latin hook is strictly constrained to the 20 verified unused bytes **`0xDC..0xEF`** (`e, a, r, o, i, n, t, l, s, h, d, u, c, m, g, y, S, B, C, p`), verified unused across both Bank `$06` and all 5,622 valid `$A3:8000` compressed entries. This leaves 683 bytes free in Bank `$06`, fits all 149 CV2 fixed-stride slots with 0 overflows, and prevents recursive `CMP #$F0` corruption inside compressed menus and help text.

@@ -1,0 +1,2563 @@
+{
+  "category": "classes",
+  "entries": [
+    {
+      "entryId": "classes.bank06.1204",
+      "locale": "en",
+      "sourceHashAtTranslation": "b50cc73bc6f4da433f52ad6b0e8654c4e90c52a6e8fc5f0adbcef64d278c10c1",
+      "status": "translated",
+      "translatedText": "Soldier",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1205",
+      "locale": "en",
+      "sourceHashAtTranslation": "7ba6fc00f86bae5d41e3af30b80fa0f6504ee917a9dce9cba747ab4a1e4a5953",
+      "status": "translated",
+      "translatedText": "Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1206",
+      "locale": "en",
+      "sourceHashAtTranslation": "45d90c87469613e66259076d048b213c718be306206a6b8c9ef83b33e5084ce6",
+      "status": "translated",
+      "translatedText": "Berserker",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1207",
+      "locale": "en",
+      "sourceHashAtTranslation": "337060a2ca328b9db946acd05151bd705ff7ff24a9e4815403a5105fd47c74be",
+      "status": "translated",
+      "translatedText": "Terror Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1208",
+      "locale": "en",
+      "sourceHashAtTranslation": "604ff74d29e2e148d0b5d171e2e987e7e8c298b07538c59d102352f6cb371595",
+      "status": "translated",
+      "translatedText": "Swordmaster",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1209",
+      "locale": "en",
+      "sourceHashAtTranslation": "6b4c6459a0c0dfba1295ea6017bccc00b57747298ca9a796b00e37bceae8e1dc",
+      "status": "translated",
+      "translatedText": "Dragoon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1210",
+      "locale": "en",
+      "sourceHashAtTranslation": "6170a1eab9c1b90da667bed1595d789f72684af1b2a7980696696efddc621265",
+      "status": "translated",
+      "translatedText": "Ninja",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1211",
+      "locale": "en",
+      "sourceHashAtTranslation": "a85e2f1576fcb8085aea1e9132fc05de7355c936227faca092f7c67342122ba0",
+      "status": "translated",
+      "translatedText": "Beast Tamer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1212",
+      "locale": "en",
+      "sourceHashAtTranslation": "292c92f595b3245306b3d76e0b2c7e280d38f9a17a5929657bd01aa02b008ea3",
+      "status": "translated",
+      "translatedText": "Wizard",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1213",
+      "locale": "en",
+      "sourceHashAtTranslation": "126244c2d099a26fd0d9d377305a8fc24f3e2d5de920247c06c34ddc2961b986",
+      "status": "translated",
+      "translatedText": "Enchanter",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1214",
+      "locale": "en",
+      "sourceHashAtTranslation": "5f85645285e06a51d642eae3d8270bf3e16b17a988d438c9b2db97c3738162dd",
+      "status": "translated",
+      "translatedText": "Exorcist",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1215",
+      "locale": "en",
+      "sourceHashAtTranslation": "ea10bf1926a6eea7f66615bbd92ee63318e26ead9a1b99072edb03bcf5908803",
+      "status": "translated",
+      "translatedText": "Lich",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1216",
+      "locale": "en",
+      "sourceHashAtTranslation": "722422c5a1e28c211d2bad88fe223fee6bb04b12fb8538af72e819da0623c0b1",
+      "status": "translated",
+      "translatedText": "Gunner",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1217",
+      "locale": "en",
+      "sourceHashAtTranslation": "f9096d5e92236dac79ee6822793eb0fc725e2afe011918932966f446ac2d1479",
+      "status": "translated",
+      "translatedText": "Amazon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1218",
+      "locale": "en",
+      "sourceHashAtTranslation": "fad62f53eb9f3528ec3b8fd4f60b2f9273dd1de155ad7b3359da7641a51c003d",
+      "status": "translated",
+      "translatedText": "Valkyrie",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1219",
+      "locale": "en",
+      "sourceHashAtTranslation": "d1929b41eacf7b915aa8e6189ff6ab672b0a6e402961c067e8ff474d4dbffb74",
+      "status": "translated",
+      "translatedText": "Archer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1220",
+      "locale": "en",
+      "sourceHashAtTranslation": "750c89832da67592e4f35b10af2d10e647ef07c03b29c84a9cdee91b41e46769",
+      "status": "translated",
+      "translatedText": "Dragon Tamer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1221",
+      "locale": "en",
+      "sourceHashAtTranslation": "549c9c97eb2fbb8c6dcf592f94c50fb1ff04e87cfcb3169587c92532f5ba0e22",
+      "status": "translated",
+      "translatedText": "Siren",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1222",
+      "locale": "en",
+      "sourceHashAtTranslation": "44d3a358c4b0ed6f8eea957a771b8b5b233e129cfadf94d31c6416aaf05e0cc9",
+      "status": "translated",
+      "translatedText": "Witch",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1223",
+      "locale": "en",
+      "sourceHashAtTranslation": "7f0b5593cc0839675c7ae1a238403330d9d8e06470a1d96d4c1549a227e78730",
+      "status": "translated",
+      "translatedText": "Cleric",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1224",
+      "locale": "en",
+      "sourceHashAtTranslation": "70f7b751348e56895c513d00f52fc345617cb4529e73672773921b938dfaaaae",
+      "status": "translated",
+      "translatedText": "Priest",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1225",
+      "locale": "en",
+      "sourceHashAtTranslation": "5c1427a377bf460615fb8b2491b6b0d34a9802e139644cac190018831f4dc4e2",
+      "status": "translated",
+      "translatedText": "Angel Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1226",
+      "locale": "en",
+      "sourceHashAtTranslation": "1007b28928b5c5356dd36656fcc2d4e9924d86e65560825a601524276cedc043",
+      "status": "translated",
+      "translatedText": "Fairy",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1227",
+      "locale": "en",
+      "sourceHashAtTranslation": "4070dc66635934e9061bf05a357f7a94759394d670cc3b756e8290a396392772",
+      "status": "translated",
+      "translatedText": "Gremlin",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1228",
+      "locale": "en",
+      "sourceHashAtTranslation": "5b40b9d1e67fb6c2f7413b2ea793ad04c37f7a0bbcc3462fb458fb47aa5d6113",
+      "status": "translated",
+      "translatedText": "Hawkman",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1229",
+      "locale": "en",
+      "sourceHashAtTranslation": "48675c3d3ac8b7df27b5b459044ae6a2219bf31a015c6f49afab7f82553d1346",
+      "status": "translated",
+      "translatedText": "Lizardman",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1230",
+      "locale": "en",
+      "sourceHashAtTranslation": "5a54b96b553f5ffb01afdc8972c8dc67754b5cb5dc88d5ee6b7521f16d10f872",
+      "status": "translated",
+      "translatedText": "Pumpkinhead",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1231",
+      "locale": "en",
+      "sourceHashAtTranslation": "1765bdfaeed6c12ff0d3906ff442fd343215cec3582cdacd6501a45066e505e5",
+      "status": "translated",
+      "translatedText": "Skeleton",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1232",
+      "locale": "en",
+      "sourceHashAtTranslation": "9b306b9872a13ab6a272d6f802e24ee4de5a1e096d4b77a1dc1140e9f0f33dff",
+      "status": "translated",
+      "translatedText": "Ghost",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1233",
+      "locale": "en",
+      "sourceHashAtTranslation": "98aa6887f5959efc7ec1c37d58ad922f2aa43c11378d7698c7bc3350e965d57a",
+      "status": "translated",
+      "translatedText": "Temple Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1234",
+      "locale": "en",
+      "sourceHashAtTranslation": "ea96ac57850c60a8a0c9de9926ae73291c51468d21579aeafa153a6d6d7beb11",
+      "status": "translated",
+      "translatedText": "Thunder Dragon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1235",
+      "locale": "en",
+      "sourceHashAtTranslation": "9258d089795a872eb199641a7c806edb0337ddc826beec50d79d0ee8af002b50",
+      "status": "translated",
+      "translatedText": "Red Dragon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1236",
+      "locale": "en",
+      "sourceHashAtTranslation": "b5fbb45c360331d848011eead8da23def0f49fb15d1fb94a1671d76f2d775157",
+      "status": "translated",
+      "translatedText": "Earth Dragon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1237",
+      "locale": "en",
+      "sourceHashAtTranslation": "0c99acc22e5921dc93ceec349090ed64b2dbab812aea5cd5f68096f0a3678311",
+      "status": "translated",
+      "translatedText": "Blue Dragon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1238",
+      "locale": "en",
+      "sourceHashAtTranslation": "496d2baa005feb93f0e9387de36c925980b6b2a173ea9699d25b2a4dffdb2379",
+      "status": "translated",
+      "translatedText": "White Dragon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1239",
+      "locale": "en",
+      "sourceHashAtTranslation": "98fb57e461cecbd3ffd41e8eba36d7e401189f9a9c2e3ad9d2831933f7807236",
+      "status": "translated",
+      "translatedText": "Bahamut",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1240",
+      "locale": "en",
+      "sourceHashAtTranslation": "e8516055f54179534f65b896e1b10fa7c49704ca592491b23f6ec747139b20bc",
+      "status": "translated",
+      "translatedText": "Black Dragon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1241",
+      "locale": "en",
+      "sourceHashAtTranslation": "4a5184162104c7de333fc447933e292dcaa1a531ce59db347748428e22924635",
+      "status": "translated",
+      "translatedText": "Tiamat",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1242",
+      "locale": "en",
+      "sourceHashAtTranslation": "3bf1eac4082553f5192402321c92f6410cce56d2ebeb91bae0647f4d39f19840",
+      "status": "translated",
+      "translatedText": "Gryphon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1243",
+      "locale": "en",
+      "sourceHashAtTranslation": "8cc14ae66ed1a1ed130305f313b34b3be417e4d4399c2639e6cf7f3344aa8fc9",
+      "status": "translated",
+      "translatedText": "Cockatrice",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1244",
+      "locale": "en",
+      "sourceHashAtTranslation": "5107249b21cabfa97b132351f9ee15c601eb5bb6d6f25a2e74f1051eff131aec",
+      "status": "translated",
+      "translatedText": "Octopus",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1245",
+      "locale": "en",
+      "sourceHashAtTranslation": "84dc8d5baf280cf591db1debac2c0aa2dbf274091da9d8c3c0fca71464863e88",
+      "status": "translated",
+      "translatedText": "Octopus",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1246",
+      "locale": "en",
+      "sourceHashAtTranslation": "c481e47db4fce37ca2a7a58a671f785cd169dbf31e5d5a751f325fb2008b75cc",
+      "status": "translated",
+      "translatedText": "Golem",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1247",
+      "locale": "en",
+      "sourceHashAtTranslation": "5c4cfb10e429ea7b60f3b087fa8d76df9c8d1af06f93a8adfe2bd0f9039ec9f1",
+      "status": "translated",
+      "translatedText": "Hydra",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1248",
+      "locale": "en",
+      "sourceHashAtTranslation": "17bffa3d3b23b6a3ec794e7dc7394b650f2ae80c196f4333f634b5dfa9e3b865",
+      "status": "translated",
+      "translatedText": "Cyclops",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1249",
+      "locale": "en",
+      "sourceHashAtTranslation": "a36ad27879f4f912baa21caed4d9504912ca47c21562d7485772d850bfe07db0",
+      "status": "translated",
+      "translatedText": "Gorgon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1250",
+      "locale": "en",
+      "sourceHashAtTranslation": "bcea96ae0f2d4006c328e99cd618aa371e145c15c4d0f38e191872a4dffc5ed4",
+      "status": "translated",
+      "translatedText": "Goblin",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1251",
+      "locale": "en",
+      "sourceHashAtTranslation": "7e433179c7cd44a0021a351bd2253e752f5e2ae27e87ec41edfae649ad6b5e1f",
+      "status": "translated",
+      "translatedText": "Beast Master",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1252",
+      "locale": "en",
+      "sourceHashAtTranslation": "a7dd004c11d1aaf22b1e7cc49824a7bf11ba066521b6f14e4f3bf8e761288894",
+      "status": "translated",
+      "translatedText": "Wicce",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1253",
+      "locale": "en",
+      "sourceHashAtTranslation": "dba9f1536c8cb85f48948d469c651502a6acd5cab19779aba90810b3791de129",
+      "status": "translated",
+      "translatedText": "Denim",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1254",
+      "locale": "en",
+      "sourceHashAtTranslation": "5c3cc7cc75999d9d44efbf387ae82209863eb3fc0ab0ac29552cc603acefe916",
+      "status": "translated",
+      "translatedText": "Lord",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1255",
+      "locale": "en",
+      "sourceHashAtTranslation": "3042f5d204e341bd1eecf4fafecb35663935f73e52694a8215e33c96639601bf",
+      "status": "translated",
+      "translatedText": "Soldier",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1256",
+      "locale": "en",
+      "sourceHashAtTranslation": "20edd0e9c814df757f69802e82c6a037cadca3e78518ce9d5760d29da2b8b4ea",
+      "status": "translated",
+      "translatedText": "High Priest",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1257",
+      "locale": "en",
+      "sourceHashAtTranslation": "c7a6c7b55dbfe01a97d0132843105693bc573f5df1752febcb76d182a057d5f8",
+      "status": "translated",
+      "translatedText": "Dark Priest",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1258",
+      "locale": "en",
+      "sourceHashAtTranslation": "1bba3c4a4095ec2035f7d2cf7ef476b52c7542d426d1eba6517d906f024b713e",
+      "status": "translated",
+      "translatedText": "Princess",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1259",
+      "locale": "en",
+      "sourceHashAtTranslation": "7e9a1348d756710858e7f6883a6dc551f75de2f28e89f756d839ab8c31905737",
+      "status": "translated",
+      "translatedText": "Paladin",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1260",
+      "locale": "en",
+      "sourceHashAtTranslation": "3eb6a43c713b610ccf6029bbd5e9c262fce0eaee384e4905ba3dc3d2023a1976",
+      "status": "translated",
+      "translatedText": "Lordmancer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1261",
+      "locale": "en",
+      "sourceHashAtTranslation": "b4b12be8c68ec121483e515a6aa918ec415fa9c23c0b3cb3e14ceae2dda27744",
+      "status": "translated",
+      "translatedText": "Vartan",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1262",
+      "locale": "en",
+      "sourceHashAtTranslation": "e31caa73c9a9fb64ee0175cbc3ceaa76ee5232e850b4786d4106447fb63df1ef",
+      "status": "translated",
+      "translatedText": "White Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1263",
+      "locale": "en",
+      "sourceHashAtTranslation": "ba0efa4fec8ea10e299757a909d49737bb5a3e518be81e54e1fd51fa75b2baab",
+      "status": "translated",
+      "translatedText": "White Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1264",
+      "locale": "en",
+      "sourceHashAtTranslation": "4536182aea4662e192bef09c39cbb431f551a29745e4fd9f0ab307f7c3599021",
+      "status": "translated",
+      "translatedText": "Shaman",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1265",
+      "locale": "en",
+      "sourceHashAtTranslation": "d84c8a507577c177375432f088ebbef94ee27314b7ac0aeaade53dfc0f1e2b4a",
+      "status": "translated",
+      "translatedText": "Shaman",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1266",
+      "locale": "en",
+      "sourceHashAtTranslation": "bee8dc5f8f1b14371339a76c16b72deeee575983be8a8847f191c76b4173b842",
+      "status": "translated",
+      "translatedText": "Shaman",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1267",
+      "locale": "en",
+      "sourceHashAtTranslation": "599982b7513945b845360fb0feb7d30d62ef4fc818d62022f48163d9752fa638",
+      "status": "translated",
+      "translatedText": "Shaman",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1268",
+      "locale": "en",
+      "sourceHashAtTranslation": "6566170f72bef3ce13ccbbc96d7db8f53fcee06eb4466a687f884b598e3e0543",
+      "status": "translated",
+      "translatedText": "Death Templar",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1269",
+      "locale": "en",
+      "sourceHashAtTranslation": "712968a8fd2dd0ae496cc44012d87a24eaf9544d536d6b0b59977f7ada2f3a85",
+      "status": "translated",
+      "translatedText": "Bishop",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1270",
+      "locale": "en",
+      "sourceHashAtTranslation": "585b429d86b5fcf7e7a32d6f89250d60ebd095843515c9c2dbfdd623fdb74c2f",
+      "status": "translated",
+      "translatedText": "Dark Element",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1271",
+      "locale": "en",
+      "sourceHashAtTranslation": "79588fd93c62c7d88908c2672c33f676819291a9dc8a6f5f81a48b4b60763152",
+      "status": "translated",
+      "translatedText": "Temple Command",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1272",
+      "locale": "en",
+      "sourceHashAtTranslation": "b53e2a88d7a8a9c67ee8df09976bb82ac48b9afb56b58cb6c738f7432bb76d3d",
+      "status": "translated",
+      "translatedText": "Temple Command",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1273",
+      "locale": "en",
+      "sourceHashAtTranslation": "0bffff208c258a2c4e61f2f2281806d5d9546d013411a6651c54c20ee6956569",
+      "status": "translated",
+      "translatedText": "Temple Command",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1274",
+      "locale": "en",
+      "sourceHashAtTranslation": "fc30d17d1d42850fc85c4092c174201e705096de0bba9621deb1c4636a2c9894",
+      "status": "translated",
+      "translatedText": "Temple Command",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1275",
+      "locale": "en",
+      "sourceHashAtTranslation": "d5ee5dd77032dff404f824852a876072670cb8567b6bf7158d9fccdd8204e9df",
+      "status": "translated",
+      "translatedText": "Temple Command",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1276",
+      "locale": "en",
+      "sourceHashAtTranslation": "f045471784f0ddefac8691f4e0d5f7a80a1f9cbfedbaf5d422c2a8554bdf06cd",
+      "status": "translated",
+      "translatedText": "Temple Command",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1277",
+      "locale": "en",
+      "sourceHashAtTranslation": "ee149379b00647e8e5aa55a7f63ba8268dbf8d5159038b60498c910799ba9bab",
+      "status": "translated",
+      "translatedText": "Temple Command",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1278",
+      "locale": "en",
+      "sourceHashAtTranslation": "ea37486ecb7cd02ca381d5897108374578961993cb755c571baf39e66cc3980a",
+      "status": "translated",
+      "translatedText": "Superior Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1279",
+      "locale": "en",
+      "sourceHashAtTranslation": "0a8ccfca256cce87d7596ff2a1d41220dcf5d06e5fe6d40979fb977a1bf6ca90",
+      "status": "translated",
+      "translatedText": "Amazon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1280",
+      "locale": "en",
+      "sourceHashAtTranslation": "d210203ecd145484a27f2e63bfa4712e18f460b77d23ba9237f1f23fa69fd5f5",
+      "status": "translated",
+      "translatedText": "Valkyrie",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1281",
+      "locale": "en",
+      "sourceHashAtTranslation": "9faf5bd3ece2b503a2aa3c495bf962c78cdba9414124fa41f947b13a2c170008",
+      "status": "translated",
+      "translatedText": "Siren",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1282",
+      "locale": "en",
+      "sourceHashAtTranslation": "fa66965785c5126c0e4983ce277f30fbb1d0e1c798e242f094df31c6e1e24965",
+      "status": "translated",
+      "translatedText": "Priest",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1283",
+      "locale": "en",
+      "sourceHashAtTranslation": "1be93ac61c855389eb5f8e406a9023aba8c0546f07cc5b73aa1c2e7807d472a0",
+      "status": "translated",
+      "translatedText": "Exorcist",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1284",
+      "locale": "en",
+      "sourceHashAtTranslation": "5f226a06d0b4adad6d44925f82482eecddd8e9e9b04fdf3c5f5d89a671cd0dcb",
+      "status": "translated",
+      "translatedText": "Sword Saint",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1285",
+      "locale": "en",
+      "sourceHashAtTranslation": "9f4cf0a50116c29a3670185fd35c230dc1bd5df7b9659ac4ce295715e64a2f33",
+      "status": "translated",
+      "translatedText": "Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1286",
+      "locale": "en",
+      "sourceHashAtTranslation": "45694753c7c1ca405f2fe9756fd73600bb735376a0ceef33d22679e38733befc",
+      "status": "translated",
+      "translatedText": "Wizard",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1287",
+      "locale": "en",
+      "sourceHashAtTranslation": "26a7a85b09323298b75d5aa02b54cb31d3b9d618fe699d316173de1bd8b8f4cb",
+      "status": "translated",
+      "translatedText": "Archer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1288",
+      "locale": "en",
+      "sourceHashAtTranslation": "71527194154a52a8c142c50e9b5c3a91082c4d636fae1dd3faaa5e4c7375e459",
+      "status": "translated",
+      "translatedText": "Dragon Tamer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1289",
+      "locale": "en",
+      "sourceHashAtTranslation": "a4ef236198ed83bafab8043314ecb1acdf77b1bca15f9d00967c54647b644813",
+      "status": "translated",
+      "translatedText": "Dragoon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1290",
+      "locale": "en",
+      "sourceHashAtTranslation": "8a38ced5b440199adadf5dd2f4cdc40331ce0a28290a1ac6a3cdccc0e8b42aaf",
+      "status": "translated",
+      "translatedText": "Berserker",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1291",
+      "locale": "en",
+      "sourceHashAtTranslation": "f1213d766d292e921b508f64acd4539b6a9fba955cc93096449dc134b1b1c400",
+      "status": "translated",
+      "translatedText": "Terror Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1292",
+      "locale": "en",
+      "sourceHashAtTranslation": "eea07c5eb1f385b8966c07c18273c173349ac99d4d6f13ff18d3f3aef25fa0ad",
+      "status": "translated",
+      "translatedText": "Priest",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1293",
+      "locale": "en",
+      "sourceHashAtTranslation": "20408b5c6d997f2ec7384454308db8981ee94280f0ed1debfb43f08af096b19a",
+      "status": "translated",
+      "translatedText": "Warlock",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1294",
+      "locale": "en",
+      "sourceHashAtTranslation": "2a81dcabd549ba6eee7376c6ae5c816f47355c386f2a0baeb257b05f73aaf341",
+      "status": "translated",
+      "translatedText": "Swordmaster",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1295",
+      "locale": "en",
+      "sourceHashAtTranslation": "3359c361c3e5ec0f2147c10f2bc726fe3b9b012a0c965849f305eb836dc1cc4b",
+      "status": "translated",
+      "translatedText": "Superior Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1296",
+      "locale": "en",
+      "sourceHashAtTranslation": "d014e34593b0cc0e874d783badb0cd79972ad48bea4066d0b720134ee572fc56",
+      "status": "translated",
+      "translatedText": "Necromancer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1297",
+      "locale": "en",
+      "sourceHashAtTranslation": "63cb6262290d72962768ad5f103d98cdd7ca2f3268a249e6a21fd3dde02847e1",
+      "status": "translated",
+      "translatedText": "Daemon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1298",
+      "locale": "en",
+      "sourceHashAtTranslation": "0809f29660f93d7b32df409aa24a35037dd28d7afa919ebb09867322b4267d49",
+      "status": "translated",
+      "translatedText": "Venefic",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1299",
+      "locale": "en",
+      "sourceHashAtTranslation": "5da8b3c3338c57d9ad0ec2cfc093924becb9b7efc64a96e94f0660f98820a482",
+      "status": "translated",
+      "translatedText": "Theurgist",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1300",
+      "locale": "en",
+      "sourceHashAtTranslation": "ad6e266d9f739f3100645367d170f4c5b5ee1c1969076ec242b857f13cdfeb44",
+      "status": "translated",
+      "translatedText": "Ninja",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1301",
+      "locale": "en",
+      "sourceHashAtTranslation": "ec949a96dbd706bd650a2456f7392934031b70cac9033af2014f11ae56a22fc4",
+      "status": "translated",
+      "translatedText": "Summoner",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1302",
+      "locale": "en",
+      "sourceHashAtTranslation": "21e7f2b1b54a6a74add27933b797781194f3bdbe448246f7b7d9e42c1a30db1e",
+      "status": "translated",
+      "translatedText": "Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1303",
+      "locale": "en",
+      "sourceHashAtTranslation": "ee013bb46bb744ca0e21484b64aa2433f83e869011528c4bbacae40c60d10c01",
+      "status": "translated",
+      "translatedText": "Sorcerer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1304",
+      "locale": "en",
+      "sourceHashAtTranslation": "56727f2d1d5e5263bd0ca876a0f8d14ef4e4c2c1118bde709571fcfb3796c4ae",
+      "status": "translated",
+      "translatedText": "Sorcerer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1305",
+      "locale": "en",
+      "sourceHashAtTranslation": "6d1d989b62a4c18c466d7e275546b5c9ae9b5ed6f1c3be02e73564414de15994",
+      "status": "translated",
+      "translatedText": "Summoner",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1306",
+      "locale": "en",
+      "sourceHashAtTranslation": "cf26a93e71236ecc84c75e13e49ad86f7742a56c8d8f22b58d30ce8c0d44a855",
+      "status": "translated",
+      "translatedText": "Death Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1307",
+      "locale": "en",
+      "sourceHashAtTranslation": "75d7f75ddf27b8005d38c78ab53c0f61ef74e0f350041d07effb3df11919e23d",
+      "status": "translated",
+      "translatedText": "Death Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1308",
+      "locale": "en",
+      "sourceHashAtTranslation": "74fc23edd772558cacb67f85db4d8cef64563d4d2fad8908a476865a83e72d3d",
+      "status": "translated",
+      "translatedText": "Death Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1309",
+      "locale": "en",
+      "sourceHashAtTranslation": "4c22f1908dc70bdd70471287781ad10c99c1ce4cba370f2b8292d42cb5721449",
+      "status": "translated",
+      "translatedText": "Lich",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1310",
+      "locale": "en",
+      "sourceHashAtTranslation": "362212798fab9c5c59891c5e992b92d76b006ff20e3f356d78703000c2c24af3",
+      "status": "translated",
+      "translatedText": "Warrior",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1311",
+      "locale": "en",
+      "sourceHashAtTranslation": "a0563edef74715243ac9c693ce7d5fd3338d27a7e22e8fc35e9a7ef95d1f8140",
+      "status": "translated",
+      "translatedText": "Beast Master",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1312",
+      "locale": "en",
+      "sourceHashAtTranslation": "423f403423a568d462596f0c7ee89c27088be42fd69547b0e1991ebcad8c2e8b",
+      "status": "translated",
+      "translatedText": "Guardian",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1313",
+      "locale": "en",
+      "sourceHashAtTranslation": "b6bae24e76f142d0b34854b834a6f3a5e90e461dc53fd3be9e8c9a8e6b763630",
+      "status": "translated",
+      "translatedText": "Guardian",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1314",
+      "locale": "en",
+      "sourceHashAtTranslation": "2fa2047d2f5675cdb7e85d0dd6af3f34cb18ea111092a733782354e256c5ae03",
+      "status": "translated",
+      "translatedText": "Guardian",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1315",
+      "locale": "en",
+      "sourceHashAtTranslation": "5df04b243c5a94d772508724b6f703dd67ff5214f4afd92129257724d5381b27",
+      "status": "translated",
+      "translatedText": "Guardian",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1316",
+      "locale": "en",
+      "sourceHashAtTranslation": "80f2c57839d61a0011cc596d6906cee84036d5bcd619e465ff5d1164f2079f10",
+      "status": "translated",
+      "translatedText": "Gavial",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1317",
+      "locale": "en",
+      "sourceHashAtTranslation": "8bd47b5d8b37d3b9da0973cf8eab59f310bda9ad4d24731e38635dac01c15753",
+      "status": "translated",
+      "translatedText": "Relics Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1318",
+      "locale": "en",
+      "sourceHashAtTranslation": "7a5265a4c826421d379af4815e2e930d5e43185a2bd7ed3e3c96f97893c0c750",
+      "status": "translated",
+      "translatedText": "Dark Stalker",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1319",
+      "locale": "en",
+      "sourceHashAtTranslation": "e2932bd473c70cffabb7ec8b2d714517326768e73f213a88975987b7f3e6f00c",
+      "status": "translated",
+      "translatedText": "Dark Dragon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1320",
+      "locale": "en",
+      "sourceHashAtTranslation": "be16fd2370e0307ddf5b447cbabc7ff5d1a7e90d1b0c2fea9ece490027fd5dbd",
+      "status": "translated",
+      "translatedText": "Dark Eye",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1321",
+      "locale": "en",
+      "sourceHashAtTranslation": "b4474693bee70b23dea529882ebd254fd2aaf0b3ac1ea9e7db8025bcb96f53c2",
+      "status": "translated",
+      "translatedText": "Dark Wing",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1322",
+      "locale": "en",
+      "sourceHashAtTranslation": "17641c14d9c2acec30f674f54342ea1aebe01ae153ce0b76b66b67e0193ce965",
+      "status": "translated",
+      "translatedText": "Opinicus",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1323",
+      "locale": "en",
+      "sourceHashAtTranslation": "f5ed38acec52e621083444146b14a7295e7e471ec0e5cf4c8d0d99ef16f037c4",
+      "status": "translated",
+      "translatedText": "Iron Golem",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1324",
+      "locale": "en",
+      "sourceHashAtTranslation": "ad382a821b1b57be3b105a93ce42feba1cf7248fec8fd64ee967c278027564c3",
+      "status": "translated",
+      "translatedText": "Raven",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1325",
+      "locale": "en",
+      "sourceHashAtTranslation": "989855e1dbae47c36f2bf390df6185d68a77acb6e14abc2574c8e0ad1db0e6ec",
+      "status": "translated",
+      "translatedText": "Death Bahamut",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1326",
+      "locale": "en",
+      "sourceHashAtTranslation": "b0de52b0f795f1e637e976f6c45bf295f489866ff72c7ff29da93179b254a457",
+      "status": "translated",
+      "translatedText": "Lucifer Crow",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1327",
+      "locale": "en",
+      "sourceHashAtTranslation": "afb51d1f1a2c4e16c992d8079ade18cce65c801db012309d3914a39b476c3db6",
+      "status": "translated",
+      "translatedText": "Phoenix",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1328",
+      "locale": "en",
+      "sourceHashAtTranslation": "e4813dbda6bded74841cea62a9c5aa1b2309aa96055c29fc6a9f0645028a1d68",
+      "status": "translated",
+      "translatedText": "Salamander",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1329",
+      "locale": "en",
+      "sourceHashAtTranslation": "5262c19d95fe7b780034a46e55aa6108e71a326fb76940b7d00e4e9bfc828060",
+      "status": "translated",
+      "translatedText": "Fire Drake",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1330",
+      "locale": "en",
+      "sourceHashAtTranslation": "b815a6bae70bed8c463b54d01833c732e480dcb81e59961093b9a8f0033129e9",
+      "status": "translated",
+      "translatedText": "Flarebrass",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1331",
+      "locale": "en",
+      "sourceHashAtTranslation": "16ad5bc719a7bc3e34a572da5366357c7d83a60214b13567f0c3f2d84ecd7ec1",
+      "status": "translated",
+      "translatedText": "Firbolg",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1332",
+      "locale": "en",
+      "sourceHashAtTranslation": "410d7671bb870686b7368c05e844e67f3dc6a2b0fd45c23ee9ed02b293a5c0d1",
+      "status": "translated",
+      "translatedText": "Kraken",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1333",
+      "locale": "en",
+      "sourceHashAtTranslation": "f1433a51e8365b151d0a16295124e1c6d41664101dc655eb6f33038ed96c3918",
+      "status": "translated",
+      "translatedText": "Kraken",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1334",
+      "locale": "en",
+      "sourceHashAtTranslation": "ffec6e246a7627059ae5dd6af75ef8f4307a7fdb59162271f894bd709b5f3f6d",
+      "status": "translated",
+      "translatedText": "Gargoyle",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1335",
+      "locale": "en",
+      "sourceHashAtTranslation": "efd352bff5450fb85a6887982cce7e65bc54a97df9a68387f8193533f64e8ec8",
+      "status": "translated",
+      "translatedText": "Roc",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1336",
+      "locale": "en",
+      "sourceHashAtTranslation": "7f2e9950397d051ec2ba887894533cf4fe217579ef93ad5c4f82c99c322bd64a",
+      "status": "translated",
+      "translatedText": "Basilisk",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1337",
+      "locale": "en",
+      "sourceHashAtTranslation": "098c4bc6012d35bad545f78dfbcf0303c2ef985705f21d9a1fd44d5385ae09c5",
+      "status": "translated",
+      "translatedText": "Scylla",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1338",
+      "locale": "en",
+      "sourceHashAtTranslation": "11f9fdcb755b294a18c7294ce31d81676ffdd2e68cf80bce84d747485306a2d5",
+      "status": "translated",
+      "translatedText": "Hippogriff",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1339",
+      "locale": "en",
+      "sourceHashAtTranslation": "70fa5353b0bf2c2411608e1243f76824c6f85ae17176c676dc12b43612776292",
+      "status": "translated",
+      "translatedText": "Dragon Zombie",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1340",
+      "locale": "en",
+      "sourceHashAtTranslation": "bf8bfe3bbcbe1e4a7984493d5692f7c8e13bc21be0abd8d2c4f35e96ec55f863",
+      "status": "translated",
+      "translatedText": "Death Hydra",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1341",
+      "locale": "en",
+      "sourceHashAtTranslation": "19c343cc44fed52c3a5f1c8c02c50a4de0a8d13a2182d30aa66987d1fc28a172",
+      "status": "translated",
+      "translatedText": "Death Giant",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1342",
+      "locale": "en",
+      "sourceHashAtTranslation": "2610d0c174c5b20311adf67a25a2d8ea9ffbe60060ac5755a82141c8d3a43b3d",
+      "status": "translated",
+      "translatedText": "Zombie",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1343",
+      "locale": "en",
+      "sourceHashAtTranslation": "07257a3846c2fc327a657902f94880e89f7f8eb0096a267821d623107787a668",
+      "status": "translated",
+      "translatedText": "Zombie",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1344",
+      "locale": "en",
+      "sourceHashAtTranslation": "e91f189d6f62585d8f285d6f588cd283ba753d4444521033b814cee6005c9c61",
+      "status": "translated",
+      "translatedText": "Zombie",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1345",
+      "locale": "en",
+      "sourceHashAtTranslation": "53eab1bccb2ed7417a3fc75b84c9dd5844572d68b55c44467ce32fead6da342f",
+      "status": "translated",
+      "translatedText": "Zombie",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1346",
+      "locale": "en",
+      "sourceHashAtTranslation": "0fe70645d54fa12e5cbb699d1ad03f80f755a29f1ebf11df56c5fe25566e0fe5",
+      "status": "translated",
+      "translatedText": "Zombie",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1347",
+      "locale": "en",
+      "sourceHashAtTranslation": "63f6f1862bf7c5458a0291118595cc8191fc23e29dc927c472044a703c89e03b",
+      "status": "translated",
+      "translatedText": "Zombie",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1348",
+      "locale": "en",
+      "sourceHashAtTranslation": "e0aa480bfda9d28e7e3c332199f68da9848f7384f8f94e4d6688d15029e2ed5b",
+      "status": "translated",
+      "translatedText": "Berserker",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1349",
+      "locale": "en",
+      "sourceHashAtTranslation": "45223c5b5be638c23471a746657631c97593dcb767cfcf34280df862d20dec5a",
+      "status": "translated",
+      "translatedText": "Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1350",
+      "locale": "en",
+      "sourceHashAtTranslation": "d7bf4987cf1617ce589ca5ae6d8859d7016df2b212363fd824d9414260aba63d",
+      "status": "translated",
+      "translatedText": "Wizard",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1351",
+      "locale": "en",
+      "sourceHashAtTranslation": "b2cd05b842fb2b07ddee9b17733fe131315af8e1ccde0cff4761bc85a3adeae9",
+      "status": "translated",
+      "translatedText": "Witch",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1352",
+      "locale": "en",
+      "sourceHashAtTranslation": "4a9f6d1d00855c8d94ca77ff65ac1decb571569e35bc83eabdfd02fb41d6a13c",
+      "status": "translated",
+      "translatedText": "Archer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1353",
+      "locale": "en",
+      "sourceHashAtTranslation": "78b954df0dd5e02fc9cf8255f40a17180350704926153338ad8b14cf0dad4ad2",
+      "status": "translated",
+      "translatedText": "Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1354",
+      "locale": "en",
+      "sourceHashAtTranslation": "96f0e73d86877517b167984526b78f5940dcb91258329ee03dc8d6dcfe99b7a4",
+      "status": "translated",
+      "translatedText": "Cleric",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1355",
+      "locale": "en",
+      "sourceHashAtTranslation": "e011d10dd74653f0ed1f22d24b2c0dd5210ad66ecd719dfbae03585b52930704",
+      "status": "translated",
+      "translatedText": "Berserker",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1356",
+      "locale": "en",
+      "sourceHashAtTranslation": "84148af4a9acb5d9216b6e94c90fc63c9a81fa7aecbddb21d94314cd21b1c1cd",
+      "status": "translated",
+      "translatedText": "Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1357",
+      "locale": "en",
+      "sourceHashAtTranslation": "5f17f5026420db97aec6e9b676eb6b7adda9310f33ddbb520cd20aa02a4f5b16",
+      "status": "translated",
+      "translatedText": "Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1358",
+      "locale": "en",
+      "sourceHashAtTranslation": "0ffc9ae37ea8118ca227e9b7e75483a0e280f7e4f486f549735192fff79e05bf",
+      "status": "translated",
+      "translatedText": "Beast Tamer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1359",
+      "locale": "en",
+      "sourceHashAtTranslation": "cc39d291e4c3751268d616fa1acca73802112a8a8d95b02ff92609c7549c34dd",
+      "status": "translated",
+      "translatedText": "Gryphon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1360",
+      "locale": "en",
+      "sourceHashAtTranslation": "8b0eabaf9c1186b7e40f69811e64e1a525c27a9d8eea80bd62913e41f695e1db",
+      "status": "translated",
+      "translatedText": "Gryphon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1361",
+      "locale": "en",
+      "sourceHashAtTranslation": "24be71d916f49497c4839339d283ae2b743a1c7190d00777447d761495e22fac",
+      "status": "translated",
+      "translatedText": "Ninja",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1362",
+      "locale": "en",
+      "sourceHashAtTranslation": "6d9355afe5ab9b66cd04ab3eef44f916d29070e136a293aca12643bee81b9138",
+      "status": "translated",
+      "translatedText": "Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1363",
+      "locale": "en",
+      "sourceHashAtTranslation": "cef578787b3a712cf9a7d8883a1c2fdb6138d104f185454eae9663e740eb54aa",
+      "status": "translated",
+      "translatedText": "Berserker",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1364",
+      "locale": "en",
+      "sourceHashAtTranslation": "dbce5e1cb99046e293df25e2dd431f14d11127be78d75330a00cb98df535f3bf",
+      "status": "translated",
+      "translatedText": "Valkyrie",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1365",
+      "locale": "en",
+      "sourceHashAtTranslation": "539d31579d07f7422c7265ec1bc29128ec0555e07c8c4013fc995d027ae9eed5",
+      "status": "translated",
+      "translatedText": "Wizard",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1366",
+      "locale": "en",
+      "sourceHashAtTranslation": "e62be3e23276932313d9a3bd62f96c52848e1b068976b4c13e4086848c3dda33",
+      "status": "translated",
+      "translatedText": "Wizard",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1367",
+      "locale": "en",
+      "sourceHashAtTranslation": "7e768a38bcec9bcbb29b3eba48f428620762027051b525367521ce4621d98d3a",
+      "status": "translated",
+      "translatedText": "Archer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1368",
+      "locale": "en",
+      "sourceHashAtTranslation": "e56e7d74ad52c64318b1cb8f9a38035f5ae9c1eadbc642089f544d69a4ebf7bd",
+      "status": "translated",
+      "translatedText": "Ninja",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1369",
+      "locale": "en",
+      "sourceHashAtTranslation": "0b5863ee529eec585db80bbe0ea28f73a5e4e0d4bdfab914ca957e5149b3dc09",
+      "status": "translated",
+      "translatedText": "Terror Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1370",
+      "locale": "en",
+      "sourceHashAtTranslation": "cf16258135a435c323d3213ecf4b99d2a6d8ef0620e028c28ae4c829052388ac",
+      "status": "translated",
+      "translatedText": "Cleric",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1371",
+      "locale": "en",
+      "sourceHashAtTranslation": "f5e3896c7fe7ab76b8d9b660bf030179134269515ccb780036b5ae1828565310",
+      "status": "translated",
+      "translatedText": "Cockatrice",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1372",
+      "locale": "en",
+      "sourceHashAtTranslation": "73377b10ca8eae4a143d42bd7ede55fdcedacb3a1c93625305f401719598c3ee",
+      "status": "translated",
+      "translatedText": "Cockatrice",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1373",
+      "locale": "en",
+      "sourceHashAtTranslation": "22b95e1c8a778b7fead11754bf7b297c025a6c5fce36264e8169f563b28c5050",
+      "status": "translated",
+      "translatedText": "Wizard",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1374",
+      "locale": "en",
+      "sourceHashAtTranslation": "5be9061d96dfbcb3b96de51d7bbcac4418f3141949ea02019ce467d6fe3c7709",
+      "status": "translated",
+      "translatedText": "Valkyrie",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1375",
+      "locale": "en",
+      "sourceHashAtTranslation": "3bbc80ef87ab7d6b31f67421c5a9b61d8bdfb8eefb6aa5cccc5acc1277391de6",
+      "status": "translated",
+      "translatedText": "Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1376",
+      "locale": "en",
+      "sourceHashAtTranslation": "215e185452227942019d5bf24a9f3109ef3cd42a7a831aa0f90e4d804af495b5",
+      "status": "translated",
+      "translatedText": "Wizard",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1377",
+      "locale": "en",
+      "sourceHashAtTranslation": "159e1de2ee7b4f27cdb8bf5c88472f049e7637177590ae6abbbf2d53e4732578",
+      "status": "translated",
+      "translatedText": "Hawkman",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1378",
+      "locale": "en",
+      "sourceHashAtTranslation": "59c86ca154d3aa937b4732b3d28a9ebce9e88f2ff85401b2cc5a3551286b1ce3",
+      "status": "translated",
+      "translatedText": "Siren",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1379",
+      "locale": "en",
+      "sourceHashAtTranslation": "0f9fa621e082c02b8587a17cd329cd44c5fdaa4a54b40435de99b8bf70292d9d",
+      "status": "translated",
+      "translatedText": "Witch",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1380",
+      "locale": "en",
+      "sourceHashAtTranslation": "d38df1754932cb6576df8a28586c8d04a362f4872c26d7c7b75f599d974f3c7f",
+      "status": "translated",
+      "translatedText": "Swordmaster",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1381",
+      "locale": "en",
+      "sourceHashAtTranslation": "9f0e7961a7ef00900ad9db59d7253c3577bb94b9a1cc01e7b30770c237609ab0",
+      "status": "translated",
+      "translatedText": "Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1382",
+      "locale": "en",
+      "sourceHashAtTranslation": "d10898922617f21540ecfc68e22cd411454d6331929f4aeddb065162e3b6f965",
+      "status": "translated",
+      "translatedText": "Berserker",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1383",
+      "locale": "en",
+      "sourceHashAtTranslation": "f50b1edaf0ce945de84310858ba38f817e5cfe6d00303e87c2e963042dd2e3fb",
+      "status": "translated",
+      "translatedText": "Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1384",
+      "locale": "en",
+      "sourceHashAtTranslation": "1608fc55625927e9f921da65432d8b95728c9466a8f35acb40773852c2a594df",
+      "status": "translated",
+      "translatedText": "Terror Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1385",
+      "locale": "en",
+      "sourceHashAtTranslation": "ac3a9debc605b112d026833725bb67c3a53b7936586fac0b0a1faa498f9692b5",
+      "status": "translated",
+      "translatedText": "Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1386",
+      "locale": "en",
+      "sourceHashAtTranslation": "a040fb5e69e62c501536fe35fa70ea06389a5998a661490e514374364f84a3d2",
+      "status": "translated",
+      "translatedText": "Necromancer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1387",
+      "locale": "en",
+      "sourceHashAtTranslation": "38a040be850a1030eadd0a89ab7b5d5c008cc7101c29cebeb47e15cb9d0e31b8",
+      "status": "translated",
+      "translatedText": "Priest",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1388",
+      "locale": "en",
+      "sourceHashAtTranslation": "087b53b94601fc7e582faf12410155c96c4a30586594f3dae653fab8fb09c1ea",
+      "status": "translated",
+      "translatedText": "Wizard",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1389",
+      "locale": "en",
+      "sourceHashAtTranslation": "91477b311ae36147541cb9f96fe9bf3b3f665fc42a90f16f95ee13c1ccb625c2",
+      "status": "translated",
+      "translatedText": "Hawkman",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1390",
+      "locale": "en",
+      "sourceHashAtTranslation": "165745266685ef60be032f4eb3b07662f079d4fbde30636ea42117d9ad440699",
+      "status": "translated",
+      "translatedText": "Ninja",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1391",
+      "locale": "en",
+      "sourceHashAtTranslation": "6b0ed516f167c8506b9460d5fcd9001e8868e02c8b18fc63d914a723fccbfbff",
+      "status": "translated",
+      "translatedText": "Terror Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1392",
+      "locale": "en",
+      "sourceHashAtTranslation": "c6d4c584486808a2bfa44ffe79e26ac795057a639da8552e5a9c0c605c205748",
+      "status": "translated",
+      "translatedText": "Wizard",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1393",
+      "locale": "en",
+      "sourceHashAtTranslation": "5c656f90794395754cbc866ebcae55db2916a054f1d9bc2d10786d1cc53a64d3",
+      "status": "translated",
+      "translatedText": "Warlock",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1394",
+      "locale": "en",
+      "sourceHashAtTranslation": "18890af3717bbd57436df87e183ead870e2986dbed565456d53081714b515ebb",
+      "status": "translated",
+      "translatedText": "Dragoon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1395",
+      "locale": "en",
+      "sourceHashAtTranslation": "26d5f12211ddfca982e6893c08a28b331a65bb42ab503d80f7e7781ea7a19a73",
+      "status": "translated",
+      "translatedText": "Gunner",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1396",
+      "locale": "en",
+      "sourceHashAtTranslation": "d401ecd3e62805313c0f9c457fae11bffee802dbe9035116cf3062db81fc9265",
+      "status": "translated",
+      "translatedText": "Beast Tamer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1397",
+      "locale": "en",
+      "sourceHashAtTranslation": "4ae7d0fe058d8a3894f9395af544cf61c9f73a2648b4e139988badd3e16536c6",
+      "status": "translated",
+      "translatedText": "Swordmaster",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1398",
+      "locale": "en",
+      "sourceHashAtTranslation": "dfd7fc1f66b5381716e7f66c992160b1cad49ba60b3540813900658481d60e7f",
+      "status": "translated",
+      "translatedText": "Dragon Tamer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1399",
+      "locale": "en",
+      "sourceHashAtTranslation": "22882d00137ed1af3c0afde75063dd080d28c5b8e6cc335019a67ea62eaf2906",
+      "status": "translated",
+      "translatedText": "Terror Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1400",
+      "locale": "en",
+      "sourceHashAtTranslation": "c916204b855470fd6b403b1281ad931e6c39a5f67870fb2dd6d96f2289993173",
+      "status": "translated",
+      "translatedText": "Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1401",
+      "locale": "en",
+      "sourceHashAtTranslation": "d498bbf870ea3ee5ede18380c366a23084ee53bd553a0c320ad100030692bf2f",
+      "status": "translated",
+      "translatedText": "Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1402",
+      "locale": "en",
+      "sourceHashAtTranslation": "7c2b9991f384f85b94df2c069a3c2816a1721ac1bc78609298ae33771c7cd81f",
+      "status": "translated",
+      "translatedText": "Exorcist",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1403",
+      "locale": "en",
+      "sourceHashAtTranslation": "03a2eea89002ec5fc447843dcbfa4e672b1cf5a60e59e5b4203e7c63da8f6656",
+      "status": "translated",
+      "translatedText": "Gunner",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1404",
+      "locale": "en",
+      "sourceHashAtTranslation": "a1795743e164510ab1a9dd17912959ad1027a79a758171a09c63c05d9b2435cb",
+      "status": "translated",
+      "translatedText": "Berserker",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1405",
+      "locale": "en",
+      "sourceHashAtTranslation": "672f39836456995357037fc6374960d70a36ebae0a95ba0b2d6008667fa6323b",
+      "status": "translated",
+      "translatedText": "Swordmaster",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1406",
+      "locale": "en",
+      "sourceHashAtTranslation": "0b5a046e02af633ac7ac6d36e92add886935814f1c5519b711617aa39a2e5207",
+      "status": "translated",
+      "translatedText": "Berserker",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1407",
+      "locale": "en",
+      "sourceHashAtTranslation": "2a6f55c35bab9fedf21d513f2cc84dec3fbd19fe7c5e4eed11f5077dbab8ebd0",
+      "status": "translated",
+      "translatedText": "Lich",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1408",
+      "locale": "en",
+      "sourceHashAtTranslation": "e3c01f6e090b30040f1c0144861398dbc8856b3148906cd9300f09213d3baf25",
+      "status": "translated",
+      "translatedText": "Gorgon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1409",
+      "locale": "en",
+      "sourceHashAtTranslation": "a471da93b8d127df96f1a980366fecfb2abd213c9657b4c4b6550bb5dfd56e20",
+      "status": "translated",
+      "translatedText": "Lich",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1410",
+      "locale": "en",
+      "sourceHashAtTranslation": "bc91be06912bda6753fa7046806ae4bbe9120695542df735e84843e2648be23b",
+      "status": "translated",
+      "translatedText": "Paladin",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1411",
+      "locale": "en",
+      "sourceHashAtTranslation": "5e115e46899c4e603ece39005272799b5b6e7904be1b30633ede2bb88a336f9f",
+      "status": "translated",
+      "translatedText": "Black Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1412",
+      "locale": "en",
+      "sourceHashAtTranslation": "b6382aab809fbef2a38f4f80f2d59069d8cd55509ecb4a53dfe76e8e6f52d86b",
+      "status": "translated",
+      "translatedText": "Hell Knight",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1413",
+      "locale": "en",
+      "sourceHashAtTranslation": "e67549b8251be39bcd4f532c6c06eaf638a9084d0059427426d1ff7ad2ce8076",
+      "status": "translated",
+      "translatedText": "Cataphract",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1414",
+      "locale": "en",
+      "sourceHashAtTranslation": "d1c86d691a50bbe26fb338135be7ce31835885167f1f380c847731820f09bc5c",
+      "status": "translated",
+      "translatedText": "Fencer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1415",
+      "locale": "en",
+      "sourceHashAtTranslation": "aa71c40b4730d5eff59eb40dd9aef6b7f2ec32eb1dd9bfd1100a32a61529b857",
+      "status": "translated",
+      "translatedText": "Samurai Master",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1416",
+      "locale": "en",
+      "sourceHashAtTranslation": "790ecece68497c3fc8fa015531dc392e548be825a0e9d7b915c71d2f9359c51b",
+      "status": "translated",
+      "translatedText": "Solid Blade",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1417",
+      "locale": "en",
+      "sourceHashAtTranslation": "8ab7863ca10149d91545c509bab50699ff04c63843df954d6e4654149bd8c01a",
+      "status": "translated",
+      "translatedText": "Ninja Master",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1418",
+      "locale": "en",
+      "sourceHashAtTranslation": "9aa50121d40c578504f30977824bee802553b299a097c33b2716d8b800a8c5b4",
+      "status": "translated",
+      "translatedText": "Shadow",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1419",
+      "locale": "en",
+      "sourceHashAtTranslation": "b4a7763bca1514926247b192e3076db643adeca3d2e15b319eaa823b16b5606e",
+      "status": "translated",
+      "translatedText": "Beast Master",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1420",
+      "locale": "en",
+      "sourceHashAtTranslation": "73bd05424e1d4b98023e104d28c16160cc8a4c89c150d414fea2062c0a565653",
+      "status": "translated",
+      "translatedText": "Goetic",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1421",
+      "locale": "en",
+      "sourceHashAtTranslation": "cd59301c226162f62af00331f7828648ed6ee2076be901563afb210c3c2b1674",
+      "status": "translated",
+      "translatedText": "Warlock",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1422",
+      "locale": "en",
+      "sourceHashAtTranslation": "e7ae5fbcb9a5f65382d8ab4e1744829220a1d531cb009d2f6c40bdd177da2df0",
+      "status": "translated",
+      "translatedText": "Cardinal",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1423",
+      "locale": "en",
+      "sourceHashAtTranslation": "b8271dab2b111561b188941dbe1a442f240ea2dd4df280caaf6613e49c65eacf",
+      "status": "translated",
+      "translatedText": "Ronway",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1424",
+      "locale": "en",
+      "sourceHashAtTranslation": "47166a3be8c00f8a4331eaf2aceaf3412195874d14539e6bfbfbb38481dffc38",
+      "status": "translated",
+      "translatedText": "Barbatos",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1425",
+      "locale": "en",
+      "sourceHashAtTranslation": "433d47a55a8b82fe8227491f14d4f553be556e862bf8cd5ee61b4b4f28f668bd",
+      "status": "translated",
+      "translatedText": "Plancy",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1426",
+      "locale": "en",
+      "sourceHashAtTranslation": "3db741b4e47799d8bf186b5c0008d45b00275e271b8751de06d25aee1df9fe69",
+      "status": "translated",
+      "translatedText": "Bernata",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1427",
+      "locale": "en",
+      "sourceHashAtTranslation": "bdf1c57d2278600ebacb4b99bf8623a58edfe5ada6281c294b3caa3933a0bbf8",
+      "status": "translated",
+      "translatedText": "Manaflora",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1428",
+      "locale": "en",
+      "sourceHashAtTranslation": "6d36dfbdc76bc1b625a43d3222abf2ac5cc6319d536a032c0db64e8cd2f7d1b4",
+      "status": "translated",
+      "translatedText": "Moruba",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1429",
+      "locale": "en",
+      "sourceHashAtTranslation": "eba2c519ad59a8ab8fe6461ee3d9485b06a4dc2d9714ad2328a149c490b75e9e",
+      "status": "translated",
+      "translatedText": "Haborym",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1430",
+      "locale": "en",
+      "sourceHashAtTranslation": "324ff4855a1d15c0fae21d042685041a5597c7715c400d9dc7824390b357990d",
+      "status": "translated",
+      "translatedText": "Vogras",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1431",
+      "locale": "en",
+      "sourceHashAtTranslation": "18daa1193927e4cab03f0c5a404e9f13f18dc42a8ba2470e3408cf9891e296ed",
+      "status": "translated",
+      "translatedText": "Tristan",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1432",
+      "locale": "en",
+      "sourceHashAtTranslation": "87fa382fef58f53205a2826cf7a4bc4e4b0f756d02c8314c25b9a267955408e1",
+      "status": "translated",
+      "translatedText": "Old Man",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1433",
+      "locale": "en",
+      "sourceHashAtTranslation": "d7d4f25cc233b7c6db05f3d76176f3932ca1b4003cb74fbffeb110e290840876",
+      "status": "translated",
+      "translatedText": "Old Woman",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1434",
+      "locale": "en",
+      "sourceHashAtTranslation": "9d11bef0fadf5821bbebc15a5174b856501fc8066e9953e9c5743b0f675d1462",
+      "status": "translated",
+      "translatedText": "Older Man",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1435",
+      "locale": "en",
+      "sourceHashAtTranslation": "ee7dd0c3832818c12f4ca50fe512e40ad0ea4f2cc02a1b76b222e30e71ca6814",
+      "status": "translated",
+      "translatedText": "Older Woman",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1436",
+      "locale": "en",
+      "sourceHashAtTranslation": "7db201ca583ce62b77eb7d852de6657344f47f25e56c492f25b9d5602a002cfc",
+      "status": "translated",
+      "translatedText": "Man",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1437",
+      "locale": "en",
+      "sourceHashAtTranslation": "d9ecb86e8d291047cbddafac3778ff0718760f0d429b16372a72bb8aa4c52ef4",
+      "status": "translated",
+      "translatedText": "Woman",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1438",
+      "locale": "en",
+      "sourceHashAtTranslation": "1a39c6ad5ccce14d2ac2683cd4e83049ddd19449535fd609929a48ff59db7305",
+      "status": "translated",
+      "translatedText": "None",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1439",
+      "locale": "en",
+      "sourceHashAtTranslation": "7310ddabda3d6ecb7d3bb4e55604ad5fe301ef5716051454d90cfa5264aaa762",
+      "status": "translated",
+      "translatedText": "Roderick",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1440",
+      "locale": "en",
+      "sourceHashAtTranslation": "12522d1aa5c29f398cb919b58235e89b812437155d3ad2a649ed530da774e691",
+      "status": "translated",
+      "translatedText": "Dorgalua",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1441",
+      "locale": "en",
+      "sourceHashAtTranslation": "0e151ccc08d2a79c71af6882a182c64fd4105726346700c19b9f6084a7db7fc4",
+      "status": "translated",
+      "translatedText": "Plancy",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.bank06.1442",
+      "locale": "en",
+      "sourceHashAtTranslation": "bdd2e2ee02067b145149d1ebc01b3b40bd589563c715ad0fd3251e669edcf5ef",
+      "status": "translated",
+      "translatedText": "Lanselot",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00cf",
+      "locale": "en",
+      "sourceHashAtTranslation": "5482965856def028e6c00caab2d9b43296e10f83cfec6bffbd503953975b8653",
+      "status": "translated",
+      "translatedText": "Paladin",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00d0",
+      "locale": "en",
+      "sourceHashAtTranslation": "dd937defaf9e8fca513c53c1b111c8ec90c79284c9b794611b95f49abd546416",
+      "status": "translated",
+      "translatedText": "Blk Knt",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00d1",
+      "locale": "en",
+      "sourceHashAtTranslation": "a6a84f0b0f6c02e4db5c092bd0b665a6196ecd18e3ab79bd70fe70f69f93529c",
+      "status": "translated",
+      "translatedText": "Hell Knt",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00d2",
+      "locale": "en",
+      "sourceHashAtTranslation": "8d036c5c459babc50c16822de00c8bb422c1eaf7fafb6f720ebe8d7a94906a43",
+      "status": "translated",
+      "translatedText": "Cataphr",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00d3",
+      "locale": "en",
+      "sourceHashAtTranslation": "2188048f7e167cdabac467ad41ce870f2978665aa071c1a536c7c74fafb26b84",
+      "status": "translated",
+      "translatedText": "Fencer",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00d4",
+      "locale": "en",
+      "sourceHashAtTranslation": "0ba17edd857e22afaecc10f524a83b965d2db032921c26a5d57c8cfb521508f5",
+      "status": "translated",
+      "translatedText": "Sam Mstr",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00d5",
+      "locale": "en",
+      "sourceHashAtTranslation": "5e8a8af81b80e91e78e9d82b7b5be6175a2d6f20849b64714c8603f92dda07b4",
+      "status": "translated",
+      "translatedText": "SldBlade",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00d6",
+      "locale": "en",
+      "sourceHashAtTranslation": "7c2bb47da424813490db5a9a00290d6ad3185971bde1277d1d2ca4836b97d6c9",
+      "status": "translated",
+      "translatedText": "Nin Mstr",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00d7",
+      "locale": "en",
+      "sourceHashAtTranslation": "a30b897c5b7f52d6b0d998dc9457ae38f64568c92f696dcea85016132d2274a6",
+      "status": "translated",
+      "translatedText": "Shadow",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00d8",
+      "locale": "en",
+      "sourceHashAtTranslation": "39519ace5e5a92f8c8105e19002a8305805b7059dd6446b466a4b8a114151e34",
+      "status": "translated",
+      "translatedText": "Bst Mstr",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00d9",
+      "locale": "en",
+      "sourceHashAtTranslation": "cfecc23f20df9d0342f5789dcce1034bf37d0a37f33e9895983c976cf6e1a183",
+      "status": "translated",
+      "translatedText": "Goetic",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00da",
+      "locale": "en",
+      "sourceHashAtTranslation": "0c793b601955823f80c29233cdc4686d68ce7aa865f8e080235d689547e29f6b",
+      "status": "translated",
+      "translatedText": "Warlock",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00db",
+      "locale": "en",
+      "sourceHashAtTranslation": "e128ae5deebbf49fb1ccd3d1ec30cc79c9865f138f3e9b87f431c47c59409212",
+      "status": "translated",
+      "translatedText": "Cardinal",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00dc",
+      "locale": "en",
+      "sourceHashAtTranslation": "903108bbcfdff597339541560080a53c9645961b0742dd36e5792864bccac455",
+      "status": "translated",
+      "translatedText": "Sylph",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00dd",
+      "locale": "en",
+      "sourceHashAtTranslation": "0ca119b04147f2ef887cd57aedcd53bc5ce55ede3130c03980eeae4067c22c76",
+      "status": "translated",
+      "translatedText": "Vartan",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00de",
+      "locale": "en",
+      "sourceHashAtTranslation": "73aecc72958817478b5e0b52f63321281c0a84b366a836b7c011bf18eff33ecd",
+      "status": "translated",
+      "translatedText": "Raven",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00df",
+      "locale": "en",
+      "sourceHashAtTranslation": "780f49e2f59c9ead2061e963667a600f1f3fbf5476394ef848b7b39e06b3095a",
+      "status": "translated",
+      "translatedText": "Vampire",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00e0",
+      "locale": "en",
+      "sourceHashAtTranslation": "4b5a1a9da4171deb34b9217541793307395a031d47839241528867aacba405af",
+      "status": "translated",
+      "translatedText": "Devil",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00e1",
+      "locale": "en",
+      "sourceHashAtTranslation": "850ca631ef55008f88249a8c1a080c843855c768441030a39cc29baef5633e03",
+      "status": "translated",
+      "translatedText": "Daemon",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00e2",
+      "locale": "en",
+      "sourceHashAtTranslation": "6fc9962381b4d7ea01723b5d22308a35f8b9db1950e737e2a962f79cc1041f74",
+      "status": "translated",
+      "translatedText": "Liz King",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00e3",
+      "locale": "en",
+      "sourceHashAtTranslation": "1402d656047d59eabc23b9870dc8fc71adf307cda3fe4d26b6776fbeee02bf5f",
+      "status": "translated",
+      "translatedText": "Wyvern",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00e4",
+      "locale": "en",
+      "sourceHashAtTranslation": "5e4d54a3c8d47751130bd7ab75beacf81334abed1d01d7db107fde48b2cad1fe",
+      "status": "translated",
+      "translatedText": "Ifrit",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00e5",
+      "locale": "en",
+      "sourceHashAtTranslation": "2a13d115218f6b4437b960ab21efbdece40cd29f0236d09e8a3a41defa3d2406",
+      "status": "translated",
+      "translatedText": "Bone Drg",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00e6",
+      "locale": "en",
+      "sourceHashAtTranslation": "a7a39b47941695b243a3169726a70fb67634f161465ea109b28dbf4965a522fb",
+      "status": "translated",
+      "translatedText": "Quetzal",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00e7",
+      "locale": "en",
+      "sourceHashAtTranslation": "4c3401a55385473117c5f853261a236e05022a1d365236a3ae8fcfdf33f07761",
+      "status": "translated",
+      "translatedText": "FlrBrass",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00e8",
+      "locale": "en",
+      "sourceHashAtTranslation": "400c967d84bbeeb3253a81d3db2cd89edff519cc30c19f96fa4e9205597823f0",
+      "status": "translated",
+      "translatedText": "Zahhak",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00e9",
+      "locale": "en",
+      "sourceHashAtTranslation": "773ac823017827b59a080e382364a27d6fec20218a6264840d092f9969f5b52e",
+      "status": "translated",
+      "translatedText": "Leviathn",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00ea",
+      "locale": "en",
+      "sourceHashAtTranslation": "314e615e4ca5599e7c0201dd5813794bb05cb3b76ff6bf67ec4d4b01409f8936",
+      "status": "translated",
+      "translatedText": "Gigantes",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00eb",
+      "locale": "en",
+      "sourceHashAtTranslation": "18cb79badf425857f645a0e238eb310fef34129ea697f5718a5b4711eb91e269",
+      "status": "translated",
+      "translatedText": "Titan",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00ec",
+      "locale": "en",
+      "sourceHashAtTranslation": "04034f5f8991cbcb3494523119487bca0ab7493bc8aea94be3dba16b483785aa",
+      "status": "translated",
+      "translatedText": "Sphinx",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00ed",
+      "locale": "en",
+      "sourceHashAtTranslation": "2399557d2c469cf2a23902665f87ac32a5250bfc03e236485a28118b7fa1f0ff",
+      "status": "translated",
+      "translatedText": "BldGolem",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00f1",
+      "locale": "en",
+      "sourceHashAtTranslation": "5dd82ac2aa25db06583e84bbbab6919a8a0dfa39eded0f106e35a6a83e3ff99d",
+      "status": "translated",
+      "translatedText": "Holy Knt",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00f2",
+      "locale": "en",
+      "sourceHashAtTranslation": "d9e3afc76b8372fc8a3fc40188db67d149ab937217c4f898114f38e57812219f",
+      "status": "translated",
+      "translatedText": "Freya",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00f3",
+      "locale": "en",
+      "sourceHashAtTranslation": "b0b28fecd71f3248282fd4742c79306fce849508ec404129bcd0c6bbef3149f2",
+      "status": "translated",
+      "translatedText": "BtlQueen",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00f4",
+      "locale": "en",
+      "sourceHashAtTranslation": "4a36f2256a2380bf64798a710e812e721bf61f6e2370558762d982a78f723b09",
+      "status": "translated",
+      "translatedText": "Rune Knt",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00f5",
+      "locale": "en",
+      "sourceHashAtTranslation": "1d27fdc2d2e4a45359661953a98a43f87e70e3a4d321be5eb4727f73139ef7e3",
+      "status": "translated",
+      "translatedText": "Diana",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00f6",
+      "locale": "en",
+      "sourceHashAtTranslation": "b807cd3629bce3a9f685d1604adacf0c64bc6d628d2cb75ad991043ae7c2f034",
+      "status": "translated",
+      "translatedText": "Sniper",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00f7",
+      "locale": "en",
+      "sourceHashAtTranslation": "06a068dd3391afef4d09b61ad747084b04b3d927039002ec3535dbc80d4d4016",
+      "status": "translated",
+      "translatedText": "Drg Mstr",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00f8",
+      "locale": "en",
+      "sourceHashAtTranslation": "26e2778ea027af3393f0271559d2d72532008c095f69bb499a5b9760c6946767",
+      "status": "translated",
+      "translatedText": "Shaman",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00f9",
+      "locale": "en",
+      "sourceHashAtTranslation": "23cd7045f6d10793ca257d57073c7e60c47def7d2622fb2c67d7f313f52c84dc",
+      "status": "translated",
+      "translatedText": "Necro",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00fa",
+      "locale": "en",
+      "sourceHashAtTranslation": "ce77219e9db58d46433b5d1fc8078756a21e192b756de05ba66e027c761cdcb5",
+      "status": "translated",
+      "translatedText": "Holy",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00fb",
+      "locale": "en",
+      "sourceHashAtTranslation": "8dfa96c5b99928a8b7a84e727a1361494583ce42dd302984feed0a0ba0595e5c",
+      "status": "translated",
+      "translatedText": "Hagal",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00fc",
+      "locale": "en",
+      "sourceHashAtTranslation": "1e1e4d20fe16b12c778fb4b9deff48b7996973dddf78a4ac3269d99fb5fd2504",
+      "status": "translated",
+      "translatedText": "EnigHntr",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00fd",
+      "locale": "en",
+      "sourceHashAtTranslation": "37b2b70b93bb156590a970888c391be309dc057884ecd5423bf5777f62af5c69",
+      "status": "translated",
+      "translatedText": "Bishop",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    },
+    {
+      "entryId": "classes.cv2.00fe",
+      "locale": "en",
+      "sourceHashAtTranslation": "91762c661a985ae0494d7c8a886f670dd6a207b6236a49204e107e7e5aa81165",
+      "status": "translated",
+      "translatedText": "Princess",
+      "updatedAt": "2026-12-22T00:04:53.597Z",
+      "updatedBy": "import:json"
+    }
+  ],
+  "locale": "en",
+  "schemaVersion": 1
+}

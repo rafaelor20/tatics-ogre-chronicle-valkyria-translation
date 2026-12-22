@@ -1,5 +1,18 @@
 import type { SourceTextEntry } from '../core/schemas';
-import { encodeLocalizedToCv2Text } from './toCv2TextCodec';
+import {
+  TO_CV2_DICT_DATA_PC,
+  TO_CV2_DICT_HEADER_PC,
+  TO_CV2_DICT_SIZE,
+  buildMode4DictionaryIndex,
+  compressToCv2Mode4,
+  hasToCv2Mode4Dictionary,
+  type Mode4DictionaryIndex,
+} from './toCv2Compression';
+import {
+  COMPACT_LATIN_TABLE,
+  encodeCompactLocalizedToCv2Text,
+  encodeLocalizedToCv2Text,
+} from './toCv2TextCodec';
 
 export class InsertionError extends Error {
   readonly code: string;
@@ -27,6 +40,8 @@ export interface InsertionResult {
   readonly bank06UpdatedCount: number;
   readonly bank06RelocatedCount: number;
   readonly cv2ExtendedUpdatedCount: number;
+  readonly compressedUpdatedCount: number;
+  readonly compactLatinHookInstalled: boolean;
   readonly logs: string[];
   readonly warnings: string[];
 }
@@ -38,14 +53,189 @@ export interface InsertionAdapter {
 }
 
 const BANK06_BASE_PC = 0x60000;
-const BANK06_FREE_START = 0x65dbb;
-const BANK06_FREE_END = 0x67fc0; // Exclusive; verified 8,709 bytes of 0xFF padding in bank $06
+const BANK06_PTR_TABLE_PC = 0x640c7;
+const BANK06_PTR_COUNT = 2510;
+
+// Verified safe bank $06 string regions (preserves $060000-$060030 65816 code
+// and $065C18-$065DBA tutorial titles untouched).
+const BANK06_SAFE_REGIONS: ReadonlyArray<{
+  readonly start: number;
+  readonly end: number;
+}> = [
+  { start: 0x60031, end: 0x640c7 }, // 16,534 bytes
+  { start: 0x65463, end: 0x65c18 }, //  1,973 bytes
+  { start: 0x65dbb, end: 0x67fc0 }, //  8,709 bytes
+];
 
 const FIXED_STRIDE_REGIONS: Readonly<Record<string, number>> = {
   cv2_extended_class_names: 17,
   cv2_extended_item_names: 16,
   cv2_extended_sp_names: 17,
 };
+
+const COMPRESSED_MODE4_REGIONS = new Set<string>([
+  'a3_compressed_system_text',
+  'a3_compressed_story_text',
+  'cv2_extended_class_help',
+  'cv2_extended_item_help',
+  'cv2_extended_cc_help',
+]);
+
+// Verified contiguous 0x00 free-space regions in the 4 MiB TO_CV2 v1.66 ROM (336,175 bytes total)
+// for relocated Mode 4 streams. Allocations NEVER cross a 32 KiB SNES LoROM bank boundary ($xx:FFFF -> $(xx+1):8000).
+const COMPRESSED_FREE_REGIONS: ReadonlyArray<{
+  readonly start: number;
+  readonly end: number;
+}> = [
+  { start: 0x34a400, end: 0x368000 }, // 121,856 bytes ($E9:A400..$EC:FFFF)
+  { start: 0x32aa0e, end: 0x340000 }, //  87,538 bytes ($E5:AA0E..$E7:FFFF)
+  { start: 0x3e6b3f, end: 0x3f0000 }, //  38,081 bytes ($FD:EB3F..$FD:FFFF)
+  { start: 0x3f0d5d, end: 0x3f8000 }, //  29,347 bytes ($FE:8D5D..$FE:FFFF)
+  { start: 0x343a48, end: 0x348000 }, //  17,848 bytes ($E8:BA48..$E8:FFFF)
+  { start: 0x31c200, end: 0x31fe00 }, //  15,360 bytes ($E3:C200..$E3:FDFF, past compact Latin hook)
+  { start: 0x39a4b0, end: 0x39e000 }, //  15,184 bytes ($F3:A4B0..$F3:DFFF)
+  { start: 0x3a152f, end: 0x3a4000 }, //  10,961 bytes ($F4:952F..$F4:BFFF)
+];
+
+// $81:C8BC (PC 0x00C8BC): master character decoder entry in Tactics Ogre (J) v1.2 + TO_CV2 v1.66
+export const COMPACT_LATIN_HOOK_SITE_PC = 0x00c8bc;
+export const COMPACT_LATIN_HANDLER_PC = 0x31c100; // LoROM $E3:C100 (CV2 reserved unused program area)
+
+export const ORIGINAL_C8BC_PROLOGUE = new Uint8Array([
+  0x48, // PHA
+  0x29,
+  0xff,
+  0x0f, // AND #$0FFF
+  0xc9,
+  0x00,
+  0x01, // CMP #$0100
+  0x90,
+  0x03, // BCC $C8C8
+  0x4c,
+  0x52,
+  0xc9, // JMP $C952
+]);
+
+export const HOOKED_C8BC_PROLOGUE = new Uint8Array([
+  0x5c,
+  0x00,
+  0xc1,
+  0xe3, // JML $E3:C100
+  0xea,
+  0xea,
+  0xea,
+  0xea,
+  0xea,
+  0xea,
+  0xea,
+  0xea, // 8x NOP
+]);
+
+// 52-byte 65816 routine placed at $E3:C100 (PC $31C100), followed by 20x 16-bit words at $E3:C134.
+// Remaps ONLY 0xDC..0xEF (strictly < 0xF0 so Bank $06 recursive word references 0xF0..0xFF never collide).
+const COMPACT_LATIN_HANDLER_CODE = new Uint8Array([
+  0x48, // $E3:C100: PHA
+  0x29,
+  0xff,
+  0x0f, // $E3:C101: AND #$0FFF
+  0xc9,
+  0x00,
+  0x01, // $E3:C104: CMP #$0100
+  0xb0,
+  0x22, // $E3:C107: BCS $C12B (.to_2byte)
+  0xc9,
+  0xdc,
+  0x00, // $E3:C109: CMP #$00DC
+  0x90,
+  0x21, // $E3:C10C: BCC $C12F (.to_1byte)
+  0xc9,
+  0xf0,
+  0x00, // $E3:C10E: CMP #$00F0
+  0xb0,
+  0x1c, // $E3:C111: BCS $C12F (.to_1byte)
+  0xda, // $E3:C113: PHX
+  0x38, // $E3:C114: SEC
+  0xe9,
+  0xdc,
+  0x00, // $E3:C115: SBC #$00DC
+  0x0a, // $E3:C118: ASL A
+  0xaa, // $E3:C119: TAX
+  0xa3,
+  0x03, // $E3:C11A: LDA $03,S
+  0x29,
+  0x00,
+  0xf0, // $E3:C11C: AND #$F000
+  0x1f,
+  0x34,
+  0xc1,
+  0xe3, // $E3:C11F: ORA.L $E3:C134,X
+  0x83,
+  0x03, // $E3:C123: STA $03,S
+  0xfa, // $E3:C125: PLX
+  0xa3,
+  0x01, // $E3:C126: LDA $01,S
+  0x29,
+  0xff,
+  0x0f, // $E3:C128: AND #$0FFF
+  0x5c,
+  0x52,
+  0xc9,
+  0x81, // $E3:C12B: JML $81:C952 (.to_2byte)
+  0x5c,
+  0xc8,
+  0xc8,
+  0x81, // $E3:C12F: JML $81:C8C8 (.to_1byte)
+  0x00, // $E3:C133: pad to $E3:C134
+]);
+
+function bytesMatchAt(
+  rom: Uint8Array,
+  offset: number,
+  expected: Uint8Array,
+): boolean {
+  if (offset + expected.length > rom.length) return false;
+  for (let i = 0; i < expected.length; i += 1) {
+    if (rom[offset + i] !== expected[i]) return false;
+  }
+  return true;
+}
+
+export function hasCompactLatinHook(rom: Uint8Array): boolean {
+  return bytesMatchAt(rom, COMPACT_LATIN_HOOK_SITE_PC, HOOKED_C8BC_PROLOGUE);
+}
+
+function tryInstallCompactLatinHook(rom: Uint8Array): boolean {
+  if (hasCompactLatinHook(rom)) {
+    return true;
+  }
+  if (!bytesMatchAt(rom, COMPACT_LATIN_HOOK_SITE_PC, ORIGINAL_C8BC_PROLOGUE)) {
+    return false;
+  }
+
+  const totalHandlerBytes =
+    COMPACT_LATIN_HANDLER_CODE.length + COMPACT_LATIN_TABLE.length * 2;
+  if (COMPACT_LATIN_HANDLER_PC + totalHandlerBytes > rom.length) {
+    return false;
+  }
+  for (let i = 0; i < totalHandlerBytes; i += 1) {
+    if (rom[COMPACT_LATIN_HANDLER_PC + i] !== 0x00) {
+      return false;
+    }
+  }
+
+  rom.set(HOOKED_C8BC_PROLOGUE, COMPACT_LATIN_HOOK_SITE_PC);
+  rom.set(COMPACT_LATIN_HANDLER_CODE, COMPACT_LATIN_HANDLER_PC);
+
+  const tableStart =
+    COMPACT_LATIN_HANDLER_PC + COMPACT_LATIN_HANDLER_CODE.length;
+  for (let i = 0; i < COMPACT_LATIN_TABLE.length; i += 1) {
+    const word = COMPACT_LATIN_TABLE[i]?.targetWord ?? 0x0020;
+    rom[tableStart + i * 2] = word & 0xff;
+    rom[tableStart + i * 2 + 1] = (word >> 8) & 0xff;
+  }
+
+  return true;
+}
 
 function parseHexOffset(hex: string): number {
   const val = Number.parseInt(hex, 16);
@@ -58,40 +248,78 @@ function parseHexOffset(hex: string): number {
   return val;
 }
 
-function measureNullTerminatedBytes(
+function readUint16LE(rom: Uint8Array, offset: number): number {
+  return (rom[offset] ?? 0) | ((rom[offset + 1] ?? 0) << 8);
+}
+
+function readNullTerminatedCopy(
   rom: Uint8Array,
   offset: number,
-  maxScan = 256,
-): number {
-  let len = 0;
-  while (
-    len < maxScan &&
-    offset + len < rom.length &&
-    rom[offset + len] !== 0x00
-  ) {
-    len += 1;
+  maxScan = 512,
+): Uint8Array {
+  const limit = Math.min(rom.length, offset + maxScan);
+  let end = offset;
+  while (end < limit) {
+    const b = rom[end] ?? 0;
+    if (b === 0x00) {
+      break;
+    }
+    if (b < 0x20 && end + 1 < limit) {
+      end += 2;
+    } else {
+      end += 1;
+    }
   }
-  return len;
+  return rom.slice(offset, end);
+}
+
+function bytesKey(bytes: Uint8Array): string {
+  return Buffer.from(bytes).toString('hex');
 }
 
 export class ToCv2InsertionAdapter implements InsertionAdapter {
   readonly name = 'to-cv2-native-inserter';
-  readonly version = '0.1.0';
+  readonly version = '0.3.0';
 
   insert(input: InsertionInput): InsertionResult {
     const rom = new Uint8Array(input.cv2RomBytes);
-    let bank06AllocCursor = BANK06_FREE_START;
+    const compactLatinHookInstalled = tryInstallCompactLatinHook(rom);
+    const encodeText = compactLatinHookInstalled
+      ? encodeCompactLocalizedToCv2Text
+      : encodeLocalizedToCv2Text;
 
     let insertedCount = 0;
     let bank06UpdatedCount = 0;
     let bank06RelocatedCount = 0;
     let cv2ExtendedUpdatedCount = 0;
+    let compressedUpdatedCount = 0;
     const logs: string[] = [];
     const warnings: string[] = [];
 
+    if (compactLatinHookInstalled) {
+      logs.push(
+        `Installed 20-slot <0xF0 single-byte Latin decoder hook ($81:C8BC -> $E3:C100, 0xDC..0xEF).`,
+      );
+    }
+
+    // Separate CV2 fixed-stride, bank $06 master table, and Mode 4 compressed insertions
+    const bank06Replacements = new Map<number, Uint8Array>();
+    const compressedReplacements: Array<{
+      readonly id: string;
+      readonly pointerPc: number;
+      readonly rawPayload: Uint8Array;
+    }> = [];
+
     for (const record of input.entries) {
       const { source, translatedText } = record;
-      const encoded = encodeLocalizedToCv2Text(translatedText);
+      const region = source.location.region;
+      const isCompressed =
+        source.location.compression === 'to_cv2_mode4' ||
+        COMPRESSED_MODE4_REGIONS.has(region);
+
+      const encoded = encodeText(translatedText, {
+        allowNewline: isCompressed,
+      });
       if (encoded.unknownChars.length > 0) {
         throw new InsertionError(
           'UNENCODABLE_CHARACTER',
@@ -99,10 +327,8 @@ export class ToCv2InsertionAdapter implements InsertionAdapter {
         );
       }
 
-      const region = source.location.region;
-      const offset = parseHexOffset(source.location.offsetHex);
-
       if (region in FIXED_STRIDE_REGIONS) {
+        const offset = parseHexOffset(source.location.offsetHex);
         const stride = FIXED_STRIDE_REGIONS[region] ?? 16;
         const maxPayload = stride - 1;
         if (encoded.bytes.length > maxPayload) {
@@ -126,40 +352,43 @@ export class ToCv2InsertionAdapter implements InsertionAdapter {
       }
 
       if (region === 'bank06_master_strings') {
+        const tableIndex = source.location.tableIndex;
+        if (
+          tableIndex === undefined ||
+          tableIndex < 0 ||
+          tableIndex >= BANK06_PTR_COUNT
+        ) {
+          throw new InsertionError(
+            'MISSING_POINTER_ADDRESS',
+            `Bank $06 entry "${source.id}" has an invalid or missing tableIndex.`,
+          );
+        }
+        bank06Replacements.set(tableIndex, encoded.bytes);
+        bank06UpdatedCount += 1;
+        insertedCount += 1;
+        continue;
+      }
+
+      if (isCompressed) {
         if (!source.location.pointerAddressHex) {
           throw new InsertionError(
             'MISSING_POINTER_ADDRESS',
-            `Bank $06 entry "${source.id}" is missing pointerAddressHex.`,
+            `Compressed entry "${source.id}" is missing pointerAddressHex.`,
           );
         }
-        const ptrAddr = parseHexOffset(source.location.pointerAddressHex);
-        const origLen = measureNullTerminatedBytes(rom, offset);
-
-        if (encoded.bytes.length <= origLen) {
-          // Fits cleanly in-place without consuming bank $06 free tail
-          rom.fill(0x00, offset, offset + origLen + 1);
-          rom.set(encoded.bytes, offset);
-        } else {
-          const needed = encoded.bytes.length + 1;
-          if (bank06AllocCursor + needed > BANK06_FREE_END) {
-            throw new InsertionError(
-              'BANK06_SPACE_EXHAUSTED',
-              `Bank $06 free space exhausted while relocating "${source.id}" (need ${needed} bytes, ${BANK06_FREE_END - bank06AllocCursor} remaining).`,
-            );
-          }
-
-          const targetPc = bank06AllocCursor;
-          rom.set(encoded.bytes, targetPc);
-          rom[targetPc + encoded.bytes.length] = 0x00;
-          bank06AllocCursor += needed;
-
-          const lorom16 = 0x8000 + (targetPc - BANK06_BASE_PC);
-          rom[ptrAddr] = lorom16 & 0xff;
-          rom[ptrAddr + 1] = (lorom16 >> 8) & 0xff;
-          bank06RelocatedCount += 1;
+        const pointerPc = parseHexOffset(source.location.pointerAddressHex);
+        if (pointerPc + 3 > rom.length) {
+          throw new InsertionError(
+            'ROM_BOUNDS_EXCEEDED',
+            `Compressed entry "${source.id}" pointer address ${source.location.pointerAddressHex} exceeds ROM bounds.`,
+          );
         }
-
-        bank06UpdatedCount += 1;
+        compressedReplacements.push({
+          id: source.id,
+          pointerPc,
+          rawPayload: encoded.bytes,
+        });
+        compressedUpdatedCount += 1;
         insertedCount += 1;
         continue;
       }
@@ -169,8 +398,191 @@ export class ToCv2InsertionAdapter implements InsertionAdapter {
       );
     }
 
+    // Repack & deduplicate bank $06 master strings cleanly across verified safe regions
+    if (bank06Replacements.size > 0) {
+      const originalPayloads: Array<{
+        readonly index: number;
+        readonly originalPc: number;
+        readonly bytes: Uint8Array;
+      }> = [];
+
+      for (let idx = 0; idx < BANK06_PTR_COUNT; idx += 1) {
+        const ptrAddr = BANK06_PTR_TABLE_PC + idx * 2;
+        const ptr16 = readUint16LE(rom, ptrAddr);
+        const origPc =
+          ptr16 >= 0x8000 ? BANK06_BASE_PC + (ptr16 - 0x8000) : 0x60030;
+        const replacement = bank06Replacements.get(idx);
+        const payload = replacement ?? readNullTerminatedCopy(rom, origPc);
+        originalPayloads.push({
+          index: idx,
+          originalPc: origPc,
+          bytes: payload,
+        });
+      }
+
+      // Clear safe regions before repacking (never touching $060000-$060030 or $065C18-$065DBA)
+      for (const region of BANK06_SAFE_REGIONS) {
+        rom.fill(0xff, region.start, region.end);
+      }
+
+      const totalCapacity = BANK06_SAFE_REGIONS.reduce(
+        (sum, r) => sum + (r.end - r.start),
+        0,
+      );
+
+      let regionIdx = 0;
+      let cursor = BANK06_SAFE_REGIONS[0]?.start ?? 0x60031;
+      let usedBytes = 0;
+      const dedupAddressByKey = new Map<string, number>();
+
+      const allocateString = (
+        payload: Uint8Array,
+        indexForErr: number,
+      ): number => {
+        const key = bytesKey(payload);
+        const existingPc = dedupAddressByKey.get(key);
+        if (existingPc !== undefined) {
+          return existingPc;
+        }
+
+        const needed = payload.length + 1;
+        while (regionIdx < BANK06_SAFE_REGIONS.length) {
+          const region = BANK06_SAFE_REGIONS[regionIdx];
+          if (!region) break;
+          if (cursor + needed <= region.end) {
+            const pc = cursor;
+            rom.set(payload, pc);
+            rom[pc + payload.length] = 0x00;
+            cursor += needed;
+            usedBytes += needed;
+            dedupAddressByKey.set(key, pc);
+            return pc;
+          }
+          regionIdx += 1;
+          const nextRegion = BANK06_SAFE_REGIONS[regionIdx];
+          if (nextRegion) {
+            cursor = nextRegion.start;
+          }
+        }
+
+        throw new InsertionError(
+          'BANK06_SPACE_EXHAUSTED',
+          `Bank $06 repacked space exhausted at pointer index ${indexForErr} (need ${needed} bytes; used ${usedBytes}/${totalCapacity} bytes).`,
+        );
+      };
+
+      for (const item of originalPayloads) {
+        const targetPc =
+          item.bytes.length === 0 && item.originalPc === 0x60030
+            ? 0x60030
+            : allocateString(item.bytes, item.index);
+        if (
+          targetPc !== item.originalPc &&
+          bank06Replacements.has(item.index)
+        ) {
+          bank06RelocatedCount += 1;
+        }
+        const ptrAddr = BANK06_PTR_TABLE_PC + item.index * 2;
+        const lorom16 = 0x8000 + (targetPc - BANK06_BASE_PC);
+        rom[ptrAddr] = lorom16 & 0xff;
+        rom[ptrAddr + 1] = (lorom16 >> 8) & 0xff;
+      }
+
+      logs.push(
+        `Repacked bank $06 master table (${dedupAddressByKey.size} unique strings, ${usedBytes}/${totalCapacity} bytes used, ${totalCapacity - usedBytes} bytes free).`,
+      );
+    }
+
+    // Compress and relocate Mode 4 entries into verified CV2 free space, strictly respecting 32 KiB LoROM bank boundaries
+    if (compressedReplacements.length > 0) {
+      if (!hasToCv2Mode4Dictionary(rom, TO_CV2_DICT_HEADER_PC)) {
+        throw new InsertionError(
+          'MISSING_MODE4_DICTIONARY',
+          `Cannot insert Mode 4 compressed entries: ROM is missing valid Mode 4 dictionary at 0x${TO_CV2_DICT_HEADER_PC.toString(16)}.`,
+        );
+      }
+
+      const lenBits = rom[TO_CV2_DICT_HEADER_PC + 1] ?? 3;
+      const dictIndex: Mode4DictionaryIndex = buildMode4DictionaryIndex(
+        rom.subarray(
+          TO_CV2_DICT_DATA_PC,
+          TO_CV2_DICT_DATA_PC + TO_CV2_DICT_SIZE,
+        ),
+        lenBits,
+      );
+
+      let freeRegionIdx = 0;
+      let cursor = COMPRESSED_FREE_REGIONS[0]?.start ?? 0x34a400;
+      let usedCompressedBytes = 0;
+      const totalCompressedCapacity = COMPRESSED_FREE_REGIONS.reduce(
+        (sum, r) => sum + (r.end - r.start),
+        0,
+      );
+      const dedupCompressedPc = new Map<string, number>();
+
+      const allocateCompressedBlob = (
+        blob: Uint8Array,
+        entryId: string,
+      ): number => {
+        const key = bytesKey(blob);
+        const existingPc = dedupCompressedPc.get(key);
+        if (existingPc !== undefined) {
+          return existingPc;
+        }
+
+        while (freeRegionIdx < COMPRESSED_FREE_REGIONS.length) {
+          const region = COMPRESSED_FREE_REGIONS[freeRegionIdx];
+          if (!region) break;
+          if (cursor < region.start) {
+            cursor = region.start;
+          }
+
+          // Never cross a 32 KiB SNES LoROM bank boundary ($xx:FFFF -> $(xx+1):8000)
+          const bankEnd = Math.min(region.end, ((cursor >> 15) + 1) << 15);
+          if (cursor + blob.length <= bankEnd) {
+            const targetPc = cursor;
+            rom.set(blob, targetPc);
+            cursor += blob.length;
+            usedCompressedBytes += blob.length;
+            dedupCompressedPc.set(key, targetPc);
+            return targetPc;
+          }
+
+          if (bankEnd < region.end) {
+            cursor = bankEnd;
+            continue;
+          }
+
+          freeRegionIdx += 1;
+          const nextRegion = COMPRESSED_FREE_REGIONS[freeRegionIdx];
+          if (nextRegion) {
+            cursor = nextRegion.start;
+          }
+        }
+
+        throw new InsertionError(
+          'COMPRESSED_SPACE_EXHAUSTED',
+          `CV2 compressed free space exhausted while relocating "${entryId}" (need ${blob.length} bytes; used ${usedCompressedBytes}/${totalCompressedCapacity} bytes).`,
+        );
+      };
+
+      for (const item of compressedReplacements) {
+        const compressedBlob = compressToCv2Mode4(item.rawPayload, dictIndex);
+        const targetPc = allocateCompressedBlob(compressedBlob, item.id);
+        const bank = 0x80 | (targetPc >> 15);
+        const addr = 0x8000 | (targetPc & 0x7fff);
+        rom[item.pointerPc] = addr & 0xff;
+        rom[item.pointerPc + 1] = (addr >> 8) & 0xff;
+        rom[item.pointerPc + 2] = bank;
+      }
+
+      logs.push(
+        `Relocated ${compressedReplacements.length} Mode 4 compressed entries (${dedupCompressedPc.size} unique blobs, ${usedCompressedBytes}/${totalCompressedCapacity} bytes used in CV2 free banks).`,
+      );
+    }
+
     logs.push(
-      `Inserted ${insertedCount} translated entries (${bank06UpdatedCount} bank $06 [${bank06RelocatedCount} relocated using ${bank06AllocCursor - BANK06_FREE_START}/${BANK06_FREE_END - BANK06_FREE_START} free bytes], ${cv2ExtendedUpdatedCount} CV2 extended).`,
+      `Inserted ${insertedCount} translated entries (${bank06UpdatedCount} bank $06 [${bank06RelocatedCount} relocated], ${cv2ExtendedUpdatedCount} CV2 extended, ${compressedUpdatedCount} Mode 4 compressed).`,
     );
 
     return {
@@ -179,6 +591,8 @@ export class ToCv2InsertionAdapter implements InsertionAdapter {
       bank06UpdatedCount,
       bank06RelocatedCount,
       cv2ExtendedUpdatedCount,
+      compressedUpdatedCount,
+      compactLatinHookInstalled,
       logs,
       warnings,
     };

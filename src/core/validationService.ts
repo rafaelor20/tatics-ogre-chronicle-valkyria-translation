@@ -8,6 +8,7 @@ import { openProject } from './projectService';
 import {
   ExtractedCategoryFileSchema,
   LocaleProfileSchema,
+  TextCategorySchema,
   TranslationCategoryFileSchema,
   type LocaleProfile,
   type SourceTextEntry,
@@ -142,8 +143,11 @@ export async function runProjectValidation(
     resolvedRoot,
     `translations/${input.locale}`,
   );
-  const translationFiles = (await listJsonFiles(localeDir)).filter(
-    (name) => name !== 'locale.json',
+  const validCategoryFiles = new Set(
+    TextCategorySchema.options.map((cat) => `${cat}.json`),
+  );
+  const translationFiles = (await listJsonFiles(localeDir)).filter((name) =>
+    validCategoryFiles.has(name),
   );
 
   const transByCategory = new Map<
@@ -269,6 +273,7 @@ export async function runProjectValidation(
       }
 
       // Character validation
+      const allowNewline = source.location.compression === 'to_cv2_mode4';
       if (allowedCharSet) {
         const stripped = stripControlCodeTokens(translatedText).replaceAll(
           '\n',
@@ -287,7 +292,9 @@ export async function runProjectValidation(
           });
         }
       } else {
-        const encoded = encodeLocalizedToCv2Text(translatedText);
+        const encoded = encodeLocalizedToCv2Text(translatedText, {
+          allowNewline,
+        });
         if (encoded.unknownChars.length > 0) {
           const unique = Array.from(new Set(encoded.unknownChars));
           pushIssue({
@@ -310,7 +317,8 @@ export async function runProjectValidation(
       ) {
         const encodedBytes = allowedCharSet
           ? new TextEncoder().encode(translatedText).length
-          : encodeLocalizedToCv2Text(translatedText).bytes.length;
+          : encodeLocalizedToCv2Text(translatedText, { allowNewline }).bytes
+              .length;
         if (encodedBytes > maxBytes) {
           pushIssue({
             severity: 'error',

@@ -20,6 +20,7 @@ __pycache__/
 # Build & packaging outputs
 .vite/
 out/
+release/
 coverage/
 
 # Logs

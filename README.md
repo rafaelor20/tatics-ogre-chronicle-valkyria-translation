@@ -47,19 +47,25 @@ npm run check
 
 Individual commands:
 
-| Command                    | Description                                                                           |
-| -------------------------- | ------------------------------------------------------------------------------------- |
-| `npm run typecheck`        | Run strict TypeScript checks (`tsc --noEmit`).                                        |
-| `npm run lint`             | Run `oxlint` and verify formatting with `oxfmt --check`.                              |
-| `npm run lint:fix`         | Auto-fix lint issues and format files (`oxlint --fix && oxfmt --write`).              |
-| `npm run format`           | Format source and config files with `oxfmt --write`.                                  |
-| `npm test`                 | Run Vitest unit/integration tests once (`vitest run`).                                |
-| `npm run test:watch`       | Run Vitest in watch mode.                                                             |
-| `npm run test:emu`         | Run headless Snes9x libretro runtime smoke test on the latest compiled ROM.           |
-| `npm run test:emu:compare` | Run side-by-side JP (untranslated CV2) vs. translated ROM comparison in Snes9x.       |
-| `npm run test:emu:suite`   | Run the isolated Vitest emulator smoke suite (`emu-tests/emuSmoke.test.ts`).          |
-| `npm run package`          | Build production Vite bundles and package the Electron app into `out/`.               |
-| `npm run make`             | Build platform distributables (ZIP, Squirrel/Windows, DEB/RPM when host tools exist). |
+| Command                      | Description                                                                                          |
+| ---------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `npm run typecheck`          | Run strict TypeScript checks (`tsc --noEmit`).                                                       |
+| `npm run lint`               | Run `oxlint` and verify formatting with `oxfmt --check`.                                             |
+| `npm run lint:fix`           | Auto-fix lint issues and format files (`oxlint --fix && oxfmt --write`).                             |
+| `npm run format`             | Format source and config files with `oxfmt --write`.                                                 |
+| `npm test`                   | Run Vitest unit/integration tests once (`vitest run`).                                               |
+| `npm run test:watch`         | Run Vitest in watch mode.                                                                            |
+| `npm run test:emu`           | Run headless Snes9x libretro runtime smoke test on the latest compiled ROM.                          |
+| `npm run test:emu:compare`   | Run side-by-side JP (untranslated CV2) vs. translated ROM comparison in Snes9x.                      |
+| `npm run test:emu:suite`     | Run the isolated Vitest emulator smoke suite (`emu-tests/emuSmoke.test.ts`).                         |
+| `npm run package`            | Build production Vite bundles and package the Electron app into `out/`.                              |
+| `npm run make`               | Build platform distributables via Electron Forge into `out/`.                                        |
+| `npm run build:linux`        | Build a single-file portable Linux `.AppImage` into `release/` using `electron-builder`.             |
+| `npm run build:win`          | Build a single-file portable Windows `.exe` into `release/` using `electron-builder`.                |
+| `npm run build:portable`     | Build both Linux `.AppImage` and Windows portable `.exe` into `release/` locally.                    |
+| `npm run build:docker:linux` | Build portable Linux `.AppImage` inside Docker (`docker-compose.build.yml`).                         |
+| `npm run build:docker:win`   | Build portable Windows `.exe` inside Docker (`electronuserland/builder:22-wine`).                    |
+| `npm run build:docker:all`   | Build both portable Linux `.AppImage` and Windows `.exe` inside Docker (`docker-compose.build.yml`). |
 
 ## Repository Structure
 

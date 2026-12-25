@@ -1,0 +1,32 @@
+appId: com.tacticsogre.cv.workbench
+productName: Tactics Ogre CV Translation Workbench
+asar: true
+
+directories:
+  output: release
+
+# Strictly include only compiled Vite bundles and package metadata.
+# Guarantees local ROMs, patches, translations, and dev files are never packaged.
+files:
+  - .vite/**/*
+  - package.json
+  - '!node_modules/**/*'
+
+linux:
+  category: Development
+  executableName: tactics-ogre-cv-workbench
+  artifactName: ${name}-${version}-linux-${arch}.${ext}
+  target:
+    - target: AppImage
+      arch:
+        - x64
+
+win:
+  artifactName: ${name}-${version}-win-${arch}-portable.${ext}
+  target:
+    - target: portable
+      arch:
+        - x64
+
+portable:
+  artifactName: ${name}-${version}-win-${arch}-portable.${ext}

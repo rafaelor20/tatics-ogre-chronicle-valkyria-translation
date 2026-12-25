@@ -17,6 +17,7 @@
     "project.json",
     "translation-project/**",
     "out/**",
+    "release/**",
     ".vite/**"
   ]
 }

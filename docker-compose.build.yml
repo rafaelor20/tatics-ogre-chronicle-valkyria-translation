@@ -1,0 +1,52 @@
+x-builder-common: &builder-common
+  working_dir: /project
+  environment:
+    ELECTRON_CACHE: /root/.cache/electron
+    ELECTRON_BUILDER_CACHE: /root/.cache/electron-builder
+    NPM_CONFIG_CACHE: /root/.cache/npm
+  volumes:
+    - .:/project
+    - builder_node_modules:/project/node_modules
+    - builder_electron_cache:/root/.cache/electron
+    - builder_eb_cache:/root/.cache/electron-builder
+    - builder_npm_cache:/root/.cache/npm
+  # Isolate local ROMs/translations so the build container never accesses them
+  tmpfs:
+    - /project/translation-project
+
+services:
+  build-linux:
+    <<: *builder-common
+    image: electronuserland/builder:22
+    command: >
+      bash -lc "
+        npm ci --no-audit --no-fund &&
+        npm run build:bundles &&
+        npx electron-builder --linux AppImage --x64 --publish never
+      "
+
+  build-win:
+    <<: *builder-common
+    image: electronuserland/builder:22-wine
+    command: >
+      bash -lc "
+        npm ci --no-audit --no-fund &&
+        npm run build:bundles &&
+        npx electron-builder --win portable --x64 --publish never
+      "
+
+  build-all:
+    <<: *builder-common
+    image: electronuserland/builder:22-wine
+    command: >
+      bash -lc "
+        npm ci --no-audit --no-fund &&
+        npm run build:bundles &&
+        npx electron-builder --linux AppImage --win portable --x64 --publish never
+      "
+
+volumes:
+  builder_node_modules:
+  builder_electron_cache:
+  builder_eb_cache:
+  builder_npm_cache:

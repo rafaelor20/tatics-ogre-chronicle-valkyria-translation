@@ -11,4 +11,5 @@ export * from './interchangeCodecs';
 export * from './interchangeService';
 export * from './validationService';
 export * from './buildService';
+export * from './workbenchState';
 export * from './ipcTypes';

@@ -308,31 +308,33 @@ export function InterchangeView(props: InterchangeViewProps) {
 
             {importPreview.updates.length > 0 ? (
               <>
-                <table className="data-table">
-                  <thead>
-                    <tr>
-                      <th>Entry ID</th>
-                      <th>Current</th>
-                      <th>Incoming</th>
-                      <th>Status</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {importPreview.updates.slice(0, 30).map((u) => (
-                      <tr key={u.entryId}>
-                        <td className="monospace">
-                          {u.entryId}
-                          {u.isConflict ? ' ⚠' : ''}
-                        </td>
-                        <td>{u.currentTranslatedText ?? '—'}</td>
-                        <td>{u.incomingTranslatedText ?? '—'}</td>
-                        <td>
-                          {u.currentStatus} &rarr; {u.incomingStatus}
-                        </td>
+                <div className="table-scroll">
+                  <table className="data-table">
+                    <thead>
+                      <tr>
+                        <th>Entry ID</th>
+                        <th>Current</th>
+                        <th>Incoming</th>
+                        <th>Status</th>
                       </tr>
-                    ))}
-                  </tbody>
-                </table>
+                    </thead>
+                    <tbody>
+                      {importPreview.updates.slice(0, 30).map((u) => (
+                        <tr key={u.entryId}>
+                          <td className="monospace">
+                            {u.entryId}
+                            {u.isConflict ? ' ⚠' : ''}
+                          </td>
+                          <td>{u.currentTranslatedText ?? '—'}</td>
+                          <td>{u.incomingTranslatedText ?? '—'}</td>
+                          <td>
+                            {u.currentStatus} &rarr; {u.incomingStatus}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
 
                 <div className="source-item">
                   <label className="checkbox-row">

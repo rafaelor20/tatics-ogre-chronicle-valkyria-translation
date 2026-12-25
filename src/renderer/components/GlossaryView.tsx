@@ -134,51 +134,54 @@ export function GlossaryView(props: GlossaryViewProps) {
           </div>
 
           {visibleTerms.length > 0 ? (
-            <table className="data-table">
-              <thead>
-                <tr>
-                  <th>Source</th>
-                  <th>{activeLocale}</th>
-                  <th>Category</th>
-                  <th>Actions</th>
-                </tr>
-              </thead>
-              <tbody>
-                {visibleTerms.map((term) => (
-                  <tr key={term.id}>
-                    <td>
-                      <div>{term.sourceTerm}</div>
-                      <div className="muted monospace">{term.id}</div>
-                    </td>
-                    <td>
-                      {term.doNotTranslate
-                        ? '(Do not translate)'
-                        : (term.translations[activeLocale]?.join(', ') ?? '—')}
-                    </td>
-                    <td>{term.category ?? '—'}</td>
-                    <td>
-                      <div className="action-row">
-                        <button
-                          type="button"
-                          className="btn-secondary"
-                          onClick={() => loadIntoForm(term)}
-                        >
-                          Edit
-                        </button>
-                        <button
-                          type="button"
-                          className="btn-secondary"
-                          disabled={busy}
-                          onClick={() => void handleDelete(term.id)}
-                        >
-                          Delete
-                        </button>
-                      </div>
-                    </td>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr>
+                    <th>Source</th>
+                    <th>{activeLocale}</th>
+                    <th>Category</th>
+                    <th>Actions</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody>
+                  {visibleTerms.map((term) => (
+                    <tr key={term.id}>
+                      <td>
+                        <div>{term.sourceTerm}</div>
+                        <div className="muted monospace">{term.id}</div>
+                      </td>
+                      <td>
+                        {term.doNotTranslate
+                          ? '(Do not translate)'
+                          : (term.translations[activeLocale]?.join(', ') ??
+                            '—')}
+                      </td>
+                      <td>{term.category ?? '—'}</td>
+                      <td>
+                        <div className="action-row">
+                          <button
+                            type="button"
+                            className="btn-secondary"
+                            onClick={() => loadIntoForm(term)}
+                          >
+                            Edit
+                          </button>
+                          <button
+                            type="button"
+                            className="btn-secondary"
+                            disabled={busy}
+                            onClick={() => void handleDelete(term.id)}
+                          >
+                            Delete
+                          </button>
+                        </div>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           ) : (
             <p className="muted">No glossary terms yet.</p>
           )}

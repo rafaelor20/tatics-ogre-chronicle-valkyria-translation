@@ -46,6 +46,7 @@ import type {
   UpdateLocaleProfileInput,
 } from '../core/translationService';
 import type { ValidationReport } from '../core/validationService';
+import type { ReopenedProjectResult } from '../core/workbenchState';
 
 export interface WorkbenchBridge {
   getAppInfo: () => Promise<WorkbenchInfo>;
@@ -59,6 +60,7 @@ export interface WorkbenchBridge {
     name: string;
   }) => Promise<IpcResult<Project>>;
   openProject: (payload: { projectDir: string }) => Promise<IpcResult<Project>>;
+  reopenLastProject: () => Promise<IpcResult<ReopenedProjectResult | null>>;
   getProjectSummary: (payload: {
     projectDir: string;
   }) => Promise<IpcResult<ProjectSummary>>;
@@ -156,6 +158,7 @@ export interface WorkbenchBridge {
   onExternalSyncChange: (
     listener: (payload: { projectDir: string }) => void,
   ) => () => void;
+  onMenuChangeProject: (listener: () => void) => () => void;
   generateExportPackage: (payload: {
     projectDir: string;
     locale: string;
@@ -209,6 +212,7 @@ const bridge: WorkbenchBridge = {
   pickFile: (payload) => ipcRenderer.invoke('dialog:pickFile', payload),
   createProject: (payload) => ipcRenderer.invoke('project:create', payload),
   openProject: (payload) => ipcRenderer.invoke('project:open', payload),
+  reopenLastProject: () => ipcRenderer.invoke('project:reopenLast'),
   getProjectSummary: (payload) =>
     ipcRenderer.invoke('project:getSummary', payload),
   updateProjectSettings: (payload) =>
@@ -256,6 +260,15 @@ const bridge: WorkbenchBridge = {
     ipcRenderer.on('sync:externalChange', wrapped);
     return () => {
       ipcRenderer.off('sync:externalChange', wrapped);
+    };
+  },
+  onMenuChangeProject: (listener) => {
+    const wrapped = () => {
+      listener();
+    };
+    ipcRenderer.on('menu:changeProject', wrapped);
+    return () => {
+      ipcRenderer.off('menu:changeProject', wrapped);
     };
   },
   generateExportPackage: (payload) =>

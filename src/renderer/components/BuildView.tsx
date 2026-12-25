@@ -255,48 +255,50 @@ export function BuildView(props: BuildViewProps) {
       <section className="workbench-card" aria-label="Build history">
         <h2>Build History &amp; Reproducible Manifests</h2>
         {builds.length > 0 ? (
-          <table className="data-table">
-            <thead>
-              <tr>
-                <th>Build ID</th>
-                <th>Locale</th>
-                <th>Target Mode</th>
-                <th>Patches</th>
-                <th>Status</th>
-                <th>Logs</th>
-              </tr>
-            </thead>
-            <tbody>
-              {builds.map((b) => (
-                <tr key={b.buildId}>
-                  <td className="monospace">{b.buildId}</td>
-                  <td>{b.locale}</td>
-                  <td className="monospace">{b.patchTargetMode}</td>
-                  <td className="monospace">
-                    {b.outputs.patches
-                      .map((p) => p.format.toUpperCase())
-                      .join(', ')}
-                  </td>
-                  <td>
-                    <span
-                      className={`badge ${b.status === 'succeeded' ? 'badge-verified' : 'status-error'}`}
-                    >
-                      {b.status === 'succeeded' ? '✓ Succeeded' : '✕ Failed'}
-                    </span>
-                  </td>
-                  <td>
-                    <button
-                      type="button"
-                      className="btn-secondary"
-                      onClick={() => void handleViewLog(b.buildId)}
-                    >
-                      View Log
-                    </button>
-                  </td>
+          <div className="table-scroll">
+            <table className="data-table">
+              <thead>
+                <tr>
+                  <th>Build ID</th>
+                  <th>Locale</th>
+                  <th>Target Mode</th>
+                  <th>Patches</th>
+                  <th>Status</th>
+                  <th>Logs</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {builds.map((b) => (
+                  <tr key={b.buildId}>
+                    <td className="monospace">{b.buildId}</td>
+                    <td>{b.locale}</td>
+                    <td className="monospace">{b.patchTargetMode}</td>
+                    <td className="monospace">
+                      {b.outputs.patches
+                        .map((p) => p.format.toUpperCase())
+                        .join(', ')}
+                    </td>
+                    <td>
+                      <span
+                        className={`badge ${b.status === 'succeeded' ? 'badge-verified' : 'status-error'}`}
+                      >
+                        {b.status === 'succeeded' ? '✓ Succeeded' : '✕ Failed'}
+                      </span>
+                    </td>
+                    <td>
+                      <button
+                        type="button"
+                        className="btn-secondary"
+                        onClick={() => void handleViewLog(b.buildId)}
+                      >
+                        View Log
+                      </button>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         ) : (
           <p className="muted">No builds recorded yet.</p>
         )}

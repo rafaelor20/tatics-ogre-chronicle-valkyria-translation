@@ -1,4 +1,4 @@
-import { BrowserWindow, dialog, ipcMain, shell } from 'electron';
+import { app, BrowserWindow, dialog, ipcMain, shell } from 'electron';
 import path from 'node:path';
 import {
   ExternalToolError,
@@ -75,8 +75,16 @@ import {
   updateLocaleProfile,
 } from '../core/translationService';
 import { runProjectValidation } from '../core/validationService';
+import {
+  reopenLastProject,
+  saveLastOpenedProjectDir,
+} from '../core/workbenchState';
 
 let activeTracker: ProjectSyncTracker | null = null;
+
+function getWorkbenchStatePath(): string {
+  return path.join(app.getPath('userData'), 'workbench-state.json');
+}
 
 async function ensureTracker(projectDir: string): Promise<ProjectSyncTracker> {
   const resolved = path.resolve(projectDir);
@@ -163,6 +171,10 @@ export function registerIpcHandlers(): void {
       const parsed = CreateProjectRequestSchema.parse(payload);
       const created = await createProject(parsed);
       await ensureTracker(parsed.projectDir);
+      await saveLastOpenedProjectDir(
+        getWorkbenchStatePath(),
+        parsed.projectDir,
+      ).catch(() => {});
       return created;
     }),
   );
@@ -172,7 +184,21 @@ export function registerIpcHandlers(): void {
       const parsed = ProjectDirRequestSchema.parse(payload);
       const opened = await openProject(parsed.projectDir);
       await ensureTracker(parsed.projectDir);
+      await saveLastOpenedProjectDir(
+        getWorkbenchStatePath(),
+        parsed.projectDir,
+      ).catch(() => {});
       return opened;
+    }),
+  );
+
+  ipcMain.handle('project:reopenLast', async () =>
+    wrapIpc(async () => {
+      const reopened = await reopenLastProject(getWorkbenchStatePath());
+      if (reopened) {
+        await ensureTracker(reopened.projectDir);
+      }
+      return reopened;
     }),
   );
 

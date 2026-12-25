@@ -141,53 +141,57 @@ export function ValidationView(props: ValidationViewProps) {
           </div>
 
           {visibleIssues.length > 0 ? (
-            <table className="data-table">
-              <thead>
-                <tr>
-                  <th>Severity</th>
-                  <th>Code</th>
-                  <th>Entry / File</th>
-                  <th>Message</th>
-                  <th>Action</th>
-                </tr>
-              </thead>
-              <tbody>
-                {visibleIssues.slice(0, 200).map((issue) => (
-                  <tr key={issue.id}>
-                    <td>
-                      <span
-                        className={`badge ${
-                          issue.severity === 'error'
-                            ? 'status-error'
-                            : 'badge-pending'
-                        }`}
-                      >
-                        {issue.severity === 'error' ? '✕ Error' : '⚠ Warning'}
-                      </span>
-                    </td>
-                    <td className="monospace">{issue.code}</td>
-                    <td className="monospace">
-                      <div>{issue.entryId ?? '—'}</div>
-                      <div className="muted">{issue.filePath}</div>
-                    </td>
-                    <td>{issue.message}</td>
-                    <td>
-                      {issue.entryId ? (
-                        <button
-                          type="button"
-                          className="btn-secondary"
-                          onClick={() => onNavigateToEntry(issue.entryId ?? '')}
-                        >
-                          Inspect
-                        </button>
-                      ) : (
-                        '—'
-                      )}
-                    </td>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr>
+                    <th>Severity</th>
+                    <th>Code</th>
+                    <th>Entry / File</th>
+                    <th>Message</th>
+                    <th>Action</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody>
+                  {visibleIssues.slice(0, 200).map((issue) => (
+                    <tr key={issue.id}>
+                      <td>
+                        <span
+                          className={`badge ${
+                            issue.severity === 'error'
+                              ? 'status-error'
+                              : 'badge-pending'
+                          }`}
+                        >
+                          {issue.severity === 'error' ? '✕ Error' : '⚠ Warning'}
+                        </span>
+                      </td>
+                      <td className="monospace">{issue.code}</td>
+                      <td className="monospace">
+                        <div>{issue.entryId ?? '—'}</div>
+                        <div className="muted">{issue.filePath}</div>
+                      </td>
+                      <td>{issue.message}</td>
+                      <td>
+                        {issue.entryId ? (
+                          <button
+                            type="button"
+                            className="btn-secondary"
+                            onClick={() =>
+                              onNavigateToEntry(issue.entryId ?? '')
+                            }
+                          >
+                            Inspect
+                          </button>
+                        ) : (
+                          '—'
+                        )}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           ) : (
             <p className="muted">No validation issues match this filter.</p>
           )}

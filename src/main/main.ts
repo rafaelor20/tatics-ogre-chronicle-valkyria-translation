@@ -1,4 +1,9 @@
-import { app, BrowserWindow } from 'electron';
+import {
+  app,
+  BrowserWindow,
+  Menu,
+  type MenuItemConstructorOptions,
+} from 'electron';
 import path from 'node:path';
 import started from 'electron-squirrel-startup';
 import { registerIpcHandlers } from './ipc';
@@ -7,12 +12,44 @@ if (started) {
   app.quit();
 }
 
+function setupApplicationMenu(): void {
+  const isMac = process.platform === 'darwin';
+
+  const template: MenuItemConstructorOptions[] = [
+    ...(isMac ? [{ role: 'appMenu' as const }] : []),
+    {
+      label: 'File',
+      submenu: [
+        {
+          label: 'Change Project…',
+          accelerator: 'CmdOrCtrl+O',
+          click: () => {
+            const targetWindow =
+              BrowserWindow.getFocusedWindow() ??
+              BrowserWindow.getAllWindows()[0];
+            if (targetWindow) {
+              targetWindow.webContents.send('menu:changeProject');
+            }
+          },
+        },
+        { type: 'separator' },
+        isMac ? { role: 'close' } : { role: 'quit' },
+      ],
+    },
+    { role: 'editMenu' },
+    { role: 'viewMenu' },
+    { role: 'windowMenu' },
+  ];
+
+  Menu.setApplicationMenu(Menu.buildFromTemplate(template));
+}
+
 function createWindow(): void {
   const mainWindow = new BrowserWindow({
     width: 1200,
     height: 820,
-    minWidth: 900,
-    minHeight: 620,
+    minWidth: 420,
+    minHeight: 480,
     webPreferences: {
       preload: path.join(__dirname, 'preload.cjs'),
       contextIsolation: true,
@@ -32,6 +69,7 @@ function createWindow(): void {
 
 app.whenReady().then(() => {
   registerIpcHandlers();
+  setupApplicationMenu();
   createWindow();
 
   app.on('activate', () => {

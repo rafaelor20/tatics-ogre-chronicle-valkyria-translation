@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { getWorkbenchInfo, type WorkbenchInfo } from '../core/appInfo';
 import type {
   ExtractionRunResult,
@@ -82,6 +82,11 @@ export function App() {
   const [bannerError, setBannerError] = useState<string | null>(null);
   const [bannerSuccess, setBannerSuccess] = useState<string | null>(null);
   const [busy, setBusy] = useState<boolean>(false);
+  const busyRef = useRef<boolean>(false);
+  busyRef.current = busy;
+  const [restoringProject, setRestoringProject] = useState<boolean>(() =>
+    Boolean(typeof window !== 'undefined' && window.workbench),
+  );
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
@@ -155,6 +160,32 @@ export function App() {
       setGlossaryTerms(glossaryRes.data);
     }
   }, []);
+
+  useEffect(() => {
+    let active = true;
+    if (!window.workbench) {
+      setRestoringProject(false);
+      return;
+    }
+
+    void window.workbench
+      .reopenLastProject()
+      .then(async (res) => {
+        if (!active) return;
+        if (res.ok && res.data) {
+          await refreshProject(res.data.projectDir);
+        }
+      })
+      .finally(() => {
+        if (active) {
+          setRestoringProject(false);
+        }
+      });
+
+    return () => {
+      active = false;
+    };
+  }, [refreshProject]);
 
   const runSyncCheck = useCallback(
     async (dir: string): Promise<void> => {
@@ -262,8 +293,8 @@ export function App() {
     }
   }
 
-  async function handleOpenProject(): Promise<void> {
-    if (!window.workbench) return;
+  const handleOpenProject = useCallback(async (): Promise<void> => {
+    if (!window.workbench || busyRef.current) return;
     setBannerError(null);
     setBannerSuccess(null);
     setBusy(true);
@@ -289,12 +320,24 @@ export function App() {
 
       setRomIssues([]);
       setModIssues([]);
+      setDirtyFilePath(null);
+      setSyncDiff(null);
+      setLastExtractionRun(null);
+      setFocusEntryId(null);
       await refreshProject(picked.data);
+      setReloadToken((n) => n + 1);
       setBannerSuccess(`Opened project "${opened.data.name}".`);
     } finally {
       setBusy(false);
     }
-  }
+  }, [refreshProject]);
+
+  useEffect(() => {
+    if (!window.workbench) return;
+    return window.workbench.onMenuChangeProject(() => {
+      void handleOpenProject();
+    });
+  }, [handleOpenProject]);
 
   async function handleRegisterBaseRom(): Promise<void> {
     if (!window.workbench || !summary) return;
@@ -460,7 +503,14 @@ export function App() {
         </div>
       ) : null}
 
-      {!summary ? (
+      {restoringProject && !summary ? (
+        <section className="workbench-card" aria-label="Restoring project">
+          <h2>Loading Last Project…</h2>
+          <p className="muted">
+            Reopening your most recently used localization project.
+          </p>
+        </section>
+      ) : !summary ? (
         <section className="workbench-card" aria-label="Project setup">
           <h2>Open or Create Localization Project</h2>
           <p className="muted">
@@ -884,28 +934,30 @@ export function App() {
                     </div>
                   </dl>
 
-                  <table className="data-table">
-                    <thead>
-                      <tr>
-                        <th>Category</th>
-                        <th>Total</th>
-                        <th>Vanilla</th>
-                        <th>CV2 Modified</th>
-                        <th>CV2 Extended</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {extractionStatus.categories.map((cat) => (
-                        <tr key={cat.category}>
-                          <td className="monospace">{cat.category}</td>
-                          <td>{cat.total}</td>
-                          <td>{cat.vanilla}</td>
-                          <td>{cat.modModified}</td>
-                          <td>{cat.modCv2}</td>
+                  <div className="table-scroll">
+                    <table className="data-table">
+                      <thead>
+                        <tr>
+                          <th>Category</th>
+                          <th>Total</th>
+                          <th>Vanilla</th>
+                          <th>CV2 Modified</th>
+                          <th>CV2 Extended</th>
                         </tr>
-                      ))}
-                    </tbody>
-                  </table>
+                      </thead>
+                      <tbody>
+                        {extractionStatus.categories.map((cat) => (
+                          <tr key={cat.category}>
+                            <td className="monospace">{cat.category}</td>
+                            <td>{cat.total}</td>
+                            <td>{cat.vanilla}</td>
+                            <td>{cat.modModified}</td>
+                            <td>{cat.modCv2}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
                 </>
               ) : (
                 <p className="muted">

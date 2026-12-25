@@ -57,6 +57,7 @@ Individual commands:
 | `npm run test:watch`       | Run Vitest in watch mode.                                                             |
 | `npm run test:emu`         | Run headless Snes9x libretro runtime smoke test on the latest compiled ROM.           |
 | `npm run test:emu:compare` | Run side-by-side JP (untranslated CV2) vs. translated ROM comparison in Snes9x.       |
+| `npm run test:emu:suite`   | Run the isolated Vitest emulator smoke suite (`emu-tests/emuSmoke.test.ts`).          |
 | `npm run package`          | Build production Vite bundles and package the Electron app into `out/`.               |
 | `npm run make`             | Build platform distributables (ZIP, Squirrel/Windows, DEB/RPM when host tools exist). |
 
@@ -69,8 +70,8 @@ Individual commands:
 | `src/main/`                                                      | Electron main process, IPC handlers, atomic project file storage, and logging.                                                                                                                    |
 | `src/preload/`                                                   | Minimal hardened `contextBridge` API (`contextIsolation: true`, `nodeIntegration: false`, `sandbox: true`).                                                                                       |
 | `src/renderer/`                                                  | React + Vite desktop user interface.                                                                                                                                                              |
-| `scripts/`                                                       | Headless Libretro (`snes9x_libretro.so`) emulator smoke runner (`emu_runner.py`) and JP-vs-EN A/B visual diff runner (`emu_compare.py`).                                                          |
-| `tests/`                                                         | Deterministic Vitest unit/integration tests plus optional local real-ROM and headless Snes9x smoke suites (no copyrighted ROMs committed).                                                        |
+| `emu-tests/`                                                     | Isolated headless Libretro (`snes9x_libretro.so`) emulator test harness: `emu_runner.py`, `emu_compare.py`, `emuSmoke.test.ts`, and `vitest.config.mts`.                                          |
+| `tests/`                                                         | Deterministic Vitest software unit/integration tests plus optional local real-ROM smoke test (no external emulator required, no copyrighted ROMs committed).                                      |
 | [docs/PRODUCT_SPEC.md](docs/PRODUCT_SPEC.md)                     | Product goals, domain data model, functional behavior, UX/DX, and out-of-scope boundaries.                                                                                                        |
 | [docs/TECHNICAL_REQUIREMENTS.md](docs/TECHNICAL_REQUIREMENTS.md) | Architecture, verified ROM/mod facts, open research items, contracts, security, and testing strategy.                                                                                             |
 | [docs/TECHNICAL_DISCOVERY.md](docs/TECHNICAL_DISCOVERY.md)       | Verified Milestone 0 binary analysis of Tactics Ogre v1.2, `TO_CV2_v166.ips`, character tables, and free space.                                                                                   |

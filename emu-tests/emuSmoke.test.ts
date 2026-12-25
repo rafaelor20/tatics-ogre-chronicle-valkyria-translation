@@ -3,8 +3,51 @@ import fsSync from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 
-const LIBRETRO_CORE = path.resolve('.workbench/libretro/snes9x_libretro.so');
-const RUNNER_SCRIPT = path.resolve('scripts/emu_runner.py');
+function resolveLibretroCore(): string {
+  const filename =
+    process.platform === 'win32'
+      ? 'snes9x_libretro.dll'
+      : process.platform === 'darwin'
+        ? 'snes9x_libretro.dylib'
+        : 'snes9x_libretro.so';
+  return path.resolve('emu-tests/libretro', filename);
+}
+
+function resolvePythonCommand(): { cmd: string; prefixArgs: string[] } {
+  const envPy = process.env.PYTHON?.trim();
+  if (envPy) {
+    return { cmd: envPy, prefixArgs: [] };
+  }
+  const candidates: Array<{ cmd: string; prefixArgs: string[] }> =
+    process.platform === 'win32'
+      ? [
+          { cmd: 'py', prefixArgs: ['-3'] },
+          { cmd: 'python', prefixArgs: [] },
+          { cmd: 'python3', prefixArgs: [] },
+        ]
+      : [
+          { cmd: 'python3', prefixArgs: [] },
+          { cmd: 'python', prefixArgs: [] },
+        ];
+  for (const candidate of candidates) {
+    try {
+      execFileSync(candidate.cmd, [...candidate.prefixArgs, '--version'], {
+        stdio: 'ignore',
+        timeout: 5_000,
+      });
+      return candidate;
+    } catch {
+      // Try next candidate
+    }
+  }
+  return {
+    cmd: process.platform === 'win32' ? 'python' : 'python3',
+    prefixArgs: [],
+  };
+}
+
+const LIBRETRO_CORE = resolveLibretroCore();
+const RUNNER_SCRIPT = path.resolve('emu-tests/emu_runner.py');
 
 function findLatestCompiledRom(): string | null {
   const candidates = [
@@ -18,7 +61,7 @@ function findLatestCompiledRom(): string | null {
     for (const entry of fsSync.readdirSync(buildsDir, {
       withFileTypes: true,
     })) {
-      if (!entry.isDirectory()) continue;
+      if (!entry.isDirectory() || entry.name === 'compare-jp-vs-en') continue;
       const dirPath = path.join(buildsDir, entry.name);
       for (const file of fsSync.readdirSync(dirPath)) {
         if (file.startsWith('tactics-ogre-cv2-') && file.endsWith('.sfc')) {
@@ -65,9 +108,11 @@ describe.skipIf(!CAN_RUN_EMU)(
   () => {
     it('boots the compiled ROM and navigates Title -> 2nd Menu -> Name Entry -> Confirm -> Birthday without crashing', () => {
       const outDir = path.join(path.dirname(LATEST_ROM!), 'screenshots');
+      const python = resolvePythonCommand();
       execFileSync(
-        'python3',
+        python.cmd,
         [
+          ...python.prefixArgs,
           RUNNER_SCRIPT,
           '--core',
           LIBRETRO_CORE,

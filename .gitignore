@@ -2,6 +2,7 @@
 source/
 builds/
 .workbench/
+emu-tests/libretro/
 translation-project/source/
 translation-project/builds/
 translation-project/.workbench/
@@ -13,6 +14,7 @@ translation-project/
 node_modules/
 .npm
 .oxlintcache
+__pycache__/
 *.tsbuildinfo
 
 # Build & packaging outputs

@@ -7,15 +7,15 @@ import {
   inspectSnesRom,
   recalculateSnesLoRomChecksum,
   verifyBaseRomFile,
-} from '../../src/adapters/romInspector';
-import { ToCv2ExtractionAdapter } from '../../src/adapters/extractionAdapter';
-import { ToCv2InsertionAdapter } from '../../src/adapters/insertionAdapter';
+} from '../src/adapters/romInspector';
+import { ToCv2ExtractionAdapter } from '../src/adapters/extractionAdapter';
+import { ToCv2InsertionAdapter } from '../src/adapters/insertionAdapter';
 import {
   applyBpsPatch,
   applyIpsPatch,
   createBpsPatch,
   verifyModPatchFile,
-} from '../../src/adapters/patchAdapter';
+} from '../src/adapters/patchAdapter';
 
 const REAL_BASE_ROM = path.resolve(
   'translation-project/source/original-rom/Tactics Ogre - Let Us Cling Together (J) (V1.2).sfc',

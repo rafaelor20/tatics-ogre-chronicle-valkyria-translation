@@ -12,5 +12,5 @@
     "resolveJsonModule": true,
     "types": ["node"]
   },
-  "include": ["src/**/*", "tests/**/*", "*.ts", "*.mts"]
+  "include": ["src/**/*", "tests/**/*", "emu-tests/**/*", "*.ts", "*.mts"]
 }

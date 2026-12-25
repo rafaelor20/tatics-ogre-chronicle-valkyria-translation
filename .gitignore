@@ -6,6 +6,7 @@ translation-project/source/
 translation-project/builds/
 translation-project/.workbench/
 
+# comment when a translation project is being worked on
 translation-project/
 
 # Dependencies & caches

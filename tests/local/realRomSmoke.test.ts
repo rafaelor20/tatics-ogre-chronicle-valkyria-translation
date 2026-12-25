@@ -18,13 +18,13 @@ import {
 } from '../../src/adapters/patchAdapter';
 
 const REAL_BASE_ROM = path.resolve(
-  'source/original-rom/Tactics Ogre - Let Us Cling Together (J) (V1.2).sfc',
+  'translation-project/source/original-rom/Tactics Ogre - Let Us Cling Together (J) (V1.2).sfc',
 );
 const REAL_ENG_ROM = path.resolve(
-  'source/original-rom/Tactics Ogre - Let Us Cling Together (Eng. Patched).sfc',
+  'translation-project/source/original-rom/Tactics Ogre - Let Us Cling Together (Eng. Patched).sfc',
 );
 const REAL_CV2_IPS = path.resolve(
-  'source/mod/TO_CV2_v166_repacked/TO_CV2_v166.ips',
+  'translation-project/source/mod/TO_CV2_v166_repacked/TO_CV2_v166.ips',
 );
 
 const hasRealLocalArtifacts =

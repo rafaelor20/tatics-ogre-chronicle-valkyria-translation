@@ -7,20 +7,27 @@ const LIBRETRO_CORE = path.resolve('.workbench/libretro/snes9x_libretro.so');
 const RUNNER_SCRIPT = path.resolve('scripts/emu_runner.py');
 
 function findLatestCompiledRom(): string | null {
-  const buildsDir = path.resolve('builds');
-  if (!fsSync.existsSync(buildsDir)) return null;
+  const candidates = [
+    path.resolve('translation-project/builds'),
+    path.resolve('builds'),
+  ];
   let latestPath: string | null = null;
   let latestMtime = -1;
-  for (const entry of fsSync.readdirSync(buildsDir, { withFileTypes: true })) {
-    if (!entry.isDirectory()) continue;
-    const dirPath = path.join(buildsDir, entry.name);
-    for (const file of fsSync.readdirSync(dirPath)) {
-      if (file.startsWith('tactics-ogre-cv2-') && file.endsWith('.sfc')) {
-        const full = path.join(dirPath, file);
-        const mtime = fsSync.statSync(full).mtimeMs;
-        if (mtime > latestMtime) {
-          latestMtime = mtime;
-          latestPath = full;
+  for (const buildsDir of candidates) {
+    if (!fsSync.existsSync(buildsDir)) continue;
+    for (const entry of fsSync.readdirSync(buildsDir, {
+      withFileTypes: true,
+    })) {
+      if (!entry.isDirectory()) continue;
+      const dirPath = path.join(buildsDir, entry.name);
+      for (const file of fsSync.readdirSync(dirPath)) {
+        if (file.startsWith('tactics-ogre-cv2-') && file.endsWith('.sfc')) {
+          const full = path.join(dirPath, file);
+          const mtime = fsSync.statSync(full).mtimeMs;
+          if (mtime > latestMtime) {
+            latestMtime = mtime;
+            latestPath = full;
+          }
         }
       }
     }

@@ -15,6 +15,7 @@
     "schemas/**",
     "patches/**",
     "project.json",
+    "translation-project/**",
     "out/**",
     ".vite/**"
   ]

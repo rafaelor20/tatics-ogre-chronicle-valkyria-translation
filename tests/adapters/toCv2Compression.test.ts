@@ -87,10 +87,10 @@ describe('toCv2Compression (Mode 4 static-dictionary LZSS)', () => {
   });
 
   const realBase = path.resolve(
-    'source/original-rom/Tactics Ogre - Let Us Cling Together (J) (V1.2).sfc',
+    'translation-project/source/original-rom/Tactics Ogre - Let Us Cling Together (J) (V1.2).sfc',
   );
   const realIps = path.resolve(
-    'source/mod/TO_CV2_v166_repacked/TO_CV2_v166.ips',
+    'translation-project/source/mod/TO_CV2_v166_repacked/TO_CV2_v166.ips',
   );
 
   it.skipIf(!fsSync.existsSync(realBase) || !fsSync.existsSync(realIps))(

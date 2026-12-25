@@ -87,24 +87,26 @@ def main() -> int:
         "--base-rom",
         type=pathlib.Path,
         default=pathlib.Path(
-            "source/original-rom/Tactics Ogre - Let Us Cling Together (J) (V1.2).sfc"
+            "translation-project/source/original-rom/Tactics Ogre - Let Us Cling Together (J) (V1.2).sfc"
         ),
     )
     parser.add_argument(
         "--mod-ips",
         type=pathlib.Path,
-        default=pathlib.Path("source/mod/TO_CV2_v166_repacked/TO_CV2_v166.ips"),
+        default=pathlib.Path(
+            "translation-project/source/mod/TO_CV2_v166_repacked/TO_CV2_v166.ips"
+        ),
     )
     parser.add_argument(
         "--translated-rom",
         type=pathlib.Path,
         default=None,
-        help="Path to compiled translated .sfc ROM (defaults to latest builds/*/tactics-ogre-cv2-*.sfc)",
+        help="Path to compiled translated .sfc ROM (defaults to latest translation-project/builds/*/tactics-ogre-cv2-*.sfc)",
     )
     parser.add_argument(
         "--out-dir",
         type=pathlib.Path,
-        default=pathlib.Path("builds/compare-jp-vs-en"),
+        default=pathlib.Path("translation-project/builds/compare-jp-vs-en"),
     )
     parser.add_argument("--scenario", type=pathlib.Path, default=None)
     args = parser.parse_args()

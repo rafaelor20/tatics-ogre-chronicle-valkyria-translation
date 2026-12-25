@@ -2,6 +2,9 @@
 source/
 builds/
 .workbench/
+translation-project/source/
+translation-project/builds/
+translation-project/.workbench/
 
 # Dependencies & caches
 node_modules/

@@ -606,14 +606,19 @@ def run_scenario(
     return report
 
 
-def find_latest_compiled_rom(builds_dir: pathlib.Path = pathlib.Path("builds")) -> pathlib.Path | None:
-    if not builds_dir.exists():
-        return None
-    candidates = sorted(
-        builds_dir.glob("*/tactics-ogre-cv2-*.sfc"),
-        key=lambda p: p.stat().st_mtime,
-        reverse=True,
+def find_latest_compiled_rom(
+    builds_dir: pathlib.Path | None = None,
+) -> pathlib.Path | None:
+    search_dirs = (
+        [builds_dir]
+        if builds_dir is not None
+        else [pathlib.Path("translation-project/builds"), pathlib.Path("builds")]
     )
+    candidates: list[pathlib.Path] = []
+    for d in search_dirs:
+        if d.exists():
+            candidates.extend(d.glob("*/tactics-ogre-cv2-*.sfc"))
+    candidates.sort(key=lambda p: p.stat().st_mtime, reverse=True)
     return candidates[0] if candidates else None
 
 

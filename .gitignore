@@ -6,6 +6,8 @@ translation-project/source/
 translation-project/builds/
 translation-project/.workbench/
 
+translation-project/
+
 # Dependencies & caches
 node_modules/
 .npm

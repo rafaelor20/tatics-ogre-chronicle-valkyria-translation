@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { findMatchingGlossaryTerms } from '../../core/glossaryService';
 import type {
-  ExternalAppConfig,
   GlossaryTerm,
   LocaleProfile,
   TextCategory,
@@ -18,7 +17,6 @@ interface TranslationsViewProps {
   readonly locales: readonly LocaleProfile[];
   readonly activeLocale: string;
   readonly glossaryTerms: readonly GlossaryTerm[];
-  readonly externalApps: readonly ExternalAppConfig[];
   readonly reloadToken: number;
   readonly focusEntryId?: string | null;
   readonly onChangeLocale: (locale: string) => void;
@@ -43,7 +41,6 @@ export function TranslationsView(props: TranslationsViewProps) {
     locales,
     activeLocale,
     glossaryTerms,
-    externalApps,
     reloadToken,
     focusEntryId,
     onChangeLocale,
@@ -463,16 +460,6 @@ export function TranslationsView(props: TranslationsViewProps) {
                 >
                   Open JSON File Externally
                 </button>
-                {externalApps.map((app) => (
-                  <button
-                    key={app.id}
-                    type="button"
-                    className="btn-secondary"
-                    onClick={() => void handleOpenFileExternally(app.id)}
-                  >
-                    Open in {app.name}
-                  </button>
-                ))}
               </div>
 
               <div className="form-row-full">

@@ -9,7 +9,6 @@ import type { GlossaryTerm, LocaleProfile } from '../core/schemas';
 import type { ProjectSourcesVerificationResult } from '../core/sourceVerificationService';
 import type { ExternalSyncDiff } from '../core/syncService';
 import { BuildView } from './components/BuildView';
-import { ExternalAppsPanel } from './components/ExternalAppsPanel';
 import { GlossaryView } from './components/GlossaryView';
 import { InterchangeView } from './components/InterchangeView';
 import { LocaleSettingsView } from './components/LocaleSettingsView';
@@ -777,13 +776,6 @@ export function App() {
                   ) : null}
                 </div>
               </section>
-
-              <ExternalAppsPanel
-                projectDir={summary.projectDir}
-                apps={summary.project.externalApps}
-                onNotify={handleNotify}
-                onReloadProject={() => refreshProject(summary.projectDir)}
-              />
             </>
           ) : null}
 
@@ -905,7 +897,6 @@ export function App() {
               locales={locales}
               activeLocale={activeLocale}
               glossaryTerms={glossaryTerms}
-              externalApps={summary.project.externalApps}
               reloadToken={reloadToken}
               focusEntryId={focusEntryId}
               onChangeLocale={setActiveLocale}

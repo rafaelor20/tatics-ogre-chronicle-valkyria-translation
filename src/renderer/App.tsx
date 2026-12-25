@@ -32,7 +32,31 @@ interface DiagnosticIssue {
   readonly detected: string;
 }
 
+type ThemeMode = 'light' | 'dark';
+
+const THEME_STORAGE_KEY = 'workbench-theme';
+
+function getInitialTheme(): ThemeMode {
+  try {
+    const stored = window.localStorage.getItem(THEME_STORAGE_KEY);
+    if (stored === 'dark' || stored === 'light') {
+      return stored;
+    }
+  } catch {
+    // Ignore storage access failures
+  }
+  if (
+    typeof window !== 'undefined' &&
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-color-scheme: dark)').matches
+  ) {
+    return 'dark';
+  }
+  return 'light';
+}
+
 export function App() {
+  const [theme, setTheme] = useState<ThemeMode>(() => getInitialTheme());
   const [info, setInfo] = useState<WorkbenchInfo>(() => getWorkbenchInfo());
   const [projectDir, setProjectDir] = useState<string>('');
   const [newProjectName, setNewProjectName] = useState<string>(
@@ -58,6 +82,15 @@ export function App() {
   const [bannerError, setBannerError] = useState<string | null>(null);
   const [bannerSuccess, setBannerSuccess] = useState<string | null>(null);
   const [busy, setBusy] = useState<boolean>(false);
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    try {
+      window.localStorage.setItem(THEME_STORAGE_KEY, theme);
+    } catch {
+      // Ignore storage access failures
+    }
+  }, [theme]);
 
   useEffect(() => {
     let active = true;
@@ -389,10 +422,30 @@ export function App() {
   return (
     <main className="workbench-shell">
       <header className="workbench-header">
-        <h1>{info.name}</h1>
-        <p className="workbench-subtitle">
-          {info.targetGame} &middot; {info.targetMod}
-        </p>
+        <div className="workbench-header-row">
+          <div>
+            <h1>{info.name}</h1>
+            <p className="workbench-subtitle">
+              {info.targetGame} &middot; {info.targetMod}
+            </p>
+          </div>
+          <label className="theme-switch" htmlFor="dark-mode-toggle">
+            <span className="theme-switch-label">Dark Mode</span>
+            <button
+              id="dark-mode-toggle"
+              type="button"
+              role="switch"
+              aria-checked={theme === 'dark'}
+              aria-label="Toggle dark mode"
+              className={`theme-switch-track ${theme === 'dark' ? 'theme-switch-track-on' : ''}`}
+              onClick={() =>
+                setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))
+              }
+            >
+              <span className="theme-switch-thumb" aria-hidden="true" />
+            </button>
+          </label>
+        </div>
       </header>
 
       {bannerError ? (

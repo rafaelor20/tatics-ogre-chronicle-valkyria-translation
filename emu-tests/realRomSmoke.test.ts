@@ -109,6 +109,11 @@ describe.skipIf(!hasRealLocalArtifacts)(
       expect(byId.get('dialogue.a3.1214')?.sourceText).toBe(
         '『…汝の誕生日を我等に示せ。',
       );
+      expect(byId.get('dialogue.a3.2291')?.constraints?.maxBytes).toBe(480);
+      // CV2 extended movement-type names ($E2:F390, stride 16)
+      expect(byId.get('menus.cv2_move.0001')?.origin).toBe('mod_cv2');
+      expect(byId.get('menus.cv2_move.0001')?.sourceText).toBe('軽歩');
+      expect(byId.get('menus.cv2_move.0001')?.constraints?.maxBytes).toBe(15);
 
       // Insert real translations into real CV2 ROM (Bank $06, CV2 fixed-stride, AND Mode 4 compressed!), recalculate LoROM checksum, verify BPS patch & re-extraction
       const inserter = new ToCv2InsertionAdapter();
@@ -121,6 +126,10 @@ describe.skipIf(!hasRealLocalArtifacts)(
           },
           { source: byId.get('classes.cv2.00cf')!, translatedText: 'Paladin' },
           {
+            source: byId.get('menus.cv2_move.0001')!,
+            translatedText: 'Light',
+          },
+          {
             source: byId.get('menus.a3.0044')!,
             translatedText: '[10] Before Playing\n[10] Start Game[12][15]',
           },
@@ -130,6 +139,8 @@ describe.skipIf(!hasRealLocalArtifacts)(
           },
         ],
       });
+      expect(inserted.staticLatinFontInstalled).toBe(true);
+      expect(inserted.compactLatinHookInstalled).toBe(false);
       const compiled = recalculateSnesLoRomChecksum(inserted.romBytes);
       const compiledInfo = inspectSnesRom(compiled);
       expect(compiledInfo.header.checksumValid).toBe(true);
@@ -146,6 +157,7 @@ describe.skipIf(!hasRealLocalArtifacts)(
         'Ｓｏｌｄｉｅｒ',
       );
       expect(reById.get('classes.cv2.00cf')?.sourceText).toBe('Ｐａｌａｄｉｎ');
+      expect(reById.get('menus.cv2_move.0001')?.sourceText).toBe('Ｌｉｇｈｔ');
       expect(reById.get('menus.a3.0044')?.sourceText).toBe(
         '[10]　Ｂｅｆｏｒｅ　Ｐｌａｙｉｎｇ\n[10]　Ｓｔａｒｔ　Ｇａｍｅ[12][15]',
       );

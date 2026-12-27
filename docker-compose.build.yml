@@ -10,9 +10,10 @@ x-builder-common: &builder-common
     - builder_electron_cache:/root/.cache/electron
     - builder_eb_cache:/root/.cache/electron-builder
     - builder_npm_cache:/root/.cache/npm
-  # Isolate local ROMs/translations so the build container never accesses them
+  # Isolate local ROMs/translations and keep .vite ephemeral so root-owned build artifacts aren't written to the host
   tmpfs:
     - /project/translation-project
+    - /project/.vite
 
 services:
   build-linux:

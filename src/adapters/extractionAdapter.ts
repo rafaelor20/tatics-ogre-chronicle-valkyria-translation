@@ -9,6 +9,7 @@ import {
   decompressToCv2Mode4,
   hasToCv2Mode4Dictionary,
 } from './toCv2Compression';
+import { hasStaticLatinFont } from './toCv2StaticFont';
 import {
   decodeToCv2Bytes,
   decodeToCv2ScriptBytes,
@@ -142,6 +143,7 @@ function readLoromPtr24ToPc(rom: Uint8Array, ptrPc: number): number | null {
 function createBank06WordResolver(
   rom: Uint8Array,
   decodeCompactLatin: boolean,
+  decodeStaticLatin: boolean,
 ): (index: number) => string | undefined {
   const cache = new Map<number, string>();
   return (index: number): string | undefined => {
@@ -152,7 +154,10 @@ function createBank06WordResolver(
     if (ptr16 < 0x8000) return undefined;
     const pcOffset = BANK06_BASE_PC + (ptr16 - 0x8000);
     const slice = readNullTerminatedSlice(rom, pcOffset, 256);
-    const decoded = decodeToCv2Bytes(slice, { decodeCompactLatin });
+    const decoded = decodeToCv2Bytes(slice, {
+      decodeCompactLatin,
+      decodeStaticLatin,
+    });
     cache.set(index, decoded);
     return decoded;
   };
@@ -160,6 +165,7 @@ function createBank06WordResolver(
 
 interface FixedStrideTableSpec {
   readonly region: string;
+  readonly idPrefix: string;
   readonly category: TextCategory;
   readonly startOffset: number;
   readonly stride: number;
@@ -170,6 +176,7 @@ interface FixedStrideTableSpec {
 const CV2_FIXED_STRIDE_TABLES: readonly FixedStrideTableSpec[] = [
   {
     region: 'cv2_extended_class_names',
+    idPrefix: 'classes.cv2',
     category: 'classes',
     startOffset: 0x306240,
     stride: 17,
@@ -178,6 +185,7 @@ const CV2_FIXED_STRIDE_TABLES: readonly FixedStrideTableSpec[] = [
   },
   {
     region: 'cv2_extended_item_names',
+    idPrefix: 'items.cv2',
     category: 'items',
     startOffset: 0x306590,
     stride: 16,
@@ -186,11 +194,21 @@ const CV2_FIXED_STRIDE_TABLES: readonly FixedStrideTableSpec[] = [
   },
   {
     region: 'cv2_extended_sp_names',
+    idPrefix: 'skills_sp.cv2',
     category: 'skills_sp',
     startOffset: 0x30a220,
     stride: 17,
     firstId: 0x96,
     count: 99, // 0x96..0xF8
+  },
+  {
+    region: 'cv2_extended_movement_names',
+    idPrefix: 'menus.cv2_move',
+    category: 'menus',
+    startOffset: 0x317390,
+    stride: 16,
+    firstId: 0x00,
+    count: 40, // 0x00..0x27 ($E2:F390..$E2:F60F: Slow/Light/Fly/Warp + terrain combos)
   },
 ];
 
@@ -247,7 +265,7 @@ function computeEntrySourceHash(
 
 export class ToCv2ExtractionAdapter implements ExtractionAdapter {
   readonly name = 'to-cv2-native-extractor';
-  readonly version = '0.3.0';
+  readonly version = '0.4.0';
 
   extract(input: ExtractionInput): ExtractionAdapterOutput {
     const { baseRomBytes, cv2RomBytes } = input;
@@ -267,7 +285,9 @@ export class ToCv2ExtractionAdapter implements ExtractionAdapter {
     const entries: SourceTextEntry[] = [];
     const logs: string[] = [];
     const warnings: string[] = [];
-    const decodeCompactLatin = hasCompactLatinHook(cv2RomBytes);
+    const decodeStaticLatin = hasStaticLatinFont(cv2RomBytes);
+    const decodeCompactLatin =
+      !decodeStaticLatin && hasCompactLatinHook(cv2RomBytes);
 
     let bank06Extracted = 0;
     let bank06ModifiedByCv2 = 0;
@@ -281,7 +301,10 @@ export class ToCv2ExtractionAdapter implements ExtractionAdapter {
 
       const cv2PcOffset = BANK06_BASE_PC + (cv2Ptr16 - 0x8000);
       const cv2Slice = readNullTerminatedSlice(cv2RomBytes, cv2PcOffset, 256);
-      const sourceText = decodeToCv2Bytes(cv2Slice, { decodeCompactLatin });
+      const sourceText = decodeToCv2Bytes(cv2Slice, {
+        decodeCompactLatin,
+        decodeStaticLatin,
+      });
       if (sourceText.length === 0) {
         continue;
       }
@@ -342,12 +365,15 @@ export class ToCv2ExtractionAdapter implements ExtractionAdapter {
           offset,
           maxPayloadBytes,
         );
-        const sourceText = decodeToCv2Bytes(slice, { decodeCompactLatin });
+        const sourceText = decodeToCv2Bytes(slice, {
+          decodeCompactLatin,
+          decodeStaticLatin,
+        });
         if (sourceText.length === 0) {
           continue;
         }
 
-        const id = `${spec.category}.cv2.${slotId.toString(16).padStart(4, '0')}`;
+        const id = `${spec.idPrefix}.${slotId.toString(16).padStart(4, '0')}`;
         const offsetHex = formatHex(offset);
         const controlCodes = extractControlCodes(sourceText);
 
@@ -385,10 +411,11 @@ export class ToCv2ExtractionAdapter implements ExtractionAdapter {
       const resolveCv2Bank06 = createBank06WordResolver(
         cv2RomBytes,
         decodeCompactLatin,
+        decodeStaticLatin,
       );
       const baseHasMode4 = hasToCv2Mode4Dictionary(baseRomBytes);
       const resolveBaseBank06 = baseHasMode4
-        ? createBank06WordResolver(baseRomBytes, false)
+        ? createBank06WordResolver(baseRomBytes, false, false)
         : undefined;
 
       let a3Extracted = 0;
@@ -413,6 +440,7 @@ export class ToCv2ExtractionAdapter implements ExtractionAdapter {
 
         const sourceText = decodeToCv2ScriptBytes(decompressed, {
           decodeCompactLatin,
+          decodeStaticLatin,
           resolveBank06Word: resolveCv2Bank06,
         });
         if (sourceText.length === 0) {
@@ -453,6 +481,9 @@ export class ToCv2ExtractionAdapter implements ExtractionAdapter {
           index <= 980
             ? 'a3_compressed_system_text'
             : 'a3_compressed_story_text';
+        // Dialogue bubbles decompress into a 512-byte ($0200) WRAM buffer at $0045,X.
+        // Cap entries whose original payload fits under 480 bytes to prevent WRAM overflow corruption.
+        const dialogueMaxBytes = decompressed.length <= 480 ? 480 : undefined;
 
         entries.push({
           id,
@@ -467,7 +498,15 @@ export class ToCv2ExtractionAdapter implements ExtractionAdapter {
             compression: 'to_cv2_mode4',
             encodingProfile: 'to_cv2_jp',
           },
-          constraints: controlCodes.length > 0 ? { controlCodes } : undefined,
+          constraints:
+            dialogueMaxBytes !== undefined || controlCodes.length > 0
+              ? {
+                  ...(dialogueMaxBytes !== undefined
+                    ? { maxBytes: dialogueMaxBytes }
+                    : {}),
+                  ...(controlCodes.length > 0 ? { controlCodes } : {}),
+                }
+              : undefined,
           sourceHash: computeEntrySourceHash(
             sourceText,
             region,
@@ -501,6 +540,7 @@ export class ToCv2ExtractionAdapter implements ExtractionAdapter {
           }
           const sourceText = decodeToCv2ScriptBytes(decompressed, {
             decodeCompactLatin,
+            decodeStaticLatin,
             resolveBank06Word: resolveCv2Bank06,
           });
           if (sourceText.length === 0) {

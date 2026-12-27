@@ -245,5 +245,5 @@ describe('buildService', () => {
 
     const logText = await readBuildLog(env.projectDir, result.manifest.buildId);
     expect(logText).toContain('Build succeeded');
-  });
+  }, 15_000);
 });

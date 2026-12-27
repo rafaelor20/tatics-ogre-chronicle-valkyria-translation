@@ -1,4 +1,5 @@
 import { TO_CV2_CHAR_TABLES } from './toCv2CharTable';
+import { STATIC_LATIN_ENTRIES } from './toCv2StaticFont';
 
 const NAMED_TWO_BYTE_TOKENS: ReadonlyArray<{
   readonly b0: number;
@@ -81,6 +82,14 @@ const FULLWIDTH_CHAR_TO_COMPACT_BYTE = new Map<string, number>(
   COMPACT_LATIN_TABLE.map((entry) => [entry.fullWidthChar, entry.singleByte]),
 );
 
+const STATIC_LATIN_BYTE_TO_CHAR = new Map<number, string>(
+  STATIC_LATIN_ENTRIES.map((entry) => [entry.singleByte, entry.fullWidthChar]),
+);
+
+const FULLWIDTH_CHAR_TO_STATIC_LATIN_BYTE = new Map<string, number>(
+  STATIC_LATIN_ENTRIES.map((entry) => [entry.fullWidthChar, entry.singleByte]),
+);
+
 const CONTROL_CODE_REGEX =
   /\[(?:VAR:[A-Z0-9_]+|ICON:[A-Z0-9_]+|[0-9A-Fa-f]{2}(?::[0-9A-Fa-f]{2})?)\]/g;
 
@@ -91,7 +100,10 @@ export interface EncodedToCv2Result {
 
 export function decodeToCv2Bytes(
   bytes: Uint8Array,
-  options?: { readonly decodeCompactLatin?: boolean },
+  options?: {
+    readonly decodeCompactLatin?: boolean;
+    readonly decodeStaticLatin?: boolean;
+  },
 ): string {
   const out: string[] = [];
   let i = 0;
@@ -134,6 +146,15 @@ export function decodeToCv2Bytes(
       }
     }
 
+    if (options?.decodeStaticLatin) {
+      const staticChar = STATIC_LATIN_BYTE_TO_CHAR.get(b0);
+      if (staticChar !== undefined) {
+        out.push(staticChar);
+        i += 1;
+        continue;
+      }
+    }
+
     if (options?.decodeCompactLatin) {
       const compactChar = COMPACT_BYTE_TO_CHAR.get(b0);
       if (compactChar !== undefined) {
@@ -162,6 +183,7 @@ export interface EncodeToCv2Options {
 
 export interface DecodeToCv2ScriptOptions {
   readonly decodeCompactLatin?: boolean;
+  readonly decodeStaticLatin?: boolean;
   readonly resolveBank06Word?: (index: number) => string | undefined;
 }
 
@@ -253,6 +275,15 @@ export function decodeToCv2ScriptBytes(
       out.push(`[${b0.toString(16).toUpperCase().padStart(2, '0')}]`);
       i += 1;
       continue;
+    }
+
+    if (options?.decodeStaticLatin) {
+      const staticChar = STATIC_LATIN_BYTE_TO_CHAR.get(b0);
+      if (staticChar !== undefined) {
+        out.push(staticChar);
+        i += 1;
+        continue;
+      }
     }
 
     if (options?.decodeCompactLatin) {
@@ -456,6 +487,78 @@ export function encodeCompactLocalizedToCv2Text(
     const compactByte = FULLWIDTH_CHAR_TO_COMPACT_BYTE.get(ch);
     if (compactByte !== undefined) {
       out.push(compactByte);
+    } else {
+      const mapped = CHAR_TO_BYTES.get(ch);
+      if (mapped) {
+        out.push(...mapped);
+      } else {
+        unknownChars.push(ch);
+      }
+    }
+    i += ch.length;
+  }
+
+  return {
+    bytes: new Uint8Array(out),
+    unknownChars,
+  };
+}
+
+/**
+ * Encodes localized text using the 70-character static 1-byte English VRAM font
+ * (0x21..0x67, skipping 0x4E), so all ASCII letters, digits, spaces, and punctuation
+ * (including '.') encode to 1 byte and consume ZERO dynamic kanji VRAM slots.
+ */
+export function encodeStaticLatinToCv2Text(
+  text: string,
+  options?: EncodeToCv2Options,
+): EncodedToCv2Result {
+  const normalized = normalizeAsciiToToCv2FullWidth(text);
+  const out: number[] = [];
+  const unknownChars: string[] = [];
+  let i = 0;
+
+  while (i < normalized.length) {
+    if (options?.allowNewline && normalized[i] === '\n') {
+      out.push(0x16);
+      i += 1;
+      continue;
+    }
+
+    if (normalized[i] === '[') {
+      const closeIdx = normalized.indexOf(']', i + 1);
+      if (closeIdx !== -1) {
+        const token = normalized.slice(i, closeIdx + 1);
+        const namedBytes = TOKEN_TO_BYTES.get(token);
+        if (namedBytes) {
+          out.push(...namedBytes);
+          i = closeIdx + 1;
+          continue;
+        }
+        const pairMatch = /^\[([0-9A-Fa-f]{2}):([0-9A-Fa-f]{2})\]$/.exec(token);
+        if (pairMatch && pairMatch[1] && pairMatch[2]) {
+          out.push(
+            Number.parseInt(pairMatch[1], 16),
+            Number.parseInt(pairMatch[2], 16),
+          );
+          i = closeIdx + 1;
+          continue;
+        }
+        const singleMatch = /^\[([0-9A-Fa-f]{2})\]$/.exec(token);
+        if (singleMatch && singleMatch[1]) {
+          out.push(Number.parseInt(singleMatch[1], 16));
+          i = closeIdx + 1;
+          continue;
+        }
+      }
+    }
+
+    const codePoint = normalized.codePointAt(i);
+    if (codePoint === undefined) break;
+    const ch = String.fromCodePoint(codePoint);
+    const staticByte = FULLWIDTH_CHAR_TO_STATIC_LATIN_BYTE.get(ch);
+    if (staticByte !== undefined) {
+      out.push(staticByte);
     } else {
       const mapped = CHAR_TO_BYTES.get(ch);
       if (mapped) {

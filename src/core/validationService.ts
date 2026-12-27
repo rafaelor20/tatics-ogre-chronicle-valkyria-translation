@@ -1,8 +1,8 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {
-  encodeCompactLocalizedToCv2Text,
   encodeLocalizedToCv2Text,
+  encodeStaticLatinToCv2Text,
   extractControlCodes,
 } from '../adapters/toCv2TextCodec';
 import { openProject } from './projectService';
@@ -305,7 +305,7 @@ export async function runProjectValidation(
         }
       }
 
-      // Byte limit validation (matches ToCv2InsertionAdapter's 20-slot <0xF0 compact Latin encoding)
+      // Byte limit validation (matches ToCv2InsertionAdapter's static 1-byte English VRAM encoding)
       const maxBytes =
         source.constraints?.maxBytes ??
         localeProfile?.textLimits.defaultMaxBytes;
@@ -315,8 +315,8 @@ export async function runProjectValidation(
       ) {
         const encodedBytes = allowedCharSet
           ? new TextEncoder().encode(translatedText).length
-          : encodeCompactLocalizedToCv2Text(translatedText, { allowNewline })
-              .bytes.length;
+          : encodeStaticLatinToCv2Text(translatedText, { allowNewline }).bytes
+              .length;
         if (encodedBytes > maxBytes) {
           pushIssue({
             severity: 'error',

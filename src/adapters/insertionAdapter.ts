@@ -10,9 +10,14 @@ import {
   type Mode4DictionaryIndex,
 } from './toCv2Compression';
 import {
+  canInstallStaticLatinFont,
+  installStaticLatinFont,
+} from './toCv2StaticFont';
+import {
   COMPACT_LATIN_TABLE,
   encodeCompactLocalizedToCv2Text,
   encodeLocalizedToCv2Text,
+  encodeStaticLatinToCv2Text,
 } from './toCv2TextCodec';
 
 export class InsertionError extends Error {
@@ -43,6 +48,7 @@ export interface InsertionResult {
   readonly cv2ExtendedUpdatedCount: number;
   readonly compressedUpdatedCount: number;
   readonly compactLatinHookInstalled: boolean;
+  readonly staticLatinFontInstalled: boolean;
   readonly logs: string[];
   readonly warnings: string[];
 }
@@ -72,6 +78,7 @@ const FIXED_STRIDE_REGIONS: Readonly<Record<string, number>> = {
   cv2_extended_class_names: 17,
   cv2_extended_item_names: 16,
   cv2_extended_sp_names: 17,
+  cv2_extended_movement_names: 16,
 };
 
 const COMPRESSED_MODE4_REGIONS = new Set<string>([
@@ -371,14 +378,40 @@ function bytesKey(bytes: Uint8Array): string {
 
 export class ToCv2InsertionAdapter implements InsertionAdapter {
   readonly name = 'to-cv2-native-inserter';
-  readonly version = '0.3.0';
+  readonly version = '0.4.0';
 
   insert(input: InsertionInput): InsertionResult {
     const rom = new Uint8Array(input.cv2RomBytes);
-    const compactLatinHookInstalled = tryInstallCompactLatinHook(rom);
-    const encodeText = compactLatinHookInstalled
-      ? encodeCompactLocalizedToCv2Text
-      : encodeLocalizedToCv2Text;
+
+    // Prefer the native 1-byte static English VRAM font ($DA:8865 + $81:D6EB) whenever
+    // the full ROM font tables are present: uses 0 dynamic kanji VRAM slots (preventing
+    // 4-kanji slot overwrites in Shop / Unit Status / Equipment / Oracle menus) and
+    // encodes every ASCII letter & punctuation mark as 1 byte with zero 65816 hooks.
+    let staticFontEndPc = COMPRESSED_FREE_REGIONS[0]!.start;
+    let staticLatinFontInstalled = false;
+    let staticFontLog: string | null = null;
+    if (canInstallStaticLatinFont(rom)) {
+      const firstFree = COMPRESSED_FREE_REGIONS[0]!;
+      const installed = installStaticLatinFont(
+        rom,
+        firstFree.start,
+        firstFree.end,
+      );
+      if (installed) {
+        staticLatinFontInstalled = true;
+        staticFontEndPc = installed.targetPc + installed.compressedBytes;
+        staticFontLog = `Installed ${installed.glyphCount}-glyph static 1-byte English VRAM font at 0x${installed.targetPc.toString(16)} (${installed.compressedBytes} compressed bytes, 0 dynamic kanji slots used).`;
+      }
+    }
+
+    const compactLatinHookInstalled = staticLatinFontInstalled
+      ? false
+      : tryInstallCompactLatinHook(rom);
+    const encodeText = staticLatinFontInstalled
+      ? encodeStaticLatinToCv2Text
+      : compactLatinHookInstalled
+        ? encodeCompactLocalizedToCv2Text
+        : encodeLocalizedToCv2Text;
 
     let insertedCount = 0;
     let bank06UpdatedCount = 0;
@@ -388,7 +421,9 @@ export class ToCv2InsertionAdapter implements InsertionAdapter {
     const logs: string[] = [];
     const warnings: string[] = [];
 
-    if (compactLatinHookInstalled) {
+    if (staticFontLog) {
+      logs.push(staticFontLog);
+    } else if (compactLatinHookInstalled) {
       logs.push(
         `Installed 20-slot <0xF0 single-byte Latin decoder hook ($81:C8BC -> $E3:C100, 0xDC..0xEF).`,
       );
@@ -639,10 +674,16 @@ export class ToCv2InsertionAdapter implements InsertionAdapter {
         }
       };
 
-      pushBankSplitSlots(COMPRESSED_FREE_REGIONS, false);
+      const effectivePrimaryRegions = COMPRESSED_FREE_REGIONS.map((r, idx) =>
+        idx === 0 && staticLatinFontInstalled
+          ? { start: Math.max(r.start, staticFontEndPc), end: r.end }
+          : r,
+      );
+
+      pushBankSplitSlots(effectivePrimaryRegions, false);
       pushBankSplitSlots(reclaimedRegions, true);
 
-      const primaryCompressedCapacity = COMPRESSED_FREE_REGIONS.reduce(
+      const primaryCompressedCapacity = effectivePrimaryRegions.reduce(
         (sum, r) => sum + (r.end - r.start),
         0,
       );
@@ -753,6 +794,7 @@ export class ToCv2InsertionAdapter implements InsertionAdapter {
       cv2ExtendedUpdatedCount,
       compressedUpdatedCount,
       compactLatinHookInstalled,
+      staticLatinFontInstalled,
       logs,
       warnings,
     };

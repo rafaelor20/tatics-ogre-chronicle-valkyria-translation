@@ -47,7 +47,10 @@
             "type": "string"
           },
           "translatedText": {
-            "type": ["string", "null"]
+            "type": [
+              "string",
+              "null"
+            ]
           },
           "updatedAt": {
             "format": "date-time",
@@ -79,6 +82,11 @@
       "type": "number"
     }
   },
-  "required": ["schemaVersion", "locale", "category", "entries"],
+  "required": [
+    "schemaVersion",
+    "locale",
+    "category",
+    "entries"
+  ],
   "type": "object"
 }

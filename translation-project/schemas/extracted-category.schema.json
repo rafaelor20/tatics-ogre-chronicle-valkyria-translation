@@ -127,11 +127,18 @@
                 "type": "integer"
               }
             },
-            "required": ["region", "offsetHex"],
+            "required": [
+              "region",
+              "offsetHex"
+            ],
             "type": "object"
           },
           "origin": {
-            "enum": ["vanilla", "mod_cv2", "mod_modified"],
+            "enum": [
+              "vanilla",
+              "mod_cv2",
+              "mod_modified"
+            ],
             "type": "string"
           },
           "sourceHash": {
@@ -164,6 +171,11 @@
       "type": "number"
     }
   },
-  "required": ["schemaVersion", "category", "extractedAt", "entries"],
+  "required": [
+    "schemaVersion",
+    "category",
+    "extractedAt",
+    "entries"
+  ],
   "type": "object"
 }

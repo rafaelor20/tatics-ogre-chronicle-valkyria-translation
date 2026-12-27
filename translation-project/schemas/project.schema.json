@@ -34,7 +34,12 @@
             "type": "string"
           }
         },
-        "required": ["id", "name", "executablePath", "argsTemplate"],
+        "required": [
+          "id",
+          "name",
+          "executablePath",
+          "argsTemplate"
+        ],
         "type": "object"
       },
       "type": "array"
@@ -163,7 +168,10 @@
           "type": "string"
         }
       },
-      "required": ["game", "mod"],
+      "required": [
+        "game",
+        "mod"
+      ],
       "type": "object"
     },
     "toolConfig": {
@@ -171,18 +179,27 @@
       "properties": {
         "patchFormats": {
           "items": {
-            "enum": ["bps", "ips"],
+            "enum": [
+              "bps",
+              "ips"
+            ],
             "type": "string"
           },
           "minItems": 1,
           "type": "array"
         },
         "patchTargetMode": {
-          "enum": ["cv2_patched_rom", "clean_base_rom"],
+          "enum": [
+            "cv2_patched_rom",
+            "clean_base_rom"
+          ],
           "type": "string"
         }
       },
-      "required": ["patchFormats", "patchTargetMode"],
+      "required": [
+        "patchFormats",
+        "patchTargetMode"
+      ],
       "type": "object"
     },
     "updatedAt": {

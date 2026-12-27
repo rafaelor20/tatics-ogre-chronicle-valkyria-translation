@@ -43,12 +43,20 @@
             "type": "object"
           }
         },
-        "required": ["id", "sourceTerm", "translations", "doNotTranslate"],
+        "required": [
+          "id",
+          "sourceTerm",
+          "translations",
+          "doNotTranslate"
+        ],
         "type": "object"
       },
       "type": "array"
     }
   },
-  "required": ["schemaVersion", "terms"],
+  "required": [
+    "schemaVersion",
+    "terms"
+  ],
   "type": "object"
 }

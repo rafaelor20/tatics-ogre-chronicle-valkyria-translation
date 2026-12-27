@@ -1,17 +1,8 @@
 {
-  "createdAt": "2026-12-21T23:29:54.927Z",
+  "createdAt": "2026-12-26T21:29:50.828Z",
   "defaultLocale": "en",
-  "externalApps": [
-    {
-      "argsTemplate": [
-        "{file}"
-      ],
-      "executablePath": "/usr/bin/code",
-      "id": "vs-code",
-      "name": "vs code"
-    }
-  ],
-  "id": "79bc8dd4-a4a0-4354-b01a-8e19e1c09c94",
+  "externalApps": [],
+  "id": "5e062c8b-5335-416c-93c3-848ba3ed5334",
   "locales": [
     "en"
   ],
@@ -25,7 +16,7 @@
       "sha256": "e5f123142d3239da71be8cee1891f92b8074dea8324186562c5ff3144fa76cd3",
       "sizeBytes": 3145728,
       "verified": true,
-      "verifiedAt": "2026-12-21T23:30:53.701Z"
+      "verifiedAt": "2026-12-26T21:30:04.659Z"
     },
     "modPatch": {
       "modVersion": "TO_CV2_v166",
@@ -33,7 +24,7 @@
       "sha256": "8b44f3dc3597626074f389477721aa0fc6cab3103e48f4ac19c94b0c9c5c0c0d",
       "sizeBytes": 1500666,
       "verified": true,
-      "verifiedAt": "2026-12-21T23:31:14.255Z"
+      "verifiedAt": "2026-12-26T21:30:19.764Z"
     }
   },
   "targetGame": {
@@ -46,5 +37,5 @@
     ],
     "patchTargetMode": "cv2_patched_rom"
   },
-  "updatedAt": "2026-12-21T23:31:18.186Z"
+  "updatedAt": "2026-12-26T21:30:19.764Z"
 }

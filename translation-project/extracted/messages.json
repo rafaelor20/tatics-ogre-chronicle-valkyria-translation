@@ -3,6 +3,9 @@
   "entries": [
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0025",
       "location": {
         "compression": "to_cv2_mode4",
@@ -21,7 +24,8 @@
       "constraints": {
         "controlCodes": [
           "[18:06]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0026",
       "location": {
@@ -41,7 +45,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0027",
       "location": {
@@ -58,6 +63,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0039",
       "location": {
         "compression": "to_cv2_mode4",
@@ -73,6 +81,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0066",
       "location": {
         "compression": "to_cv2_mode4",
@@ -88,6 +99,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0067",
       "location": {
         "compression": "to_cv2_mode4",
@@ -103,6 +117,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0068",
       "location": {
         "compression": "to_cv2_mode4",
@@ -118,6 +135,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0069",
       "location": {
         "compression": "to_cv2_mode4",
@@ -133,6 +153,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0070",
       "location": {
         "compression": "to_cv2_mode4",
@@ -152,7 +175,8 @@
         "controlCodes": [
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0071",
       "location": {
@@ -173,7 +197,8 @@
         "controlCodes": [
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0072",
       "location": {
@@ -195,7 +220,8 @@
           "[18:08]",
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0073",
       "location": {
@@ -212,6 +238,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0074",
       "location": {
         "compression": "to_cv2_mode4",
@@ -227,6 +256,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0075",
       "location": {
         "compression": "to_cv2_mode4",
@@ -246,7 +278,8 @@
         "controlCodes": [
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0076",
       "location": {
@@ -267,7 +300,8 @@
         "controlCodes": [
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0077",
       "location": {
@@ -288,7 +322,8 @@
         "controlCodes": [
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0078",
       "location": {
@@ -309,7 +344,8 @@
         "controlCodes": [
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0079",
       "location": {
@@ -326,6 +362,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0080",
       "location": {
         "compression": "to_cv2_mode4",
@@ -345,7 +384,8 @@
         "controlCodes": [
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0081",
       "location": {
@@ -366,7 +406,8 @@
         "controlCodes": [
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0082",
       "location": {
@@ -383,6 +424,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0083",
       "location": {
         "compression": "to_cv2_mode4",
@@ -398,6 +442,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0084",
       "location": {
         "compression": "to_cv2_mode4",
@@ -413,6 +460,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0085",
       "location": {
         "compression": "to_cv2_mode4",
@@ -428,6 +478,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0086",
       "location": {
         "compression": "to_cv2_mode4",
@@ -443,6 +496,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0087",
       "location": {
         "compression": "to_cv2_mode4",
@@ -458,6 +514,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0088",
       "location": {
         "compression": "to_cv2_mode4",
@@ -473,6 +532,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0089",
       "location": {
         "compression": "to_cv2_mode4",
@@ -488,6 +550,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0090",
       "location": {
         "compression": "to_cv2_mode4",
@@ -503,6 +568,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0091",
       "location": {
         "compression": "to_cv2_mode4",
@@ -518,6 +586,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0092",
       "location": {
         "compression": "to_cv2_mode4",
@@ -537,7 +608,8 @@
         "controlCodes": [
           "[18:09]",
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0093",
       "location": {
@@ -557,7 +629,8 @@
       "constraints": {
         "controlCodes": [
           "[1C:10]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0094",
       "location": {
@@ -574,6 +647,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0095",
       "location": {
         "compression": "to_cv2_mode4",
@@ -589,6 +665,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0096",
       "location": {
         "compression": "to_cv2_mode4",
@@ -608,7 +687,8 @@
         "controlCodes": [
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0097",
       "location": {
@@ -625,6 +705,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0098",
       "location": {
         "compression": "to_cv2_mode4",
@@ -643,7 +726,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0099",
       "location": {
@@ -663,7 +747,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0100",
       "location": {
@@ -683,7 +768,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0101",
       "location": {
@@ -704,7 +790,8 @@
         "controlCodes": [
           "[18:08]",
           "[1C:10]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0102",
       "location": {
@@ -724,7 +811,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0103",
       "location": {
@@ -747,7 +835,8 @@
           "[18:08]",
           "[1C:10]",
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0104",
       "location": {
@@ -764,6 +853,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0105",
       "location": {
         "compression": "to_cv2_mode4",
@@ -779,6 +871,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0106",
       "location": {
         "compression": "to_cv2_mode4",
@@ -794,6 +889,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0107",
       "location": {
         "compression": "to_cv2_mode4",
@@ -809,6 +907,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0108",
       "location": {
         "compression": "to_cv2_mode4",
@@ -829,7 +930,8 @@
           "[1A:05]",
           "[13]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0109",
       "location": {
@@ -852,7 +954,8 @@
           "[11]",
           "[12]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0110",
       "location": {
@@ -876,7 +979,8 @@
           "[11]",
           "[12]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0111",
       "location": {
@@ -896,7 +1000,8 @@
       "constraints": {
         "controlCodes": [
           "[18:05]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0112",
       "location": {
@@ -916,7 +1021,8 @@
       "constraints": {
         "controlCodes": [
           "[18:05]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0113",
       "location": {
@@ -933,6 +1039,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0114",
       "location": {
         "compression": "to_cv2_mode4",
@@ -948,6 +1057,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0115",
       "location": {
         "compression": "to_cv2_mode4",
@@ -963,6 +1075,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0116",
       "location": {
         "compression": "to_cv2_mode4",
@@ -978,6 +1093,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0117",
       "location": {
         "compression": "to_cv2_mode4",
@@ -993,6 +1111,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0118",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1008,6 +1129,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0119",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1026,7 +1150,8 @@
       "constraints": {
         "controlCodes": [
           "[VAR:PROTAGONIST]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0120",
       "location": {
@@ -1043,6 +1168,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0121",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1062,7 +1190,8 @@
         "controlCodes": [
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0122",
       "location": {
@@ -1079,6 +1208,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0123",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1094,6 +1226,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0124",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1109,6 +1244,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0125",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1124,6 +1262,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0126",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1139,6 +1280,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0127",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1158,7 +1302,8 @@
         "controlCodes": [
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0128",
       "location": {
@@ -1175,6 +1320,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0129",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1190,6 +1338,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0130",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1205,6 +1356,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0131",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1220,6 +1374,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0132",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1235,6 +1392,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0133",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1250,6 +1410,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0134",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1268,7 +1431,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0135",
       "location": {
@@ -1285,6 +1449,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0136",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1300,6 +1467,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0137",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1315,6 +1485,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0138",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1330,6 +1503,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0139",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1348,7 +1524,8 @@
       "constraints": {
         "controlCodes": [
           "[18:05]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0140",
       "location": {
@@ -1368,7 +1545,8 @@
       "constraints": {
         "controlCodes": [
           "[18:05]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0141",
       "location": {
@@ -1388,7 +1566,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0142",
       "location": {
@@ -1408,7 +1587,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0143",
       "location": {
@@ -1425,6 +1605,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0144",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1440,6 +1623,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0145",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1455,6 +1641,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0146",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1470,6 +1659,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0147",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1485,6 +1677,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0148",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1500,6 +1695,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0149",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1515,6 +1713,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0150",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1530,6 +1731,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0151",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1545,6 +1749,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0152",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1560,6 +1767,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0153",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1575,6 +1785,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0154",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1594,7 +1807,8 @@
         "controlCodes": [
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0155",
       "location": {
@@ -1611,6 +1825,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0156",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1631,7 +1848,8 @@
           "[18:05]",
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0157",
       "location": {
@@ -1648,6 +1866,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0158",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1663,6 +1884,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0159",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1678,6 +1902,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0160",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1693,6 +1920,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0161",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1708,6 +1938,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0162",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1726,7 +1959,8 @@
       "constraints": {
         "controlCodes": [
           "[18:0C]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0163",
       "location": {
@@ -1743,6 +1977,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0164",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1758,6 +1995,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0165",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1773,6 +2013,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0166",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1791,7 +2034,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0167",
       "location": {
@@ -1811,7 +2055,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0168",
       "location": {
@@ -1828,6 +2073,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0169",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1843,6 +2091,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0170",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1858,6 +2109,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0171",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1877,7 +2131,8 @@
         "controlCodes": [
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0173",
       "location": {
@@ -1898,7 +2153,8 @@
         "controlCodes": [
           "[1B:00]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0174",
       "location": {
@@ -1915,6 +2171,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0175",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1930,6 +2189,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0176",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1945,6 +2207,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0177",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1960,6 +2225,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0178",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1978,7 +2246,8 @@
       "constraints": {
         "controlCodes": [
           "[1C:10]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0179",
       "location": {
@@ -1995,6 +2264,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0180",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2010,6 +2282,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0181",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2025,6 +2300,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0182",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2040,6 +2318,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0183",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2055,6 +2336,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0184",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2070,6 +2354,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0185",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2085,6 +2372,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0186",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2100,6 +2390,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0187",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2118,7 +2411,8 @@
       "constraints": {
         "controlCodes": [
           "[VAR:PROTAGONIST]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0188",
       "location": {
@@ -2135,6 +2429,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0189",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2153,7 +2450,8 @@
       "constraints": {
         "controlCodes": [
           "[18:05]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0190",
       "location": {
@@ -2173,7 +2471,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0191",
       "location": {
@@ -2193,7 +2492,8 @@
       "constraints": {
         "controlCodes": [
           "[18:05]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0192",
       "location": {
@@ -2210,6 +2510,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0193",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2225,6 +2528,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0194",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2240,6 +2546,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0922",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2255,6 +2564,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0923",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2270,6 +2582,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0924",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2285,6 +2600,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0925",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2300,6 +2618,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0926",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2318,7 +2639,8 @@
       "constraints": {
         "controlCodes": [
           "[ICON:HEART]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0927",
       "location": {
@@ -2335,6 +2657,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0928",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2350,6 +2675,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0929",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2365,6 +2693,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0930",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2380,6 +2711,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0931",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2395,6 +2729,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0932",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2410,6 +2747,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0933",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2425,6 +2765,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0934",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2440,6 +2783,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0935",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2458,7 +2804,8 @@
       "constraints": {
         "controlCodes": [
           "[1C:05]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0936",
       "location": {
@@ -2478,7 +2825,8 @@
       "constraints": {
         "controlCodes": [
           "[1C:05]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0937",
       "location": {
@@ -2495,6 +2843,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0938",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2510,6 +2861,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0939",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2525,6 +2879,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0940",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2540,6 +2897,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0941",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2555,6 +2915,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0942",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2570,6 +2933,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0943",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2585,6 +2951,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0944",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2600,6 +2969,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0945",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2615,6 +2987,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0946",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2630,6 +3005,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0947",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2645,6 +3023,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0948",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2660,6 +3041,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0949",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2675,6 +3059,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0950",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2690,6 +3077,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0951",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2705,6 +3095,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0952",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2720,6 +3113,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0953",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2735,6 +3131,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0954",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2750,6 +3149,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0955",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2765,6 +3167,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0956",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2780,6 +3185,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0957",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2795,6 +3203,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0958",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2810,6 +3221,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0959",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2825,6 +3239,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0960",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2840,6 +3257,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0961",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2855,6 +3275,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0962",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2870,6 +3293,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0963",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2888,7 +3314,8 @@
       "constraints": {
         "controlCodes": [
           "[1C:05]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0964",
       "location": {
@@ -2908,7 +3335,8 @@
       "constraints": {
         "controlCodes": [
           "[1C:05]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0965",
       "location": {
@@ -2928,7 +3356,8 @@
       "constraints": {
         "controlCodes": [
           "[1C:05]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0966",
       "location": {
@@ -2948,7 +3377,8 @@
       "constraints": {
         "controlCodes": [
           "[1C:05]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0967",
       "location": {
@@ -2965,6 +3395,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0968",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2980,6 +3413,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0969",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2995,6 +3431,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0970",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3010,6 +3449,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0971",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3025,6 +3467,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0972",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3040,6 +3485,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0973",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3055,6 +3503,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0974",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3070,6 +3521,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0975",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3085,6 +3539,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0976",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3100,6 +3557,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0977",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3118,7 +3578,8 @@
       "constraints": {
         "controlCodes": [
           "[ICON:HEART]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0978",
       "location": {
@@ -3135,6 +3596,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.0979",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3153,7 +3617,8 @@
       "constraints": {
         "controlCodes": [
           "[ICON:HEART]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.0980",
       "location": {
@@ -3173,7 +3638,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1147",
       "location": {
@@ -3193,7 +3659,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1148",
       "location": {
@@ -3213,7 +3680,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1149",
       "location": {
@@ -3233,7 +3701,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1150",
       "location": {
@@ -3253,7 +3722,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1151",
       "location": {
@@ -3273,7 +3743,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1152",
       "location": {
@@ -3293,7 +3764,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1153",
       "location": {
@@ -3313,7 +3785,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1154",
       "location": {
@@ -3333,7 +3806,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1155",
       "location": {
@@ -3353,7 +3827,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1156",
       "location": {
@@ -3373,7 +3848,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1157",
       "location": {
@@ -3393,7 +3869,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1158",
       "location": {
@@ -3413,7 +3890,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1159",
       "location": {
@@ -3433,7 +3911,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1160",
       "location": {
@@ -3453,7 +3932,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1161",
       "location": {
@@ -3473,7 +3953,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1162",
       "location": {
@@ -3493,7 +3974,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1163",
       "location": {
@@ -3513,7 +3995,8 @@
       "constraints": {
         "controlCodes": [
           "[18:0B]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1164",
       "location": {
@@ -3533,7 +4016,8 @@
       "constraints": {
         "controlCodes": [
           "[18:0B]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1165",
       "location": {
@@ -3553,7 +4037,8 @@
       "constraints": {
         "controlCodes": [
           "[18:0B]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1166",
       "location": {
@@ -3573,7 +4058,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1167",
       "location": {
@@ -3593,7 +4079,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1168",
       "location": {
@@ -3614,7 +4101,8 @@
         "controlCodes": [
           "[18:09]",
           "[18:0A]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1169",
       "location": {
@@ -3634,7 +4122,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1170",
       "location": {
@@ -3654,7 +4143,8 @@
       "constraints": {
         "controlCodes": [
           "[18:0C]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1171",
       "location": {
@@ -3671,6 +4161,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1172",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3689,7 +4182,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1173",
       "location": {
@@ -3709,7 +4203,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1174",
       "location": {
@@ -3729,7 +4224,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1175",
       "location": {
@@ -3749,7 +4245,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1176",
       "location": {
@@ -3769,7 +4266,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1177",
       "location": {
@@ -3789,7 +4287,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1178",
       "location": {
@@ -3809,7 +4308,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1179",
       "location": {
@@ -3829,7 +4329,8 @@
       "constraints": {
         "controlCodes": [
           "[1C:02]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1180",
       "location": {
@@ -3849,7 +4350,8 @@
       "constraints": {
         "controlCodes": [
           "[1C:02]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1181",
       "location": {
@@ -3869,7 +4371,8 @@
       "constraints": {
         "controlCodes": [
           "[1C:02]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1182",
       "location": {
@@ -3889,7 +4392,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1183",
       "location": {
@@ -3909,7 +4413,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1184",
       "location": {
@@ -3929,7 +4434,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1185",
       "location": {
@@ -3949,7 +4455,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1186",
       "location": {
@@ -3969,7 +4476,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1187",
       "location": {
@@ -3989,7 +4497,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1188",
       "location": {
@@ -4009,7 +4518,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1189",
       "location": {
@@ -4026,6 +4536,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1190",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4044,7 +4557,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1191",
       "location": {
@@ -4064,7 +4578,8 @@
       "constraints": {
         "controlCodes": [
           "[18:09]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "messages.a3.1192",
       "location": {
@@ -4081,6 +4596,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1193",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4096,6 +4614,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1194",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4111,6 +4632,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1195",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4126,6 +4650,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1196",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4141,6 +4668,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1197",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4156,6 +4686,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1198",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4171,6 +4704,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1199",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4186,6 +4722,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1311",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4201,6 +4740,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1312",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4216,6 +4758,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1313",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4231,6 +4776,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1314",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4246,6 +4794,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1315",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4261,6 +4812,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1316",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4276,6 +4830,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1317",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4291,6 +4848,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1318",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4306,6 +4866,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1319",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4321,6 +4884,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1320",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4336,6 +4902,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1321",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4351,6 +4920,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1322",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4366,6 +4938,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1323",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4381,6 +4956,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1324",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4396,6 +4974,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1325",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4411,6 +4992,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1326",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4426,6 +5010,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1327",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4441,6 +5028,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1328",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4456,6 +5046,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1329",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4471,6 +5064,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1330",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4486,6 +5082,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1331",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4501,6 +5100,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1332",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4516,6 +5118,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1333",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4531,6 +5136,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1334",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4546,6 +5154,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1335",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4561,6 +5172,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1336",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4576,6 +5190,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1337",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4591,6 +5208,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1338",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4606,6 +5226,9 @@
     },
     {
       "category": "messages",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "messages.a3.1339",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7434,6 +8057,6 @@
       "sourceText": "光竜"
     }
   ],
-  "extractedAt": "2026-12-22T17:07:12.393Z",
+  "extractedAt": "2026-12-26T21:30:25.295Z",
   "schemaVersion": 1
 }

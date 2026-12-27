@@ -20,7 +20,9 @@
           "type": "string"
         }
       },
-      "required": ["profileName"],
+      "required": [
+        "profileName"
+      ],
       "type": "object"
     },
     "displayName": {
@@ -37,7 +39,9 @@
           "type": "boolean"
         }
       },
-      "required": ["requiresCustomFont"],
+      "required": [
+        "requiresCustomFont"
+      ],
       "type": "object"
     },
     "locale": {

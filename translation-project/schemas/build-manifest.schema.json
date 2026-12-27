@@ -22,7 +22,11 @@
             "type": "string"
           }
         },
-        "required": ["name", "version", "parameters"],
+        "required": [
+          "name",
+          "version",
+          "parameters"
+        ],
         "type": "object"
       },
       "type": "array"
@@ -75,7 +79,10 @@
             "additionalProperties": false,
             "properties": {
               "format": {
-                "enum": ["bps", "ips"],
+                "enum": [
+                  "bps",
+                  "ips"
+                ],
                 "type": "string"
               },
               "path": {
@@ -87,7 +94,11 @@
                 "type": "string"
               }
             },
-            "required": ["format", "path", "sha256"],
+            "required": [
+              "format",
+              "path",
+              "sha256"
+            ],
             "type": "object"
           },
           "type": "array"
@@ -101,11 +112,16 @@
           "type": "string"
         }
       },
-      "required": ["patches"],
+      "required": [
+        "patches"
+      ],
       "type": "object"
     },
     "patchTargetMode": {
-      "enum": ["cv2_patched_rom", "clean_base_rom"],
+      "enum": [
+        "cv2_patched_rom",
+        "clean_base_rom"
+      ],
       "type": "string"
     },
     "schemaVersion": {
@@ -113,7 +129,10 @@
       "type": "number"
     },
     "status": {
-      "enum": ["succeeded", "failed"],
+      "enum": [
+        "succeeded",
+        "failed"
+      ],
       "type": "string"
     },
     "validationSummary": {
@@ -130,7 +149,10 @@
           "type": "integer"
         }
       },
-      "required": ["blockingErrors", "warnings"],
+      "required": [
+        "blockingErrors",
+        "warnings"
+      ],
       "type": "object"
     }
   },

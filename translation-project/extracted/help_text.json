@@ -3,6 +3,9 @@
   "entries": [
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0195",
       "location": {
         "compression": "to_cv2_mode4",
@@ -18,6 +21,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0196",
       "location": {
         "compression": "to_cv2_mode4",
@@ -33,6 +39,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0197",
       "location": {
         "compression": "to_cv2_mode4",
@@ -48,6 +57,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0198",
       "location": {
         "compression": "to_cv2_mode4",
@@ -63,6 +75,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0199",
       "location": {
         "compression": "to_cv2_mode4",
@@ -78,6 +93,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0200",
       "location": {
         "compression": "to_cv2_mode4",
@@ -93,6 +111,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0201",
       "location": {
         "compression": "to_cv2_mode4",
@@ -108,6 +129,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0202",
       "location": {
         "compression": "to_cv2_mode4",
@@ -123,6 +147,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0203",
       "location": {
         "compression": "to_cv2_mode4",
@@ -138,6 +165,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0204",
       "location": {
         "compression": "to_cv2_mode4",
@@ -153,6 +183,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0205",
       "location": {
         "compression": "to_cv2_mode4",
@@ -168,6 +201,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0206",
       "location": {
         "compression": "to_cv2_mode4",
@@ -183,6 +219,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0207",
       "location": {
         "compression": "to_cv2_mode4",
@@ -198,6 +237,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0208",
       "location": {
         "compression": "to_cv2_mode4",
@@ -213,6 +255,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0209",
       "location": {
         "compression": "to_cv2_mode4",
@@ -228,6 +273,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0210",
       "location": {
         "compression": "to_cv2_mode4",
@@ -243,6 +291,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0211",
       "location": {
         "compression": "to_cv2_mode4",
@@ -258,6 +309,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0212",
       "location": {
         "compression": "to_cv2_mode4",
@@ -273,6 +327,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0213",
       "location": {
         "compression": "to_cv2_mode4",
@@ -288,6 +345,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0214",
       "location": {
         "compression": "to_cv2_mode4",
@@ -303,6 +363,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0215",
       "location": {
         "compression": "to_cv2_mode4",
@@ -318,6 +381,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0216",
       "location": {
         "compression": "to_cv2_mode4",
@@ -333,6 +399,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0217",
       "location": {
         "compression": "to_cv2_mode4",
@@ -348,6 +417,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0218",
       "location": {
         "compression": "to_cv2_mode4",
@@ -363,6 +435,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0219",
       "location": {
         "compression": "to_cv2_mode4",
@@ -378,6 +453,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0220",
       "location": {
         "compression": "to_cv2_mode4",
@@ -393,6 +471,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0221",
       "location": {
         "compression": "to_cv2_mode4",
@@ -408,6 +489,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0222",
       "location": {
         "compression": "to_cv2_mode4",
@@ -423,6 +507,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0223",
       "location": {
         "compression": "to_cv2_mode4",
@@ -438,6 +525,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0224",
       "location": {
         "compression": "to_cv2_mode4",
@@ -453,6 +543,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0225",
       "location": {
         "compression": "to_cv2_mode4",
@@ -468,6 +561,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0226",
       "location": {
         "compression": "to_cv2_mode4",
@@ -483,6 +579,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0227",
       "location": {
         "compression": "to_cv2_mode4",
@@ -498,6 +597,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0228",
       "location": {
         "compression": "to_cv2_mode4",
@@ -513,6 +615,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0229",
       "location": {
         "compression": "to_cv2_mode4",
@@ -528,6 +633,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0230",
       "location": {
         "compression": "to_cv2_mode4",
@@ -543,6 +651,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0231",
       "location": {
         "compression": "to_cv2_mode4",
@@ -558,6 +669,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0232",
       "location": {
         "compression": "to_cv2_mode4",
@@ -573,6 +687,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0233",
       "location": {
         "compression": "to_cv2_mode4",
@@ -588,6 +705,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0234",
       "location": {
         "compression": "to_cv2_mode4",
@@ -603,6 +723,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0235",
       "location": {
         "compression": "to_cv2_mode4",
@@ -618,6 +741,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0236",
       "location": {
         "compression": "to_cv2_mode4",
@@ -633,6 +759,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0237",
       "location": {
         "compression": "to_cv2_mode4",
@@ -648,6 +777,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0238",
       "location": {
         "compression": "to_cv2_mode4",
@@ -663,6 +795,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0239",
       "location": {
         "compression": "to_cv2_mode4",
@@ -678,6 +813,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0240",
       "location": {
         "compression": "to_cv2_mode4",
@@ -693,6 +831,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0241",
       "location": {
         "compression": "to_cv2_mode4",
@@ -708,6 +849,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0242",
       "location": {
         "compression": "to_cv2_mode4",
@@ -723,6 +867,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0243",
       "location": {
         "compression": "to_cv2_mode4",
@@ -738,6 +885,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0244",
       "location": {
         "compression": "to_cv2_mode4",
@@ -753,6 +903,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0245",
       "location": {
         "compression": "to_cv2_mode4",
@@ -768,6 +921,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0246",
       "location": {
         "compression": "to_cv2_mode4",
@@ -783,6 +939,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0247",
       "location": {
         "compression": "to_cv2_mode4",
@@ -798,6 +957,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0248",
       "location": {
         "compression": "to_cv2_mode4",
@@ -813,6 +975,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0249",
       "location": {
         "compression": "to_cv2_mode4",
@@ -828,6 +993,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0250",
       "location": {
         "compression": "to_cv2_mode4",
@@ -843,6 +1011,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0251",
       "location": {
         "compression": "to_cv2_mode4",
@@ -858,6 +1029,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0252",
       "location": {
         "compression": "to_cv2_mode4",
@@ -873,6 +1047,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0253",
       "location": {
         "compression": "to_cv2_mode4",
@@ -888,6 +1065,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0254",
       "location": {
         "compression": "to_cv2_mode4",
@@ -903,6 +1083,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0255",
       "location": {
         "compression": "to_cv2_mode4",
@@ -918,6 +1101,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0256",
       "location": {
         "compression": "to_cv2_mode4",
@@ -933,6 +1119,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0257",
       "location": {
         "compression": "to_cv2_mode4",
@@ -948,6 +1137,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0258",
       "location": {
         "compression": "to_cv2_mode4",
@@ -963,6 +1155,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0259",
       "location": {
         "compression": "to_cv2_mode4",
@@ -978,6 +1173,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0260",
       "location": {
         "compression": "to_cv2_mode4",
@@ -993,6 +1191,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0261",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1008,6 +1209,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0262",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1023,6 +1227,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0263",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1038,6 +1245,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0264",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1053,6 +1263,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0265",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1068,6 +1281,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0266",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1083,6 +1299,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0267",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1098,6 +1317,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0268",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1113,6 +1335,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0269",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1128,6 +1353,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0270",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1143,6 +1371,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0271",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1158,6 +1389,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0272",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1173,6 +1407,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0273",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1188,6 +1425,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0274",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1203,6 +1443,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0275",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1218,6 +1461,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0276",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1233,6 +1479,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0277",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1248,6 +1497,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0278",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1263,6 +1515,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0279",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1278,6 +1533,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0280",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1293,6 +1551,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0281",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1308,6 +1569,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0282",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1323,6 +1587,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0283",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1338,6 +1605,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0284",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1353,6 +1623,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0285",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1368,6 +1641,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0286",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1383,6 +1659,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0287",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1398,6 +1677,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0288",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1413,6 +1695,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0289",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1428,6 +1713,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0290",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1443,6 +1731,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0291",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1458,6 +1749,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0292",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1473,6 +1767,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0293",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1488,6 +1785,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0294",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1503,6 +1803,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0295",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1518,6 +1821,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0296",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1533,6 +1839,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0297",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1548,6 +1857,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0298",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1563,6 +1875,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0299",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1578,6 +1893,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0300",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1593,6 +1911,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0301",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1608,6 +1929,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0302",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1623,6 +1947,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0303",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1638,6 +1965,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0304",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1653,6 +1983,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0305",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1668,6 +2001,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0307",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1683,6 +2019,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0308",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1698,6 +2037,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0309",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1713,6 +2055,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0310",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1728,6 +2073,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0311",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1743,6 +2091,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0312",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1758,6 +2109,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0313",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1773,6 +2127,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0314",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1788,6 +2145,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0315",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1803,6 +2163,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0316",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1818,6 +2181,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0317",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1833,6 +2199,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0318",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1848,6 +2217,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0319",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1863,6 +2235,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0320",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1878,6 +2253,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0321",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1893,6 +2271,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0322",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1908,6 +2289,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0323",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1923,6 +2307,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0324",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1938,6 +2325,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0325",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1953,6 +2343,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0326",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1968,6 +2361,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0327",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1983,6 +2379,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0328",
       "location": {
         "compression": "to_cv2_mode4",
@@ -1998,6 +2397,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0329",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2013,6 +2415,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0330",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2028,6 +2433,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0331",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2043,6 +2451,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0332",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2058,6 +2469,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0333",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2073,6 +2487,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0334",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2088,6 +2505,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0335",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2103,6 +2523,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0336",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2118,6 +2541,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0337",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2133,6 +2559,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0338",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2148,6 +2577,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0339",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2163,6 +2595,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0340",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2178,6 +2613,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0341",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2193,6 +2631,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0342",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2208,6 +2649,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0343",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2223,6 +2667,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0344",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2238,6 +2685,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0345",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2253,6 +2703,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0346",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2268,6 +2721,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0347",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2283,6 +2739,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0348",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2298,6 +2757,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0349",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2313,6 +2775,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0350",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2328,6 +2793,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0351",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2343,6 +2811,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0352",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2358,6 +2829,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0353",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2373,6 +2847,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0354",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2388,6 +2865,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0355",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2403,6 +2883,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0356",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2418,6 +2901,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0357",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2433,6 +2919,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0358",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2448,6 +2937,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0359",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2463,6 +2955,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0360",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2478,6 +2973,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0361",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2493,6 +2991,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0362",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2508,6 +3009,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0363",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2523,6 +3027,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0364",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2538,6 +3045,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0365",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2553,6 +3063,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0366",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2568,6 +3081,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0367",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2583,6 +3099,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0368",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2598,6 +3117,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0369",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2613,6 +3135,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0370",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2628,6 +3153,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0371",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2643,6 +3171,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0372",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2658,6 +3189,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0373",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2673,6 +3207,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0374",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2688,6 +3225,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0375",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2703,6 +3243,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0376",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2718,6 +3261,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0377",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2733,6 +3279,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0378",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2748,6 +3297,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0379",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2763,6 +3315,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0380",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2778,6 +3333,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0381",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2793,6 +3351,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0382",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2808,6 +3369,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0383",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2823,6 +3387,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0384",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2838,6 +3405,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0385",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2853,6 +3423,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0386",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2868,6 +3441,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0387",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2883,6 +3459,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0388",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2898,6 +3477,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0389",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2913,6 +3495,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0390",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2928,6 +3513,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0391",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2943,6 +3531,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0392",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2958,6 +3549,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0393",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2973,6 +3567,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0394",
       "location": {
         "compression": "to_cv2_mode4",
@@ -2988,6 +3585,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0395",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3003,6 +3603,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0396",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3018,6 +3621,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0397",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3033,6 +3639,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0398",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3048,6 +3657,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0399",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3063,6 +3675,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0400",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3078,6 +3693,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0401",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3093,6 +3711,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0402",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3108,6 +3729,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0403",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3123,6 +3747,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0404",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3138,6 +3765,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0405",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3153,6 +3783,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0406",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3168,6 +3801,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0407",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3183,6 +3819,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0408",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3198,6 +3837,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0409",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3213,6 +3855,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0410",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3228,6 +3873,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0411",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3243,6 +3891,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0412",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3258,6 +3909,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0413",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3273,6 +3927,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0414",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3288,6 +3945,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0415",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3303,6 +3963,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0416",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3318,6 +3981,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0417",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3333,6 +3999,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0418",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3348,6 +4017,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0419",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3363,6 +4035,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0420",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3378,6 +4053,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0421",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3393,6 +4071,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0422",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3408,6 +4089,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0423",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3423,6 +4107,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0424",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3438,6 +4125,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0425",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3453,6 +4143,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0426",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3468,6 +4161,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0427",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3483,6 +4179,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0428",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3498,6 +4197,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0429",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3513,6 +4215,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0430",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3528,6 +4233,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0431",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3543,6 +4251,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0432",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3558,6 +4269,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0433",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3573,6 +4287,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0434",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3588,6 +4305,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0435",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3603,6 +4323,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0436",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3618,6 +4341,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0437",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3633,6 +4359,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0438",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3648,6 +4377,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0439",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3663,6 +4395,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0440",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3678,6 +4413,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0441",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3693,6 +4431,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0442",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3708,6 +4449,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0443",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3723,6 +4467,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0444",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3738,6 +4485,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0445",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3753,6 +4503,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0446",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3768,6 +4521,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0447",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3783,6 +4539,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0448",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3798,6 +4557,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0449",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3813,6 +4575,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0450",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3828,6 +4593,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0451",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3843,6 +4611,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0452",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3858,6 +4629,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0453",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3873,6 +4647,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0454",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3888,6 +4665,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0455",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3903,6 +4683,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0456",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3918,6 +4701,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0457",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3933,6 +4719,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0458",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3948,6 +4737,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0459",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3963,6 +4755,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0460",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3978,6 +4773,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0461",
       "location": {
         "compression": "to_cv2_mode4",
@@ -3993,6 +4791,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0462",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4008,6 +4809,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0463",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4023,6 +4827,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0464",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4038,6 +4845,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0465",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4053,6 +4863,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0466",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4068,6 +4881,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0467",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4083,6 +4899,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0468",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4098,6 +4917,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0469",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4113,6 +4935,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0470",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4128,6 +4953,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0471",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4143,6 +4971,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0472",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4158,6 +4989,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0473",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4173,6 +5007,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0474",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4188,6 +5025,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0475",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4203,6 +5043,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0476",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4218,6 +5061,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0477",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4233,6 +5079,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0478",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4248,6 +5097,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0479",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4263,6 +5115,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0480",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4278,6 +5133,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0481",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4293,6 +5151,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0482",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4308,6 +5169,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0483",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4323,6 +5187,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0484",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4338,6 +5205,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0485",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4353,6 +5223,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0486",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4368,6 +5241,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0487",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4383,6 +5259,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0488",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4398,6 +5277,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0489",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4413,6 +5295,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0490",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4428,6 +5313,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0491",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4443,6 +5331,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0492",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4458,6 +5349,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0493",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4473,6 +5367,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0494",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4488,6 +5385,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0495",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4503,6 +5403,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0496",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4518,6 +5421,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0497",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4533,6 +5439,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0498",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4548,6 +5457,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0499",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4563,6 +5475,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0500",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4578,6 +5493,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0501",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4593,6 +5511,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0502",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4608,6 +5529,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0503",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4623,6 +5547,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0504",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4638,6 +5565,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0505",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4653,6 +5583,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0506",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4668,6 +5601,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0507",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4683,6 +5619,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0508",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4698,6 +5637,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0509",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4713,6 +5655,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0510",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4728,6 +5673,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0511",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4743,6 +5691,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0512",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4758,6 +5709,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0513",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4773,6 +5727,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0514",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4788,6 +5745,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0515",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4803,6 +5763,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0516",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4818,6 +5781,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0517",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4833,6 +5799,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0518",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4848,6 +5817,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0519",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4863,6 +5835,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0520",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4878,6 +5853,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0521",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4893,6 +5871,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0522",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4908,6 +5889,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0523",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4923,6 +5907,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0524",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4938,6 +5925,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0525",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4953,6 +5943,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0526",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4968,6 +5961,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0527",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4983,6 +5979,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0528",
       "location": {
         "compression": "to_cv2_mode4",
@@ -4998,6 +5997,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0529",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5013,6 +6015,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0530",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5028,6 +6033,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0531",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5043,6 +6051,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0532",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5058,6 +6069,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0533",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5073,6 +6087,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0534",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5088,6 +6105,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0535",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5103,6 +6123,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0536",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5118,6 +6141,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0537",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5133,6 +6159,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0538",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5148,6 +6177,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0539",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5163,6 +6195,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0540",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5178,6 +6213,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0541",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5193,6 +6231,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0542",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5208,6 +6249,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0543",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5223,6 +6267,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0544",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5238,6 +6285,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0545",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5253,6 +6303,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0546",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5268,6 +6321,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0547",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5283,6 +6339,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0548",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5298,6 +6357,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0549",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5313,6 +6375,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0550",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5328,6 +6393,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0551",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5343,6 +6411,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0552",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5358,6 +6429,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0553",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5373,6 +6447,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0554",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5388,6 +6465,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0555",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5403,6 +6483,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0556",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5418,6 +6501,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0557",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5433,6 +6519,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0558",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5448,6 +6537,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0559",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5463,6 +6555,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0560",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5478,6 +6573,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0561",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5493,6 +6591,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0562",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5508,6 +6609,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0563",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5523,6 +6627,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0564",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5538,6 +6645,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0565",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5553,6 +6663,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0566",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5568,6 +6681,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0567",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5583,6 +6699,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0568",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5598,6 +6717,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0569",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5613,6 +6735,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0570",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5628,6 +6753,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0571",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5643,6 +6771,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0572",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5658,6 +6789,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0573",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5673,6 +6807,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0574",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5688,6 +6825,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0575",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5703,6 +6843,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0576",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5718,6 +6861,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0577",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5736,7 +6882,8 @@
       "constraints": {
         "controlCodes": [
           "[VAR:PROTAGONIST]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "help_text.a3.0578",
       "location": {
@@ -5753,6 +6900,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0579",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5768,6 +6918,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0580",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5783,6 +6936,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0581",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5798,6 +6954,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0582",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5813,6 +6972,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0583",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5828,6 +6990,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0584",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5843,6 +7008,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0585",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5858,6 +7026,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0586",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5873,6 +7044,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0587",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5888,6 +7062,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0588",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5903,6 +7080,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0589",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5918,6 +7098,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0590",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5933,6 +7116,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0591",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5948,6 +7134,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0592",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5963,6 +7152,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0593",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5978,6 +7170,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0594",
       "location": {
         "compression": "to_cv2_mode4",
@@ -5993,6 +7188,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0595",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6008,6 +7206,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0596",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6023,6 +7224,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0597",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6038,6 +7242,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0598",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6053,6 +7260,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0599",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6068,6 +7278,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0600",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6083,6 +7296,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0601",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6098,6 +7314,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0602",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6113,6 +7332,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0603",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6128,6 +7350,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0604",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6143,6 +7368,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0605",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6158,6 +7386,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0606",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6173,6 +7404,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0607",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6188,6 +7422,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0608",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6203,6 +7440,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0609",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6218,6 +7458,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0610",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6233,6 +7476,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0611",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6248,6 +7494,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0612",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6263,6 +7512,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0613",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6278,6 +7530,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0614",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6293,6 +7548,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0615",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6308,6 +7566,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0616",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6323,6 +7584,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0617",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6338,6 +7602,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0618",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6353,6 +7620,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0619",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6368,6 +7638,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0620",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6383,6 +7656,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0621",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6398,6 +7674,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0622",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6413,6 +7692,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0623",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6428,6 +7710,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0624",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6443,6 +7728,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0625",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6458,6 +7746,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0626",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6473,6 +7764,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0627",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6488,6 +7782,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0628",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6503,6 +7800,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0629",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6518,6 +7818,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0630",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6533,6 +7836,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0631",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6548,6 +7854,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0632",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6563,6 +7872,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0633",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6578,6 +7890,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0634",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6593,6 +7908,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0635",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6608,6 +7926,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0636",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6623,6 +7944,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0637",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6638,6 +7962,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0638",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6653,6 +7980,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0639",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6668,6 +7998,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0640",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6683,6 +8016,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0641",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6698,6 +8034,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0642",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6713,6 +8052,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0643",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6728,6 +8070,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0644",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6743,6 +8088,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0645",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6758,6 +8106,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0646",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6773,6 +8124,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0647",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6788,6 +8142,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0648",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6803,6 +8160,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0649",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6818,6 +8178,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0650",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6833,6 +8196,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0651",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6848,6 +8214,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0652",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6863,6 +8232,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0653",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6878,6 +8250,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0654",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6893,6 +8268,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0655",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6908,6 +8286,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0656",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6923,6 +8304,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0657",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6938,6 +8322,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0658",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6953,6 +8340,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0659",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6968,6 +8358,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0660",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6983,6 +8376,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0661",
       "location": {
         "compression": "to_cv2_mode4",
@@ -6998,6 +8394,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0662",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7013,6 +8412,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0663",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7028,6 +8430,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0664",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7043,6 +8448,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0665",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7058,6 +8466,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0666",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7073,6 +8484,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0667",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7088,6 +8502,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0668",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7103,6 +8520,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0669",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7118,6 +8538,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0670",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7133,6 +8556,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0671",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7148,6 +8574,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0672",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7163,6 +8592,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0673",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7178,6 +8610,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0674",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7193,6 +8628,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0675",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7208,6 +8646,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0676",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7223,6 +8664,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0677",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7238,6 +8682,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0678",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7253,6 +8700,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0679",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7268,6 +8718,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0680",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7283,6 +8736,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0681",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7298,6 +8754,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0682",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7313,6 +8772,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0683",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7328,6 +8790,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0684",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7343,6 +8808,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0685",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7358,6 +8826,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0686",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7373,6 +8844,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0687",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7388,6 +8862,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0688",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7403,6 +8880,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0689",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7418,6 +8898,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0690",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7433,6 +8916,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0691",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7448,6 +8934,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0692",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7463,6 +8952,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0693",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7478,6 +8970,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0694",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7493,6 +8988,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0695",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7508,6 +9006,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0696",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7523,6 +9024,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0697",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7538,6 +9042,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0698",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7553,6 +9060,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0699",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7568,6 +9078,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0700",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7583,6 +9096,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0701",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7598,6 +9114,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0702",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7613,6 +9132,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0703",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7628,6 +9150,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0704",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7643,6 +9168,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0705",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7658,6 +9186,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0706",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7673,6 +9204,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0707",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7688,6 +9222,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0708",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7703,6 +9240,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0709",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7718,6 +9258,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0710",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7733,6 +9276,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0711",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7748,6 +9294,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0712",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7763,6 +9312,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0713",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7778,6 +9330,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0714",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7793,6 +9348,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0715",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7808,6 +9366,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0716",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7823,6 +9384,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0717",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7838,6 +9402,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0718",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7853,6 +9420,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0719",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7868,6 +9438,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0720",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7883,6 +9456,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0721",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7898,6 +9474,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0722",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7913,6 +9492,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0723",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7928,6 +9510,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0724",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7943,6 +9528,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0725",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7958,6 +9546,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0726",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7973,6 +9564,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0727",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7988,6 +9582,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0728",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8006,7 +9603,8 @@
       "constraints": {
         "controlCodes": [
           "[VAR:PROTAGONIST]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "help_text.a3.0729",
       "location": {
@@ -8023,6 +9621,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0730",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8038,6 +9639,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0731",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8053,6 +9657,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0732",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8068,6 +9675,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0733",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8083,6 +9693,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0734",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8098,6 +9711,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0735",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8113,6 +9729,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0736",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8128,6 +9747,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0737",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8143,6 +9765,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0738",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8158,6 +9783,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0739",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8173,6 +9801,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0740",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8188,6 +9819,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0741",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8203,6 +9837,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0742",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8218,6 +9855,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0743",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8233,6 +9873,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0744",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8248,6 +9891,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0745",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8263,6 +9909,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0746",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8278,6 +9927,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0747",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8293,6 +9945,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0748",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8308,6 +9963,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0749",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8323,6 +9981,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0750",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8338,6 +9999,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0751",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8353,6 +10017,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0752",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8368,6 +10035,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0753",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8383,6 +10053,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0754",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8398,6 +10071,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0755",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8413,6 +10089,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0756",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8428,6 +10107,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0757",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8443,6 +10125,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0758",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8458,6 +10143,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0759",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8473,6 +10161,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0760",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8488,6 +10179,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0761",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8503,6 +10197,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0762",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8518,6 +10215,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0763",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8533,6 +10233,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0764",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8548,6 +10251,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0765",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8563,6 +10269,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0766",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8578,6 +10287,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0767",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8593,6 +10305,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0768",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8608,6 +10323,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0769",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8623,6 +10341,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0770",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8638,6 +10359,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0771",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8653,6 +10377,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0772",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8668,6 +10395,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0773",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8683,6 +10413,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0774",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8698,6 +10431,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0775",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8713,6 +10449,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0776",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8728,6 +10467,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0777",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8743,6 +10485,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0778",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8758,6 +10503,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0779",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8773,6 +10521,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0780",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8788,6 +10539,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0781",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8803,6 +10557,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0782",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8818,6 +10575,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0783",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8833,6 +10593,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0784",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8848,6 +10611,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0785",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8863,6 +10629,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0786",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8878,6 +10647,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0787",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8893,6 +10665,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0788",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8908,6 +10683,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0789",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8923,6 +10701,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0790",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8938,6 +10719,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0791",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8953,6 +10737,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0792",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8968,6 +10755,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0793",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8983,6 +10773,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0794",
       "location": {
         "compression": "to_cv2_mode4",
@@ -8998,6 +10791,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0795",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9013,6 +10809,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0796",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9028,6 +10827,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0797",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9046,7 +10848,8 @@
       "constraints": {
         "controlCodes": [
           "[VAR:PROTAGONIST]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "help_text.a3.0798",
       "location": {
@@ -9063,6 +10866,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0799",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9078,6 +10884,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0800",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9093,6 +10902,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0801",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9108,6 +10920,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0802",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9123,6 +10938,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0803",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9138,6 +10956,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0804",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9153,6 +10974,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0805",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9168,6 +10992,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0806",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9183,6 +11010,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0807",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9198,6 +11028,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0808",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9213,6 +11046,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0809",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9228,6 +11064,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0810",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9243,6 +11082,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0811",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9258,6 +11100,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0812",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9273,6 +11118,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0813",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9288,6 +11136,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0814",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9303,6 +11154,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0815",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9318,6 +11172,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0816",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9333,6 +11190,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0817",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9348,6 +11208,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0818",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9363,6 +11226,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0819",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9378,6 +11244,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0820",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9393,6 +11262,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0821",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9408,6 +11280,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0822",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9423,6 +11298,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0823",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9438,6 +11316,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0824",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9453,6 +11334,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0825",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9468,6 +11352,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0826",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9483,6 +11370,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0827",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9498,6 +11388,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0828",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9513,6 +11406,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0829",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9528,6 +11424,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0830",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9543,6 +11442,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0831",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9558,6 +11460,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0832",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9573,6 +11478,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0833",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9588,6 +11496,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0834",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9603,6 +11514,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0835",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9618,6 +11532,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0836",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9633,6 +11550,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0837",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9648,6 +11568,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0838",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9663,6 +11586,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0839",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9678,6 +11604,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0840",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9693,6 +11622,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0841",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9708,6 +11640,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0842",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9723,6 +11658,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0843",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9738,6 +11676,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0844",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9753,6 +11694,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0845",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9768,6 +11712,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0846",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9783,6 +11730,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0847",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9798,6 +11748,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0848",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9813,6 +11766,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0849",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9828,6 +11784,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0850",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9843,6 +11802,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0851",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9858,6 +11820,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0852",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9873,6 +11838,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0853",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9888,6 +11856,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0854",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9903,6 +11874,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0855",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9918,6 +11892,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0856",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9933,6 +11910,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0857",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9948,6 +11928,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0858",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9963,6 +11946,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0859",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9978,6 +11964,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0860",
       "location": {
         "compression": "to_cv2_mode4",
@@ -9993,6 +11982,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0861",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10008,6 +12000,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0862",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10023,6 +12018,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0863",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10038,6 +12036,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0864",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10053,6 +12054,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0865",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10068,6 +12072,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0866",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10083,6 +12090,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0867",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10098,6 +12108,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0868",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10113,6 +12126,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0869",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10128,6 +12144,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0870",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10143,6 +12162,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0871",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10158,6 +12180,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0872",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10173,6 +12198,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0873",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10188,6 +12216,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0874",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10203,6 +12234,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0875",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10218,6 +12252,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0876",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10233,6 +12270,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0877",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10248,6 +12288,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0878",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10263,6 +12306,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0879",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10278,6 +12324,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0880",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10293,6 +12342,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0881",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10308,6 +12360,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0882",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10323,6 +12378,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0883",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10338,6 +12396,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0884",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10353,6 +12414,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0885",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10368,6 +12432,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0886",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10383,6 +12450,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0887",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10398,6 +12468,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0888",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10413,6 +12486,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0889",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10428,6 +12504,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0890",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10443,6 +12522,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0891",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10458,6 +12540,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0892",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10473,6 +12558,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0893",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10488,6 +12576,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0894",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10503,6 +12594,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0895",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10518,6 +12612,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0896",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10533,6 +12630,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0897",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10548,6 +12648,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0898",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10563,6 +12666,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0899",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10578,6 +12684,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0900",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10593,6 +12702,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0901",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10608,6 +12720,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0902",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10623,6 +12738,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0903",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10638,6 +12756,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0904",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10653,6 +12774,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0905",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10668,6 +12792,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0906",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10683,6 +12810,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0907",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10698,6 +12828,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0908",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10713,6 +12846,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0909",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10728,6 +12864,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0910",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10743,6 +12882,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0911",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10758,6 +12900,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0912",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10773,6 +12918,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0913",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10788,6 +12936,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0914",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10806,7 +12957,8 @@
       "constraints": {
         "controlCodes": [
           "[VAR:PROTAGONIST]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "help_text.a3.0915",
       "location": {
@@ -10823,6 +12975,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0916",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10838,6 +12993,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0917",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10853,6 +13011,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0918",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10868,6 +13029,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0919",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10883,6 +13047,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0920",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10898,6 +13065,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.0921",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10913,6 +13083,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1215",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10928,6 +13101,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1216",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10943,6 +13119,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1217",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10958,6 +13137,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1218",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10973,6 +13155,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1219",
       "location": {
         "compression": "to_cv2_mode4",
@@ -10988,6 +13173,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1220",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11003,6 +13191,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1221",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11018,6 +13209,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1222",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11033,6 +13227,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1223",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11048,6 +13245,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1224",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11063,6 +13263,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1225",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11078,6 +13281,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1226",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11093,6 +13299,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1227",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11108,6 +13317,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1228",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11123,6 +13335,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1229",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11138,6 +13353,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1230",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11153,6 +13371,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1231",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11168,6 +13389,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1232",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11183,6 +13407,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1233",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11198,6 +13425,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1234",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11213,6 +13443,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1235",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11228,6 +13461,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1236",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11243,6 +13479,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1237",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11258,6 +13497,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1238",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11273,6 +13515,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1239",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11288,6 +13533,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1240",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11303,6 +13551,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1241",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11318,6 +13569,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1242",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11333,6 +13587,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1243",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11348,6 +13605,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1244",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11363,6 +13623,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1245",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11378,6 +13641,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1246",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11393,6 +13659,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1247",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11408,6 +13677,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1248",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11423,6 +13695,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1249",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11438,6 +13713,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1250",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11453,6 +13731,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1251",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11468,6 +13749,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1252",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11483,6 +13767,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1253",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11498,6 +13785,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1254",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11513,6 +13803,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1255",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11528,6 +13821,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1256",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11543,6 +13839,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1257",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11558,6 +13857,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1258",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11573,6 +13875,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1259",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11588,6 +13893,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1260",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11603,6 +13911,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1261",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11618,6 +13929,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1262",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11633,6 +13947,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1263",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11648,6 +13965,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1264",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11663,6 +13983,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1265",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11678,6 +14001,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1266",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11693,6 +14019,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1267",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11708,6 +14037,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1268",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11723,6 +14055,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1269",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11738,6 +14073,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1270",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11753,6 +14091,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1271",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11768,6 +14109,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1272",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11783,6 +14127,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1273",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11798,6 +14145,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1274",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11813,6 +14163,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1275",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11828,6 +14181,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1276",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11843,6 +14199,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1277",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11858,6 +14217,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1278",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11873,6 +14235,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1279",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11888,6 +14253,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1280",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11903,6 +14271,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1281",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11918,6 +14289,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1282",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11933,6 +14307,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1283",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11948,6 +14325,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1284",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11963,6 +14343,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1285",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11978,6 +14361,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1286",
       "location": {
         "compression": "to_cv2_mode4",
@@ -11993,6 +14379,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1287",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12008,6 +14397,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1288",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12023,6 +14415,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1289",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12038,6 +14433,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1290",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12053,6 +14451,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1291",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12068,6 +14469,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1292",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12083,6 +14487,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1293",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12098,6 +14505,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1294",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12113,6 +14523,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1295",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12128,6 +14541,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1296",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12143,6 +14559,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1297",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12158,6 +14577,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1298",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12173,6 +14595,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1299",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12188,6 +14613,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1300",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12203,6 +14631,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1301",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12218,6 +14649,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1302",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12233,6 +14667,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1303",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12248,6 +14685,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1304",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12263,6 +14703,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1305",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12278,6 +14721,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1306",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12293,6 +14739,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1307",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12308,6 +14757,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1308",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12323,6 +14775,9 @@
     },
     {
       "category": "help_text",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "help_text.a3.1309",
       "location": {
         "compression": "to_cv2_mode4",
@@ -12341,7 +14796,8 @@
       "constraints": {
         "controlCodes": [
           "[ICON:HEART]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "help_text.a3.1310",
       "location": {
@@ -15202,6 +17658,6 @@
       "sourceText": "アクセサリー。剣の神の加護を受けたマント。　\nその加護により身軽になるといわれる。"
     }
   ],
-  "extractedAt": "2026-12-22T17:07:12.393Z",
+  "extractedAt": "2026-12-26T21:30:25.295Z",
   "schemaVersion": 1
 }

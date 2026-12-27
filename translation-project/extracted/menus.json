@@ -9,7 +9,8 @@
           "[11]",
           "[12]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0000",
       "location": {
@@ -30,7 +31,8 @@
         "controlCodes": [
           "[13]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0001",
       "location": {
@@ -47,6 +49,9 @@
     },
     {
       "category": "menus",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "menus.a3.0002",
       "location": {
         "compression": "to_cv2_mode4",
@@ -68,7 +73,8 @@
           "[11]",
           "[12]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0003",
       "location": {
@@ -91,7 +97,8 @@
           "[11]",
           "[12]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0004",
       "location": {
@@ -114,7 +121,8 @@
           "[11]",
           "[12]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0005",
       "location": {
@@ -137,7 +145,8 @@
           "[11]",
           "[12]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0006",
       "location": {
@@ -160,7 +169,8 @@
           "[11]",
           "[12]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0007",
       "location": {
@@ -182,7 +192,8 @@
           "[1A:02]",
           "[13]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0008",
       "location": {
@@ -204,7 +215,8 @@
           "[1A:02]",
           "[13]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0009",
       "location": {
@@ -224,7 +236,8 @@
       "constraints": {
         "controlCodes": [
           "[1D:10]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0010",
       "location": {
@@ -245,7 +258,8 @@
         "controlCodes": [
           "[1A:10]",
           "[1A:10]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0011",
       "location": {
@@ -265,7 +279,8 @@
       "constraints": {
         "controlCodes": [
           "[1D:10]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0012",
       "location": {
@@ -288,7 +303,8 @@
           "[11]",
           "[12]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0022",
       "location": {
@@ -310,7 +326,8 @@
           "[1A:02]",
           "[13]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0023",
       "location": {
@@ -332,7 +349,8 @@
           "[1A:02]",
           "[13]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0024",
       "location": {
@@ -355,7 +373,8 @@
           "[1A:02]",
           "[18:0A]",
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0028",
       "location": {
@@ -372,6 +391,9 @@
     },
     {
       "category": "menus",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "menus.a3.0029",
       "location": {
         "compression": "to_cv2_mode4",
@@ -387,6 +409,9 @@
     },
     {
       "category": "menus",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "menus.a3.0030",
       "location": {
         "compression": "to_cv2_mode4",
@@ -411,7 +436,8 @@
           "[18:08]",
           "[18:08]",
           "[1D:10]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0031",
       "location": {
@@ -431,7 +457,8 @@
       "constraints": {
         "controlCodes": [
           "[18:08]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0032",
       "location": {
@@ -454,7 +481,8 @@
           "[11]",
           "[12]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0040",
       "location": {
@@ -477,7 +505,8 @@
           "[11]",
           "[12]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0041",
       "location": {
@@ -500,7 +529,8 @@
           "[11]",
           "[12]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0042",
       "location": {
@@ -523,7 +553,8 @@
           "[11]",
           "[12]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0043",
       "location": {
@@ -546,7 +577,8 @@
           "[10]",
           "[12]",
           "[15]"
-        ]
+        ],
+        "maxBytes": 480
       },
       "id": "menus.a3.0044",
       "location": {
@@ -563,6 +595,9 @@
     },
     {
       "category": "menus",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "menus.a3.0045",
       "location": {
         "compression": "to_cv2_mode4",
@@ -578,6 +613,9 @@
     },
     {
       "category": "menus",
+      "constraints": {
+        "maxBytes": 480
+      },
       "id": "menus.a3.0172",
       "location": {
         "compression": "to_cv2_mode4",
@@ -7446,8 +7484,648 @@
       "origin": "mod_modified",
       "sourceHash": "c56402777e815670e55ffc20a78cf457469a4c9e0e2661391bcda7c1bac08e4e",
       "sourceText": "未使用"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0000",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317390",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 0
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "11a8941b8e73bbf3cf141fb418b474d99a3700609114c8f477ae20f48ffddd3b",
+      "sourceText": "鈍歩"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0001",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3173a0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 1
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "dbcf1766ae7bd976b6d015841e128cd45d02252a21033ca6bf0f784986a8ec3b",
+      "sourceText": "軽歩"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0002",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3173b0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 2
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "562710aa44a70a8bad88f14936d53327bc9f5e0be6c9449da934ab01c90a6abc",
+      "sourceText": "飛行"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0003",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3173c0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 3
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "cb4eb2f30eea3a52046e6a444971922d95d1b9d11023c833893069a84c716014",
+      "sourceText": "ワープ"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0004",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3173d0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 4
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "03b5d2f309341e5cc26f6ae011de98940085577977619eb0ab386c34f46d3df2",
+      "sourceText": "鈍歩＋水上"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0005",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3173e0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 5
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "f114a9670caf66cf03432851ab968ad42cc492e524477cc9f0fbd29edb5c9795",
+      "sourceText": "軽歩＋水上"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0006",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3173f0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 6
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "c89b529e77aa4918f81b16bf1a139e0675813073a3a55887f9eec7b295f86b7e",
+      "sourceText": "飛行＋水上"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0007",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317400",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 7
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "36b9f0981f42f6fb56cdb21012d1b5fe3a46eae6a319dafcec579012572c3754",
+      "sourceText": "ワープ＋水上"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0008",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317410",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 8
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "bcd2a5d5ab0835f671938a870a24f99fac837c3d8ee96735e21a01b35e78fd3c",
+      "sourceText": "鈍歩＋水中"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0009",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317420",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 9
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "47296a7c00e4cbdfadccbd389cd7e0d63a13016037ecefa3137f8dac9f959e97",
+      "sourceText": "軽歩＋水中"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.000a",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317430",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 10
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "6608122aabd40ea3656a07a95dc18804d901a53c97f12e8073d15dbd0e73094b",
+      "sourceText": "飛行＋水中"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.000b",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317440",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 11
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "72190c350d7c1182c2f2176ab59eea215647ab87399d635f6d0e47e1ff4383f0",
+      "sourceText": "ワープ＋水中"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.000c",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317450",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 12
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "1d3e88e94097cd5a73adad2bc8b6f766f0930b9e695cc31e6b6e17d04f87389d",
+      "sourceText": "鈍歩＋浮遊"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.000d",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317460",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 13
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "e5faa87fb5fbecb13b56d18d2717cbc1f62f856a381aa7936bb7053ac52f9d38",
+      "sourceText": "軽歩＋浮遊"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.000e",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317470",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 14
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "5c12675de93d1d8962842c979180da768dc80bb5b3ed3ac8ce635acf88d46a32",
+      "sourceText": "飛行＋浮遊"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.000f",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317480",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 15
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "3c857d4566f5f583081c918a0b5e09bc2fb291cc3641559b5599f4aae1890065",
+      "sourceText": "ワープ＋浮遊"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0010",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317490",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 16
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "1fe4a75c203edc926f10276a4066f0f6dc8330971f42f3cfa5233aee75eba229",
+      "sourceText": "鈍歩＋溶岩"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0011",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3174a0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 17
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "e6d4df31867e923b9014e2321ca207d46d4286b33bd597dfe0e2c7823f505890",
+      "sourceText": "軽歩＋溶岩"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0012",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3174b0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 18
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "96032ffcf1e9d6b0da55f9a07f7d2b02835d588495c8c4e4e2efc76fa5a83463",
+      "sourceText": "飛行＋溶岩"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0013",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3174c0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 19
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "b71e364b24b409136a9648e88b658c661b660e904b964cd831f86389fa8bd586",
+      "sourceText": "ワープ＋溶岩"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0014",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3174d0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 20
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "88e475d9f2e7e82ba64ad2b1d17cf3de7abceabf90d7bb76be70c8ab52a917db",
+      "sourceText": "鈍歩＋雪原"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0015",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3174e0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 21
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "cf8a6a2b2db65adde619606b3a4151e60b2b64f31b90706df820ef8495d808c8",
+      "sourceText": "軽歩＋雪原"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0016",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3174f0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 22
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "83c64abde9c4cc1aac38dbaea2f3db5a9224c6fc8ee07b05d984464ea8425210",
+      "sourceText": "飛行＋雪原"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0017",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317500",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 23
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "797e558c75ec69cecac1be4260b840d938232fae99a7b07dd48b5ee4a852fccf",
+      "sourceText": "ワープ＋雪原"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0018",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317510",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 24
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "df9cab1789135990fc2363485057ec238f15efc1311dd7e165d4fb132531497b",
+      "sourceText": "鈍歩＋森林"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0019",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317520",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 25
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "ea9ab451bc8babad255357047fb93087a65fe04df7c1c0a77c84713bdc4d649d",
+      "sourceText": "軽歩＋森林"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.001a",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317530",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 26
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "95c613e5a9d7a2729ddad030e67b790ad7d7f6f0cf131d1a90da9793eced7c92",
+      "sourceText": "飛行＋森林"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.001b",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317540",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 27
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "1c5d24bdac45602aab2bc12ba370863e4e31120d51b64807655ebcff7d239948",
+      "sourceText": "ワープ＋森林"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.001c",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317550",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 28
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "f350f51cc4a0c57701c85373c1cd35b6377f39d38358d967d2182893cfbe146d",
+      "sourceText": "鈍歩＋湿地"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.001d",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317560",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 29
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "3bc0ab172796b852166a04caed5c4516b5f5d2d1c398d635babf70844f115c42",
+      "sourceText": "軽歩＋湿地"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.001e",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317570",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 30
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "cb7f7e6a5aac9aa3b5a5b650dff9ead6db09b94db1c6358a195202867f13c827",
+      "sourceText": "飛行＋湿地"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.001f",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317580",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 31
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "7e753d0bffac073054a68e191f529f1a3e9ee50f36080fd85f3a350c874ea774",
+      "sourceText": "ワープ＋湿地"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0020",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317590",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 32
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "5b25e1322f0645a6176c2dd9ad7f6b77d055ff3e8df5f2ae0f3a2cac3832c188",
+      "sourceText": "鈍歩＋山岳"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0021",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3175a0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 33
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "ef4a2257db07e2ce29f0958c66055fc6b0d214f809ab44e8d88f597f2d0035b4",
+      "sourceText": "軽歩＋山岳"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0022",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3175b0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 34
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "710e881491b005006049b44dcac9fa353a0c9508485ee9cbe1127b11f767532d",
+      "sourceText": "飛行＋山岳"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0023",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3175c0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 35
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "aaba465208b6ec63ad26449e61e78b36527cc94200faafd03e24c98cfebc1e45",
+      "sourceText": "ワープ＋山岳"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0024",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3175d0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 36
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "956c0bf224dfb6f53f95d9bb00c4ec26d7f777dbc4e347da8e62ae968db2df2b",
+      "sourceText": "鈍歩＋無視"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0025",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3175e0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 37
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "42ab9a241562b917c5bad15481e10f2d5b11d20e4fd4cd09d8a2c2f74a7c046e",
+      "sourceText": "軽歩＋無視"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0026",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x3175f0",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 38
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "72c1dc14e3897de20b08104dd928d76c823c58cff5f0bd9d96faf1d13d4e4dcf",
+      "sourceText": "飛行＋無視"
+    },
+    {
+      "category": "menus",
+      "constraints": {
+        "maxBytes": 15
+      },
+      "id": "menus.cv2_move.0027",
+      "location": {
+        "encodingProfile": "to_cv2_jp",
+        "offsetHex": "0x317600",
+        "region": "cv2_extended_movement_names",
+        "tableIndex": 39
+      },
+      "origin": "mod_cv2",
+      "sourceHash": "7e0dd1a07e28b78cc468fc868246a4d55baa7771f6c80f315ecba2bae26c7ffa",
+      "sourceText": "ワープ＋無視"
     }
   ],
-  "extractedAt": "2026-12-22T17:07:12.393Z",
+  "extractedAt": "2026-12-26T21:30:25.295Z",
   "schemaVersion": 1
 }

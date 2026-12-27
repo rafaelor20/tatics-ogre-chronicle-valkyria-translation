@@ -4,6 +4,8 @@ x-builder-common: &builder-common
     ELECTRON_CACHE: /root/.cache/electron
     ELECTRON_BUILDER_CACHE: /root/.cache/electron-builder
     NPM_CONFIG_CACHE: /root/.cache/npm
+    HOST_UID: ${HOST_UID:-1000}
+    HOST_GID: ${HOST_GID:-1000}
   volumes:
     - .:/project
     - builder_node_modules:/project/node_modules
@@ -21,6 +23,7 @@ services:
     image: electronuserland/builder:22
     command: >
       bash -lc "
+        trap 'chown -R ${HOST_UID:-1000}:${HOST_GID:-1000} /project/release 2>/dev/null || true' EXIT &&
         npm ci --no-audit --no-fund &&
         npm run build:bundles &&
         npx electron-builder --linux AppImage --x64 --publish never
@@ -31,6 +34,7 @@ services:
     image: electronuserland/builder:22-wine
     command: >
       bash -lc "
+        trap 'chown -R ${HOST_UID:-1000}:${HOST_GID:-1000} /project/release 2>/dev/null || true' EXIT &&
         npm ci --no-audit --no-fund &&
         npm run build:bundles &&
         npx electron-builder --win portable --x64 --publish never
@@ -41,6 +45,7 @@ services:
     image: electronuserland/builder:22-wine
     command: >
       bash -lc "
+        trap 'chown -R ${HOST_UID:-1000}:${HOST_GID:-1000} /project/release 2>/dev/null || true' EXIT &&
         npm ci --no-audit --no-fund &&
         npm run build:bundles &&
         npx electron-builder --linux AppImage --win portable --x64 --publish never

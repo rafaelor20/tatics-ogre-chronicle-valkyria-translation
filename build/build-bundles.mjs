@@ -16,7 +16,10 @@ const nodeExternals = [
 
 async function buildAllBundles() {
   const viteOutDir = path.join(rootDir, '.vite');
-  await fs.rm(viteOutDir, { recursive: true, force: true });
+  await fs.mkdir(viteOutDir, { recursive: true });
+  for (const entry of await fs.readdir(viteOutDir)) {
+    await fs.rm(path.join(viteOutDir, entry), { recursive: true, force: true });
+  }
 
   // 1. Electron main process bundle -> .vite/build/main.cjs
   await build({

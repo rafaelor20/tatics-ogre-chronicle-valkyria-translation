@@ -258,8 +258,8 @@ export function App() {
     }
   }
 
-  async function handleCreateProject(): Promise<void> {
-    if (!window.workbench) return;
+  const handleCreateProject = useCallback(async (): Promise<void> => {
+    if (!window.workbench || busyRef.current) return;
     setBannerError(null);
     setBannerSuccess(null);
     setBusy(true);
@@ -275,9 +275,11 @@ export function App() {
         return;
       }
 
+      const projectName =
+        newProjectName.trim() || 'Tactics Ogre CV2 Localization';
       const created = await window.workbench.createProject({
         projectDir: picked.data,
-        name: newProjectName,
+        name: projectName,
       });
       if (!created.ok) {
         setBannerError(`${created.error.code}: ${created.error.message}`);
@@ -286,12 +288,18 @@ export function App() {
 
       setRomIssues([]);
       setModIssues([]);
+      setDirtyFilePath(null);
+      setSyncDiff(null);
+      setLastExtractionRun(null);
+      setFocusEntryId(null);
+      setActiveTab('setup');
       await refreshProject(picked.data);
+      setReloadToken((n) => n + 1);
       setBannerSuccess(`Created project "${created.data.name}".`);
     } finally {
       setBusy(false);
     }
-  }
+  }, [newProjectName, refreshProject]);
 
   const handleOpenProject = useCallback(async (): Promise<void> => {
     if (!window.workbench || busyRef.current) return;
@@ -334,10 +342,17 @@ export function App() {
 
   useEffect(() => {
     if (!window.workbench) return;
-    return window.workbench.onMenuChangeProject(() => {
+    const offCreate = window.workbench.onMenuCreateProject(() => {
+      void handleCreateProject();
+    });
+    const offChange = window.workbench.onMenuChangeProject(() => {
       void handleOpenProject();
     });
-  }, [handleOpenProject]);
+    return () => {
+      offCreate();
+      offChange();
+    };
+  }, [handleCreateProject, handleOpenProject]);
 
   async function handleRegisterBaseRom(): Promise<void> {
     if (!window.workbench || !summary) return;

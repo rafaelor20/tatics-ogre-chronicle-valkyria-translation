@@ -21,6 +21,18 @@ function setupApplicationMenu(): void {
       label: 'File',
       submenu: [
         {
+          label: 'Create New Project…',
+          accelerator: 'CmdOrCtrl+N',
+          click: () => {
+            const targetWindow =
+              BrowserWindow.getFocusedWindow() ??
+              BrowserWindow.getAllWindows()[0];
+            if (targetWindow) {
+              targetWindow.webContents.send('menu:createProject');
+            }
+          },
+        },
+        {
           label: 'Change Project…',
           accelerator: 'CmdOrCtrl+O',
           click: () => {

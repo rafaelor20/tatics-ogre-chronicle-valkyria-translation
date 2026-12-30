@@ -158,6 +158,7 @@ export interface WorkbenchBridge {
   onExternalSyncChange: (
     listener: (payload: { projectDir: string }) => void,
   ) => () => void;
+  onMenuCreateProject: (listener: () => void) => () => void;
   onMenuChangeProject: (listener: () => void) => () => void;
   generateExportPackage: (payload: {
     projectDir: string;
@@ -260,6 +261,15 @@ const bridge: WorkbenchBridge = {
     ipcRenderer.on('sync:externalChange', wrapped);
     return () => {
       ipcRenderer.off('sync:externalChange', wrapped);
+    };
+  },
+  onMenuCreateProject: (listener) => {
+    const wrapped = () => {
+      listener();
+    };
+    ipcRenderer.on('menu:createProject', wrapped);
+    return () => {
+      ipcRenderer.off('menu:createProject', wrapped);
     };
   },
   onMenuChangeProject: (listener) => {
